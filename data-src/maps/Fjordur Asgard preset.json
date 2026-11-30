@@ -1,0 +1,30 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"$fragment": true,
+	"backgrounds": [
+		{
+			"name": "Topographic",
+			"image": "Fjordur Asgard Topographic Map.jpg",
+			"at": [
+				[ 17.47, 5.11 ],
+				[ 68.93, 56.57 ]
+			]
+		},
+		{
+			"name": "Drawn",
+			"image": "Fjordur Map.jpg",
+			"overlays": [
+				{
+					"name": "Realm boundaries",
+					"at": [
+						[ 17.47, 5.11 ],
+						[ 68.93, 56.57 ]
+					]
+				}
+			]
+		}
+	],
+	"markers": {
+		"obelisk-red": [ { "lat": 26.5, "lon": 27.7 } ]
+	}
+}

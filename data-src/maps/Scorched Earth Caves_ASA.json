@@ -1,0 +1,36 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"$fragment": true,
+	"markers": {
+		"cave-entrance": [
+			{
+				"lat": 28.223, "lon": 29.057,
+				"name": "Grave of the Tyrants",
+				"description": "Holds:\n* {{ItemLink|Artifact of the Crag}}",
+				"image": "ASA_ScorchedEarth_CaveEntrance_Grave_of_the_Tyrants.jpg"
+			},
+			{
+				"lat": 78.899, "lon": 76.091,
+				"name": "Ruins of Nosti",
+				"description": "Holds:\n* {{ItemLink|Artifact of the Destroyer}}",
+				"image": "ASA_ScorchedEarth_CaveEntrance_Ruins of Nosti.jpg"
+			},
+			{
+				"lat": 58.775, "lon": 47.741,
+				"name": "The Old Tunnels",
+				"description": "Holds:\n* {{ItemLink|Artifact of the Gatekeeper}}",
+				"image": "ASA_ScorchedEarth_CaveEntrance_The Old Tunnels.jpg"
+			},
+			{
+				"lat": 73.629, "lon": 40.154,
+				"name": "Oasis Cave",
+				"image": "ASA_ScorchedEarth_CaveEntrance_Oasis Cave.jpg"
+			},
+			{
+				"lat": 59.104, "lon": 16.21,
+				"name": "Trench Cave",
+				"image": "ASA_ScorchedEarth_CaveEntrance_Trench Cave.jpg"
+			}
+		]
+	}
+}

@@ -1,0 +1,135 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"include": [ "Data:Maps/Standard group definitions" ],
+	"backgrounds": [
+		{
+			"name": "Drawn",
+			"image": "Lost Island map.jpg"
+		},
+		{
+			"name": "Topographic",
+			"image": "Lost Island Topographic Map.jpg"
+		}
+	],
+	"groups": {
+		"playerSpawns-VardilanN": {
+			"name": "Spawn: Vardiland-North",
+			"fillColor": "#b8ac30",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-VardilanS": {
+			"name": "Spawn: Vardiland-South",
+			"fillColor": "#ffee42",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-VannalandN": {
+			"name": "Spawn: Vannaland-North",
+			"fillColor": "#2424b5",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-VannalandE": {
+			"name": "Spawn: Vannaland-East",
+			"fillColor": "#3232ff",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-VannalandS": {
+			"name": "Spawn: Vannaland-South",
+			"fillColor": "#4485ad",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-VannalandW": {
+			"name": "Spawn: Vannaland-West",
+			"fillColor": "#4485ad",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-Balheimr": {
+			"name": "Spawn: Balheimr",
+			"fillColor": "#b51b1b",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		}
+	},
+	"markers": {
+		"obelisk-blue": [ { "lat": 25.15, "lon": 34.37 } ],
+		"obelisk-green": [ { "lat": 62.68, "lon": 56.93 } ],
+		"obelisk-red": [ { "lat": 28.6, "lon": 63.79 } ],
+		"artifact cave": [
+			{
+				"lat": 18.86, "lon": 83.78,
+				"name": "Artifact of the Strong",
+				"description": "Inside [[Bear Caverns (Fjordur)|Bear Caverns]]",
+				"article": "Artifact of the Strong",
+				"image": "Artifact of the Strong Fjordur location.png"
+			},
+			{
+				"lat": 18.14, "lon": 65.62,
+				"name": "Artifact of the Clever",
+				"description": "Inside [[Molten Caverns (Fjordur)|Molten Caverns]]",
+				"article": "Artifact of the Clever",
+				"image": "Artifact of the Clever Fjordur location.png"
+			},
+			{
+				"lat": 7.29, "lon": 28,
+				"name": "Artifact of the Skylord",
+				"description": "Inside [[The Frozen Fortress (Fjordur)|The Frozen Fortress]]",
+				"article": "Artifact of the Skylord",
+				"image": "Artifact of the Skylord Fjordur location.png"
+			},
+			{
+				"lat": 76.51, "lon": 8.49,
+				"name": "Artifact of the Massive",
+				"description": "Inside [[Nidisheim Depths (Fjordur)|Nidisheim Depths]]",
+				"article": "Artifact of the Massive",
+				"image": "Artifact of the Massive Fjordur location.png"
+			},
+			{
+				"lat": 73.61, "lon": 72.83,
+				"name": "Artifact of the Cunning",
+				"description": "Inside [[The Forgotten Caverns (Fjordur)|The Forgotten Caverns]]",
+				"article": "Artifact of the Cunning",
+				"image": "Artifact of the Cunning Fjordur location.png"
+			},
+			{
+				"lat": 15.532, "lon": 60.84,
+				"name": "Artifact of the Pack",
+				"description": "Inside [[Molten Caverns (Fjordur)|Molten Caverns]]",
+				"article": "Artifact of the Pack",
+				"image": "Artifact of the Pack Fjordur location.png"
+			},
+			{
+				"lat": 47.64, "lon": 8.1,
+				"name": "Artifact of the Brute",
+				"description": "Inside [[The Snakepit (Fjordur)|The Snakepit]]",
+				"article": "Artifact of the Brute",
+				"image": "Artifact of the Brute Fjordur location.png"
+			},
+			{
+				"lat": 88.79639, "lon": 86.27984,
+				"name": "Artifact of the Immune",
+				"description": "Inside [[Mount Doom Caverns (Fjordur)|Mount Doom Caverns]]",
+				"article": "Artifact of the Immune",
+				"image": "Artifact of the Immune Fjordur location.png"
+			},
+			{
+				"lat": 7.354993, "lon": 32.93194,
+				"name": "Artifact of the Hunter",
+				"description": "Inside [[Drengrheimr (Fjordur)|Drengrheimr]]",
+				"article": "Artifact of the Hunter",
+				"image": "Artifact of the Hunter Fjordur location.png"
+			},
+			{
+				"lat": 8.794287, "lon": 13.65845,
+				"name": "Artifact of the Devourer",
+				"description": "Inside [[Mariana Caverns (Fjordur)|Mariana Caverns]]",
+				"article": "Artifact of the Devourer",
+				"image": "Artifact of the Devourer Fjordur location.png"
+			}
+		]
+	}
+}

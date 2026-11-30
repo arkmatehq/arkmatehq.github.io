@@ -1,0 +1,13 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"$fragment": true,
+	"markers": {
+		"obelisk-blue": [ { "lat": 17.18, "lon": 83 } ],
+		"obelisk-green": [ { "lat": 50.7, "lon": 26.4 } ],
+		"obelisk-red": [ { "lat": 82.5, "lon": 81.5 } ],
+		"king-titan-terminal": [ { "lat": -4.2, "lon": 49.1 } ],
+		"forest-titan-terminal": [ { "lat": 10.2, "lon": 50.6 } ],
+		"ice-titan-terminal": [ { "lat": -0.5, "lon": 91.8 } ],
+		"desert-titan-terminal": [ { "lat": 105, "lon": 96.9 } ]
+	}
+}

@@ -1,0 +1,2012 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"include": [
+		"Data:Maps/Standard group definitions",
+		"Data:Maps/Loot crate icons",
+		"Data:Maps/The Center Obelisks/ASA"
+	],
+	"background": { "image": "The Center map ASA.jpg" },
+	"settings": { "enableSearch": true },
+	"groups": {
+		"playerSpawns-TropicalIslandSouth": {
+			"name": "Spawn: Tropical Island South",
+			"fillColor": "#de00bd",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-TropicalIslandNorth": {
+			"name": "Spawn: Tropical Island North",
+			"fillColor": "#ae00de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-JunglesNorth": {
+			"name": "Spawn: Jungles North",
+			"fillColor": "#ae99de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-JunglesMid": {
+			"name": "Spawn: Jungles Mid",
+			"fillColor": "#5900de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-JunglesSouth": {
+			"name": "Spawn: Jungles South",
+			"fillColor": "#00dbd4",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-RedwoodForestsWest": {
+			"name": "Spawn: Redwood Forests West",
+			"fillColor": "#00d994",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-RedwoodForestsEast": {
+			"name": "Spawn: Redwood Forests East",
+			"fillColor": "#00de4a",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SnowSouth": {
+			"name": "Spawn: Snow South",
+			"fillColor": "#99ff33",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SnowNorth": {
+			"name": "Spawn: Snow North",
+			"fillColor": "#ffff00",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-LavaIsland": {
+			"name": "Spawn: Lava Island",
+			"fillColor": "#db8f00",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		}
+	},
+	"markers": {
+		"cave-crate cave cg:7 Ccc:b": [
+			{
+				"lat": 51.121, "lon": 60.482,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 2, lvl 25)"
+			},
+			{
+				"lat": 50.268, "lon": 60.455,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 2, lvl 25)"
+			},
+			{
+				"lat": 48.935, "lon": 58.89,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 2, lvl 25)"
+			},
+			{
+				"lat": 53.219, "lon": 59.835,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 2, lvl 25)"
+			},
+			{
+				"lat": 53.264, "lon": 61.042,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 2, lvl 25)"
+			},
+			{
+				"lat": 54.755, "lon": 59.604,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 2, lvl 25)"
+			},
+			{
+				"lat": 52.297, "lon": 63.639,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 2, lvl 25)"
+			}
+		],
+		"cave-crate cave cg:8 Ccc:r": [
+			{
+				"lat": 13.31, "lon": 50.958,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 4, lvl 55)"
+			},
+			{
+				"lat": 13.408, "lon": 47.653,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 4, lvl 55)"
+			},
+			{
+				"lat": 13.665, "lon": 47.789,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 4, lvl 55)"
+			},
+			{
+				"lat": 15.088, "lon": 51.75,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 4, lvl 55)"
+			},
+			{
+				"lat": 17.449, "lon": 51.294,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 4, lvl 55)"
+			},
+			{
+				"lat": 20.059, "lon": 55.565,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 4, lvl 55)"
+			},
+			{
+				"lat": 14.39, "lon": 55.719,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 4, lvl 55)"
+			}
+		],
+		"cave-crate cave cg:9 Ccc:y": [
+			{
+				"lat": 27.059, "lon": 22.735,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 25.243, "lon": 24.578,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 24.566, "lon": 23.093,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 25.341, "lon": 27.881,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 24.271, "lon": 28.362,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 22.139, "lon": 24.741,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 22.28, "lon": 20.967,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			}
+		],
+		"cave-crate cave cg:10 Ccc:y": [
+			{
+				"lat": 20.617, "lon": 49.311,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 17.464, "lon": 49.977,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 18.861, "lon": 47.584,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 19.474, "lon": 49.838,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 18.539, "lon": 49.728,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 18.152, "lon": 49.754,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 17.618, "lon": 49.584,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			}
+		],
+		"surface-crate cg:11 cc:bgw": [
+			{
+				"lat": 55.733, "lon": 29.3,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 14.674, "lon": 56.458,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 49.809, "lon": 18.84,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 54.531, "lon": 20.984,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 49.809, "lon": 18.84,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 54.258, "lon": 21.818,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 51.386, "lon": 19.196,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 58.924, "lon": 23.348,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:12 cc:bgw": [
+			{
+				"lat": 54.747, "lon": 36.19,
+				"isWikitext": true,
+				"description": "Respawns 20.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 61.75, "lon": 36.414,
+				"isWikitext": true,
+				"description": "Respawns 20.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 55.224, "lon": 33.507,
+				"isWikitext": true,
+				"description": "Respawns 20.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 58.499, "lon": 33.086,
+				"isWikitext": true,
+				"description": "Respawns 20.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 63.203, "lon": 24.588,
+				"isWikitext": true,
+				"description": "Respawns 20.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:13 cc:bgw": [
+			{
+				"lat": 59.222, "lon": 50.695,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 62.294, "lon": 44.406,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 56.75, "lon": 53.703,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 53.583, "lon": 54.609,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 53.314, "lon": 48.712,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 58.29, "lon": 51.37,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 56.278, "lon": 51.885,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 59.086, "lon": 45.751,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 54.892, "lon": 48.163,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 61.033, "lon": 50.117,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:14 cc:bgw": [
+			{
+				"lat": 52.952, "lon": 60.152,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 55.593, "lon": 68.816,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 57.724, "lon": 60.351,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 57.737, "lon": 59.259,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 55.728, "lon": 63.291,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 56.544, "lon": 65.315,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 59.943, "lon": 64.941,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:15 cc:bgw": [
+			{
+				"lat": 56.254, "lon": 70.63,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 48.578, "lon": 66.729,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 54.121, "lon": 72.152,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:15 cc:bpy": [
+			{
+				"lat": 53.523, "lon": 74.089,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)"
+			}
+		],
+		"sea-crate cg:16": [
+			{
+				"lat": 19.572, "lon": 52.007,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 22.565, "lon": 42.435,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 67.27, "lon": 42.847,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 72.867, "lon": 50.844,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 70.448, "lon": 69.288,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 64.993, "lon": 78.529,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 54.756, "lon": 83.963,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 47.229, "lon": 86.667,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 39.154, "lon": 84.802,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 24.124, "lon": 75.655,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 26.253, "lon": 68.935,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 24.208, "lon": 62.314,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 24.68, "lon": 53.724,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 14.845, "lon": 60.342,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 32.763, "lon": 84.479,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 70.088, "lon": 46.148,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 64.896, "lon": 80.678,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 66.945, "lon": 81.289,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 73.066, "lon": 77.797,
+				"isWikitext": true,
+				"description": "Respawns 5.26% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			}
+		],
+		"surface-crate cg:17 cc:bpry": [
+			{
+				"lat": 10.985, "lon": 36.536,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 7.526, "lon": 40.342,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 8.147, "lon": 38.288,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 6.785, "lon": 31.857,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 11.52, "lon": 39.929,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 11.963, "lon": 41.729,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			}
+		],
+		"surface-crate cg:17 cc:gw": [
+			{
+				"lat": 9.022, "lon": 35.986,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)"
+			},
+			{
+				"lat": 15.4, "lon": 37.127,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)"
+			},
+			{
+				"lat": 10.547, "lon": 37.344,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)"
+			}
+		],
+		"surface-crate cg:18 cc:bgw": [
+			{
+				"lat": 82.508, "lon": 27.821,
+				"isWikitext": true,
+				"description": "Respawns 16.67% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 86.345, "lon": 17.781,
+				"isWikitext": true,
+				"description": "Respawns 16.67% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 83.247, "lon": 26.679,
+				"isWikitext": true,
+				"description": "Respawns 16.67% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 81.083, "lon": 21.878,
+				"isWikitext": true,
+				"description": "Respawns 16.67% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 67.186, "lon": 20.01,
+				"isWikitext": true,
+				"description": "Respawns 16.67% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 77.066, "lon": 19.691,
+				"isWikitext": true,
+				"description": "Respawns 16.67% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:19 cc:bpry": [
+			{
+				"lat": 12.865, "lon": 49.106,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 9.196, "lon": 49.025,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 8.629, "lon": 43.41,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 13.893, "lon": 56.878,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 10.949, "lon": 45.169,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 7.628, "lon": 49.058,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 7.715, "lon": 51.75,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 8.236, "lon": 54.6,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 10.318, "lon": 52.669,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 9.387, "lon": 53.634,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			}
+		],
+		"surface-crate cg:20 cc:bpry": [
+			{
+				"lat": 9.432, "lon": 65.548,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 8.589, "lon": 70.533,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 9.702, "lon": 62.262,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 7.635, "lon": 57.742,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 10.807, "lon": 68.238,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 10.006, "lon": 64.101,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 12.847, "lon": 63.371,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 12.369, "lon": 67.1,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			}
+		],
+		"cave-crate cave cg:21 Ccc:y": [
+			{
+				"lat": 57.131, "lon": 19.662,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 55.326, "lon": 22.284,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 56.766, "lon": 22.716,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 56.758, "lon": 19.01,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 53.738, "lon": 21.409,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 55.354, "lon": 20,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 53.097, "lon": 19.858,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			}
+		],
+		"surface-crate cg:22 cc:bpry": [
+			{
+				"lat": 11.237, "lon": 71.775,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)"
+			},
+			{
+				"lat": 9.633, "lon": 72.79,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)"
+			},
+			{
+				"lat": 11, "lon": 75.147,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)"
+			},
+			{
+				"lat": 8.46, "lon": 71.497,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)"
+			}
+		],
+		"surface-crate cg:23 cc:bpry": [
+			{
+				"lat": 13.963, "lon": 35.691,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 19.157, "lon": 36.855,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 15.573, "lon": 39.048,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 17.354, "lon": 43.871,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 17.251, "lon": 33.571,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 19.106, "lon": 41.995,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 20.379, "lon": 34.778,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 21.682, "lon": 37.699,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 22.487, "lon": 33.847,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 24.603, "lon": 39.317,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 25.52, "lon": 31.789,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			}
+		],
+		"surface-crate cg:24 cc:bgpy": [
+			{
+				"lat": 26.824, "lon": 33.786,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 28.544, "lon": 35.953,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 27.624, "lon": 39.51,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 27.523, "lon": 40.236,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 27.064, "lon": 43.348,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 30.492, "lon": 41.353,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 30.935, "lon": 34.45,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 34.715, "lon": 42.142,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 30.935, "lon": 34.45,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 42.079, "lon": 27.006,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 34.658, "lon": 38.121,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			}
+		],
+		"surface-crate cg:25 cc:bgpy": [
+			{
+				"lat": 51.879, "lon": 29.879,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 64.444, "lon": 38.875,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 36.224, "lon": 29.655,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 40.489, "lon": 31.438,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 40.861, "lon": 33.927,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 43.831, "lon": 31.784,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 48.107, "lon": 42.779,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 52.075, "lon": 40.526,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 54.572, "lon": 39.999,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			}
+		],
+		"cave-crate cave cg:26 Ccc:r": [
+			{
+				"lat": 58.322, "lon": 47.784,
+				"isWikitext": true,
+				"description": "Respawns 33.33% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ice, Cave, Tier 3, lvl 55)"
+			},
+			{
+				"lat": 59.507, "lon": 47.284,
+				"isWikitext": true,
+				"description": "Respawns 33.33% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ice, Cave, Tier 3, lvl 55)"
+			},
+			{
+				"lat": 60.208, "lon": 49.024,
+				"isWikitext": true,
+				"description": "Respawns 33.33% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ice, Cave, Tier 3, lvl 55)"
+			}
+		],
+		"surface-crate cg:27 cc:bpry": [
+			{
+				"lat": 14.307, "lon": 47.784,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 16.206, "lon": 48.963,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 19.399, "lon": 47.209,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 21.849, "lon": 48.094,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 23.042, "lon": 45.769,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 23.875, "lon": 49.677,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 22.963, "lon": 54.537,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			},
+			{
+				"lat": 23.176, "lon": 52.728,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60)\n* <span style=\"color:#a24e5a\">Red</span> (The, Center, lvl 60, ringed)"
+			}
+		],
+		"surface-crate cg:28 cc:bgpy": [
+			{
+				"lat": 27.598, "lon": 53.868,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 28.969, "lon": 45.182,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 29.545, "lon": 48.756,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 30.81, "lon": 52.452,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 31.267, "lon": 55.241,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 32.126, "lon": 53.239,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 36.793, "lon": 56.067,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 36.692, "lon": 50.028,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			}
+		],
+		"surface-crate cg:28 cc:bpry": [
+			{
+				"lat": 35.11, "lon": 46.696,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (lvl 60)"
+			},
+			{
+				"lat": 38.389, "lon": 46.072,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (lvl 60)"
+			},
+			{
+				"lat": 38.465, "lon": 49.784,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (lvl 60)"
+			},
+			{
+				"lat": 57.491, "lon": 27.36,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (lvl 60)"
+			}
+		],
+		"surface-crate cg:29 cc:bpry": [
+			{
+				"lat": 41.296, "lon": 51.905,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (lvl 60)"
+			}
+		],
+		"surface-crate cg:29 cc:bgpy": [
+			{
+				"lat": 42.191, "lon": 50.062,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 43.557, "lon": 45.63,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 44.012, "lon": 49.242,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 46.122, "lon": 46.645,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 43.292, "lon": 54.277,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 45.959, "lon": 50.695,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 45.538, "lon": 53.546,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 48.326, "lon": 55.727,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 50.04, "lon": 50.422,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 51.316, "lon": 53.423,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 50.245, "lon": 56.067,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 51.571, "lon": 56.372,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			}
+		],
+		"cave-crate cave cg:30 Ccc:y": [
+			{
+				"lat": 56.569, "lon": 51.797,
+				"isWikitext": true,
+				"description": "Respawns 20.0% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 52.67, "lon": 48.578,
+				"isWikitext": true,
+				"description": "Respawns 20.0% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 54.507, "lon": 56.924,
+				"isWikitext": true,
+				"description": "Respawns 20.0% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 55.591, "lon": 53.62,
+				"isWikitext": true,
+				"description": "Respawns 20.0% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			},
+			{
+				"lat": 53.253, "lon": 46.581,
+				"isWikitext": true,
+				"description": "Respawns 20.0% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 3, The, Center, lvl 40)"
+			}
+		],
+		"surface-crate cg:31 cc:bgpy": [
+			{
+				"lat": 13.187, "lon": 62.943,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 14.625, "lon": 62.828,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 14.064, "lon": 63.119,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 20.932, "lon": 64.929,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 19.696, "lon": 67.488,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 26.532, "lon": 62.955,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 25.002, "lon": 69.671,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 22.413, "lon": 66.045,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 22.737, "lon": 66.59,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 23.153, "lon": 67.124,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			}
+		],
+		"surface-crate cg:33 cc:bgpy": [
+			{
+				"lat": 27.788, "lon": 62.966,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 28.264, "lon": 68.694,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 29.341, "lon": 65.832,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 29.733, "lon": 62.37,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 32.57, "lon": 50.695,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 30.525, "lon": 58.385,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 31.671, "lon": 60.023,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 29.912, "lon": 69.611,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 38.434, "lon": 67.573,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 38.422, "lon": 60.803,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 38.43, "lon": 58.005,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			}
+		],
+		"surface-crate cg:34 cc:bgpy": [
+			{
+				"lat": 39.878, "lon": 57.878,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 45.78, "lon": 58.711,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 45.593, "lon": 69.734,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 42.579, "lon": 60.421,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 40.873, "lon": 64.555,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 48.225, "lon": 62.104,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 45.516, "lon": 62.592,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 43.428, "lon": 65.012,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 54.839, "lon": 59.9,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 51.911, "lon": 58.563,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 51.486, "lon": 61.17,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 51.497, "lon": 65.942,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			},
+			{
+				"lat": 49.904, "lon": 68.975,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35, ringed)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45, ringed)"
+			}
+		],
+		"surface-crate cg:35 cc:bgpy": [
+			{
+				"lat": 16.186, "lon": 76.895,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)"
+			},
+			{
+				"lat": 17.667, "lon": 78.652,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)"
+			},
+			{
+				"lat": 22.789, "lon": 74.788,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)"
+			},
+			{
+				"lat": 20.691, "lon": 73.543,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)"
+			}
+		],
+		"surface-crate cg:35 cc:gw": [
+			{
+				"lat": 20.557, "lon": 74.754,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)"
+			},
+			{
+				"lat": 19.529, "lon": 74.508,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)"
+			},
+			{
+				"lat": 18.092, "lon": 72.862,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)"
+			},
+			{
+				"lat": 19.04, "lon": 71.11,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)"
+			},
+			{
+				"lat": 21.613, "lon": 72.123,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)"
+			}
+		],
+		"surface-crate cg:36 cc:bgw": [
+			{
+				"lat": 28.178, "lon": 77.025,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 26.968, "lon": 71.088,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 30.049, "lon": 74.5,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 30.006, "lon": 72.14,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 31.669, "lon": 72.619,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 30.206, "lon": 77.626,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 33.821, "lon": 73.256,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 33.255, "lon": 75.762,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 37.095, "lon": 71.738,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 35.349, "lon": 78.846,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 38.607, "lon": 74.146,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 43.164, "lon": 71.471,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:37 cc:bgw": [
+			{
+				"lat": 43.836, "lon": 78.556,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 43.507, "lon": 75.778,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 46.367, "lon": 77.459,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 46.77, "lon": 72.385,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 50.026, "lon": 71.379,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 48.176, "lon": 80.845,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 55.903, "lon": 76.444,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:37 cc:bpry": [
+			{
+				"lat": 45.124, "lon": 74.825,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (lvl 60)"
+			},
+			{
+				"lat": 50.779, "lon": 77.889,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (lvl 60)"
+			},
+			{
+				"lat": 49.5, "lon": 73.817,
+				"isWikitext": true,
+				"description": "Respawns 10.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)\n* <span style=\"color:#a24e5a\">Red</span> (lvl 60)"
+			}
+		],
+		"surface-crate cg:38 cc:bgw": [
+			{
+				"lat": 90.27, "lon": 40.267,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 86.601, "lon": 35.169,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 78.661, "lon": 37.308,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 88.933, "lon": 32.631,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:39 cc:bgw": [
+			{
+				"lat": 79.366, "lon": 52.154,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 85.29, "lon": 56.327,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 91.732, "lon": 56.898,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 86.433, "lon": 45.608,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:41 cc:bgw": [
+			{
+				"lat": 75.465, "lon": 65.706,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 79.987, "lon": 68.976,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 85.522, "lon": 66.729,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 89.981, "lon": 64.374,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:42 cc:bgw": [
+			{
+				"lat": 82.663, "lon": 78.495,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 83.993, "lon": 74.596,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 89.503, "lon": 74.104,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:42 cc:bpy": [
+			{
+				"lat": 80.425, "lon": 70.835,
+				"isWikitext": true,
+				"description": "Respawns 25.0% of time approx. every 30 min.\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#52438d\">Purple</span> (lvl 35)\n* <span style=\"color:#889159\">Yellow</span> (lvl 45)"
+			}
+		],
+		"sea-crate cg:43": [
+			{
+				"lat": 70.206, "lon": 77.006,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 45.767, "lon": 85.893,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 45.866, "lon": 79.504,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 42.708, "lon": 72.258,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 35.009, "lon": 84.75,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 22.548, "lon": 80.101,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 51.679, "lon": 91.287,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 69.222, "lon": 88.06,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 19.893, "lon": 84.346,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 25.729, "lon": 80.725,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 44.535, "lon": 79.395,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			},
+			{
+				"lat": 60.103, "lon": 85.021,
+				"isWikitext": true,
+				"description": "Respawns 8.33% of time approx. every 60 min.\n* <span style=\"color:#a24e5a\">Red</span> (Ocean, lvl 80)"
+			}
+		],
+		"surface-crate cg:46 cc:bgw": [
+			{
+				"lat": 18.201, "lon": 28.436,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 25.479, "lon": 28.276,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 23.907, "lon": 29.355,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 23.13, "lon": 27.072,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 24.782, "lon": 22.603,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 24.492, "lon": 25.938,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 17.472, "lon": 23.972,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 16.213, "lon": 33.743,
+				"isWikitext": true,
+				"description": "Respawns 12.5% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:47 cc:bgw": [
+			{
+				"lat": 63.971, "lon": 20.816,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 29.952, "lon": 24.052,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 33.482, "lon": 23.323,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 31.209, "lon": 24.455,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 32.166, "lon": 26.654,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 31.564, "lon": 29.059,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 49.417, "lon": 24.37,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 41.854, "lon": 18.474,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 36.898, "lon": 28.418,
+				"isWikitext": true,
+				"description": "Respawns 11.11% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"surface-crate cg:48 cc:bgw": [
+			{
+				"lat": 15.948, "lon": 50.877,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 45.544, "lon": 26.758,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 16.84, "lon": 52.724,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 55.76, "lon": 23.666,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 46.672, "lon": 38.556,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 38.514, "lon": 28.946,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 59.241, "lon": 28.09,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 59.988, "lon": 26.784,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 61.612, "lon": 27.542,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 60.425, "lon": 32.844,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			},
+			{
+				"lat": 18.97, "lon": 50.329,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 30 min.\n* <span style=\"color:#aaa\">White</span> (lvl 3)\n* <span style=\"color:#aaa\">White</span> (lvl 3, ringed)\n* <span style=\"color:#42653a\">Green</span> (lvl 15)\n* <span style=\"color:#42653a\">Green</span> (lvl 15, ringed)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25)\n* <span style=\"color:#5362a9\">Blue</span> (lvl 25, ringed)"
+			}
+		],
+		"artifact cave cc:brute": [
+			{
+				"lat": 67.088, "lon": 88.775,
+				"isWikitext": true,
+				"name": "Artifact of the Brute",
+				"description": "Respawns approx. every 3 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:massive": [
+			{
+				"lat": 13.958, "lon": 48.542,
+				"isWikitext": true,
+				"name": "Artifact of the Massive",
+				"description": "Respawns approx. every 3 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:clever": [
+			{
+				"lat": 22.294, "lon": 21.833,
+				"isWikitext": true,
+				"name": "Artifact of the Clever",
+				"description": "Respawns approx. every 3 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:skylord": [
+			{
+				"lat": 54.457, "lon": 18.897,
+				"isWikitext": true,
+				"name": "Artifact of the Skylord",
+				"description": "Respawns approx. every 3 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:devourer": [
+			{
+				"lat": 26.738, "lon": 23.776,
+				"isWikitext": true,
+				"name": "Artifact of the Devourer",
+				"description": "Respawns approx. every 3 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:immune": [
+			{
+				"lat": 49.988, "lon": 60.164,
+				"isWikitext": true,
+				"name": "Artifact of the Immune",
+				"description": "Respawns approx. every 3 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:devious": [
+			{
+				"lat": 42.471, "lon": 30.698,
+				"isWikitext": true,
+				"name": "Artifact of the Devious",
+				"description": "Respawns approx. every 3 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:hunter": [
+			{
+				"lat": 19.99, "lon": 49.802,
+				"isWikitext": true,
+				"name": "Artifact of the Hunter",
+				"description": "Respawns approx. every 3 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:strong": [
+			{
+				"lat": 18.57, "lon": 52.72,
+				"isWikitext": true,
+				"name": "Artifact of the Strong",
+				"description": "Respawns approx. every 3 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:pack": [
+			{
+				"lat": 60.568, "lon": 49.337,
+				"isWikitext": true,
+				"name": "Artifact of the Pack",
+				"description": "Respawns approx. every 3 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:cunning": [
+			{
+				"lat": 36.99, "lon": 16.273,
+				"isWikitext": true,
+				"name": "Artifact of the Cunning",
+				"description": "Respawns approx. every 3 min."
+			}
+		],
+		"playerSpawns-TropicalIslandSouth": [
+			{ "lat": 49.7, "lon": 71.2 },
+			{ "lat": 46.4, "lon": 74.7 },
+			{ "lat": 45.7, "lon": 77.3 },
+			{ "lat": 46.8, "lon": 79.2 },
+			{ "lat": 48.3, "lon": 79.1 },
+			{ "lat": 50, "lon": 78.1 },
+			{ "lat": 52.2, "lon": 79.1 },
+			{ "lat": 54.7, "lon": 79.3 },
+			{ "lat": 55.9, "lon": 77.2 },
+			{ "lat": 56.5, "lon": 74 },
+			{ "lat": 55.6, "lon": 72.4 },
+			{ "lat": 54.1, "lon": 71.7 },
+			{ "lat": 52.1, "lon": 71.1 }
+		],
+		"playerSpawns-TropicalIslandNorth": [
+			{ "lat": 33.2, "lon": 72.6 },
+			{ "lat": 35.8, "lon": 73.9 },
+			{ "lat": 36.5, "lon": 76 },
+			{ "lat": 34, "lon": 78.7 },
+			{ "lat": 31.9, "lon": 80.9 },
+			{ "lat": 29.1, "lon": 80.1 },
+			{ "lat": 28.2, "lon": 78.2 },
+			{ "lat": 28.1, "lon": 75.2 },
+			{ "lat": 29.7, "lon": 71.9 }
+		],
+		"playerSpawns-JunglesNorth": [
+			{ "lat": 33.6, "lon": 50 },
+			{ "lat": 31.9, "lon": 46.3 },
+			{ "lat": 29.8, "lon": 45.7 },
+			{ "lat": 27.3, "lon": 46.7 },
+			{ "lat": 30.4, "lon": 48.9 },
+			{ "lat": 27.6, "lon": 50.4 },
+			{ "lat": 27.3, "lon": 51.4 },
+			{ "lat": 27.5, "lon": 53.9 },
+			{ "lat": 27.9, "lon": 55.7 },
+			{ "lat": 26.4, "lon": 58.2 },
+			{ "lat": 27, "lon": 61.7 },
+			{ "lat": 29.2, "lon": 63.3 },
+			{ "lat": 31, "lon": 61.9 },
+			{ "lat": 33.5, "lon": 63.1 },
+			{ "lat": 35.3, "lon": 61.8 },
+			{ "lat": 33.8, "lon": 59.8 },
+			{ "lat": 34.2, "lon": 58.7 },
+			{ "lat": 35.4, "lon": 55 },
+			{ "lat": 34.9, "lon": 52.5 }
+		],
+		"playerSpawns-JunglesMid": [
+			{ "lat": 36.5, "lon": 63.2 },
+			{ "lat": 37.8, "lon": 65.1 },
+			{ "lat": 40.3, "lon": 68.4 },
+			{ "lat": 41.9, "lon": 68.2 },
+			{ "lat": 45.2, "lon": 63.8 },
+			{ "lat": 45.1, "lon": 62 },
+			{ "lat": 45.7, "lon": 60 },
+			{ "lat": 44.6, "lon": 53 },
+			{ "lat": 44.3, "lon": 49.6 },
+			{ "lat": 40.6, "lon": 46.9 },
+			{ "lat": 38.4, "lon": 50.8 },
+			{ "lat": 38.7, "lon": 49.2 },
+			{ "lat": 37.4, "lon": 52.7 },
+			{ "lat": 38.3, "lon": 54.3 },
+			{ "lat": 39.4, "lon": 54.9 },
+			{ "lat": 40.1, "lon": 56.2 },
+			{ "lat": 38.8, "lon": 57.1 },
+			{ "lat": 36.2, "lon": 62.7 },
+			{ "lat": 46.3, "lon": 66.9 }
+		],
+		"playerSpawns-JunglesSouth": [
+			{ "lat": 62, "lon": 55.6 },
+			{ "lat": 49.6, "lon": 66.9 },
+			{ "lat": 49, "lon": 64.7 },
+			{ "lat": 46.8, "lon": 61.4 },
+			{ "lat": 47.9, "lon": 59.8 },
+			{ "lat": 47.1, "lon": 58.4 },
+			{ "lat": 47, "lon": 55.8 },
+			{ "lat": 47, "lon": 54.5 },
+			{ "lat": 48.2, "lon": 54.3 },
+			{ "lat": 49.7, "lon": 54.5 },
+			{ "lat": 50.2, "lon": 53.1 },
+			{ "lat": 49.7, "lon": 51.5 },
+			{ "lat": 49.6, "lon": 49.6 },
+			{ "lat": 46.8, "lon": 49.6 },
+			{ "lat": 45.2, "lon": 49 },
+			{ "lat": 44.6, "lon": 45.9 },
+			{ "lat": 49.3, "lon": 39.4 },
+			{ "lat": 51.4, "lon": 39.2 },
+			{ "lat": 53.9, "lon": 41.2 },
+			{ "lat": 56.1, "lon": 41 },
+			{ "lat": 57.8, "lon": 42.5 },
+			{ "lat": 57.4, "lon": 45.1 },
+			{ "lat": 56.5, "lon": 46.4 },
+			{ "lat": 57.7, "lon": 47.3 },
+			{ "lat": 59.6, "lon": 47.9 },
+			{ "lat": 61.5, "lon": 49.8 },
+			{ "lat": 62, "lon": 51.6 },
+			{ "lat": 62.4, "lon": 53.7 },
+			{ "lat": 60.3, "lon": 58.2 },
+			{ "lat": 59.5, "lon": 59.3 },
+			{ "lat": 58.5, "lon": 63.4 },
+			{ "lat": 56.1, "lon": 65.9 },
+			{ "lat": 54.6, "lon": 66.1 },
+			{ "lat": 52.5, "lon": 66.3 }
+		],
+		"playerSpawns-RedwoodForestsWest": [
+			{ "lat": 75.7, "lon": 32.7 },
+			{ "lat": 76.6, "lon": 48.6 },
+			{ "lat": 75.7, "lon": 46.9 },
+			{ "lat": 75.9, "lon": 44.6 },
+			{ "lat": 75.5, "lon": 42.4 },
+			{ "lat": 74.6, "lon": 40.2 },
+			{ "lat": 74, "lon": 38.6 },
+			{ "lat": 75.5, "lon": 36.8 },
+			{ "lat": 77.4, "lon": 36.1 },
+			{ "lat": 77.1, "lon": 34.8 },
+			{ "lat": 76.3, "lon": 34 }
+		],
+		"playerSpawns-RedwoodForestsEast": [
+			{ "lat": 76.3, "lon": 63.7 },
+			{ "lat": 77.8, "lon": 61.1 },
+			{ "lat": 79, "lon": 59.3 },
+			{ "lat": 79.6, "lon": 57.3 },
+			{ "lat": 85.8, "lon": 75.5 },
+			{ "lat": 81.7, "lon": 55.5 },
+			{ "lat": 82.1, "lon": 54.1 },
+			{ "lat": 79.4, "lon": 52.9 },
+			{ "lat": 84, "lon": 75 },
+			{ "lat": 82.1, "lon": 72.9 },
+			{ "lat": 78.2, "lon": 68.7 },
+			{ "lat": 75.8, "lon": 67 },
+			{ "lat": 75.6, "lon": 65.1 }
+		],
+		"playerSpawns-SnowSouth": [
+			{ "lat": 52.5, "lon": 28.5 },
+			{ "lat": 62, "lon": 32.6 },
+			{ "lat": 60.3, "lon": 33.3 },
+			{ "lat": 58.6, "lon": 33.7 },
+			{ "lat": 56.8, "lon": 34.3 },
+			{ "lat": 54.8, "lon": 36.2 },
+			{ "lat": 53.6, "lon": 34.7 },
+			{ "lat": 53.7, "lon": 32.6 }
+		],
+		"playerSpawns-SnowNorth": [
+			{ "lat": 28.8, "lon": 34 },
+			{ "lat": 28.8, "lon": 35.5 },
+			{ "lat": 28.4, "lon": 36.9 },
+			{ "lat": 26.6, "lon": 36.9 },
+			{ "lat": 25.4, "lon": 36.1 },
+			{ "lat": 24.4, "lon": 35.4 },
+			{ "lat": 23.6, "lon": 35 },
+			{ "lat": 22.4, "lon": 34.9 },
+			{ "lat": 20.9, "lon": 34.8 },
+			{ "lat": 19.7, "lon": 34.5 },
+			{ "lat": 18.2, "lon": 33.6 },
+			{ "lat": 17.3, "lon": 32.7 },
+			{ "lat": 16.9, "lon": 32 },
+			{ "lat": 16.4, "lon": 30.8 }
+		],
+		"playerSpawns-LavaIsland": [
+			{ "lat": 11.6, "lon": 69.5 },
+			{ "lat": 21.7, "lon": 52.5 },
+			{ "lat": 21.8, "lon": 54.4 },
+			{ "lat": 22.3, "lon": 56.9 },
+			{ "lat": 22.1, "lon": 59.1 },
+			{ "lat": 19, "lon": 64.5 },
+			{ "lat": 19, "lon": 64.6 },
+			{ "lat": 13.7, "lon": 68.5 },
+			{ "lat": 23, "lon": 49.8 },
+			{ "lat": 22.5, "lon": 46.6 }
+		]
+	}
+}

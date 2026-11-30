@@ -1,0 +1,398 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.3.json",
+	"$fragment": true,
+	"markers": {
+		"cave-entrance": [
+			{
+				"lat": 5.507, "lon": 92.35,
+				"name": "Snow Forests Cave",
+				"description": " ",
+				"image": "ASA Astraeos Snow Forests Cave.jpg"
+			},
+			{
+				"lat": 8.956, "lon": 71.676,
+				"name": "Tundra Lands Cave",
+				"description": " ",
+				"image": "ASA Astraeos Tundra Lands Cave.jpg"
+			},
+			{
+				"lat": 1.819, "lon": 75.041,
+				"name": "Snow Forests Cave 2",
+				"description": " ",
+				"image": "ASA Astraeos Snow Forests Cave 2.jpg"
+			},
+			{
+				"lat": 1.326, "lon": 89.784,
+				"name": "Snow Forests Cave 3",
+				"description": " ",
+				"image": "ASA Astraeos Snow Forests Cave 3.jpg"
+			},
+			{
+				"lat": 4.695, "lon": 98.817,
+				"name": "Snow Forests Cave 4",
+				"description": " ",
+				"image": "ASA Astraeos Snow Forests Cave 4.jpg"
+			},
+			{
+				"lat": 9.816, "lon": 99.16,
+				"name": "Snow Forests Cave 5",
+				"description": " ",
+				"image": "ASA Astraeos Snow Forests Cave 5.jpg"
+			},
+			{
+				"lat": 9.373, "lon": 90.327,
+				"name": "Tundra Lands Cave 2",
+				"description": "entrance hidden behind the waterfall",
+				"image": "ASA Astraeos Tundra Lands Cave 2.jpg"
+			},
+			{
+				"lat": 12.171, "lon": 73.659,
+				"name": "Lemnokis Giant Cavern",
+				"description": " ",
+				"image": "ASA Astraeos Lemnokis Giant Cavern.jpg"
+			},
+			{
+				"lat": 14.752, "lon": 78.588,
+				"name": "Lemnokis Giant Cave",
+				"description": " ",
+				"image": "ASA Astraeos Lemnokis Giant Cave.jpg"
+			},
+			{
+				"lat": 16.584, "lon": 76.05,
+				"name": "Lemnokis Cave",
+				"description": " ",
+				"image": "ASA Astraeos Lemnokis Cave.jpg"
+			},
+			{
+				"lat": 20.297, "lon": 69.683,
+				"name": "Lemnokis Cave 2",
+				"description": " ",
+				"image": "ASA Astraeos Lemnokis Cave 2.jpg"
+			},
+			{
+				"lat": 28.195, "lon": 77.371,
+				"name": "Lemnokis Cavern",
+				"description": " ",
+				"image": "ASA Astraeos Lemnokis Cavern.jpg"
+			},
+			{
+				"lat": 19.083, "lon": 78.635,
+				"name": "Bonfire Ridge Cave",
+				"description": "1 of 2 entrances to the cave",
+				"image": "ASA Astraeos Bonfire Ridge Cave_1.jpg"
+			},
+			{
+				"lat": 20.598, "lon": 80.37,
+				"name": "Bonfire Ridge Cave",
+				"description": "1 of 2 entrances to the cave",
+				"image": "ASA Astraeos Bonfire Ridge Cave_2.jpg"
+			},
+			{
+				"lat": 18.002, "lon": 84,
+				"name": "Bonfire Ridge Ruins Cave",
+				"description": "1 of 2 entrances to the cave",
+				"image": "ASA Astraeos Bonfire Ridge Ruins Cave_1.jpg"
+			},
+			{
+				"lat": 19.942, "lon": 84.2,
+				"name": "Bonfire Ridge Ruins Cave",
+				"description": "1 of 2 entrances to the cave",
+				"image": "ASA Astraeos Bonfire Ridge Ruins Cave_2.jpg"
+			},
+			{
+				"lat": 16.379, "lon": 88.837,
+				"name": "Lemnokis Cave 3",
+				"description": " ",
+				"image": "ASA Astraeos Lemnokis Cave 3.jpg"
+			},
+			{
+				"lat": 18.516, "lon": 93.05,
+				"name": "Lemnokis Cave ",
+				"description": " ",
+				"image": "ASA Astraeos Lemnokis Cave 4.jpg"
+			},
+			{
+				"lat": 22.603, "lon": 98.909,
+				"name": "The Verdant Underhollow",
+				"description": "1 of 2 entrances to the cave</br>fertile region [[Aberration]] biome",
+				"image": "ASA Astraeos Verdant Underhollow_1.jpg"
+			},
+			{
+				"lat": 29.274, "lon": 100.232,
+				"name": "The Verdant Underhollow",
+				"description": "1 of 2 entrances to the cave</br>fertile region [[Aberration]] biome",
+				"image": "ASA Astraeos Verdant Underhollow_1.jpg"
+			},
+			{
+				"lat": 27.394, "lon": 82.878,
+				"name": "Lemnokis Cave 5",
+				"description": "1 of 2 entrances to the cave",
+				"image": "ASA Astraeos Lemnokis Cave 5_1.jpg"
+			},
+			{
+				"lat": 27.195, "lon": 85.374,
+				"name": "Lemnokis Cave 5",
+				"description": "1 of 2 entrances to the cave",
+				"image": "ASA Astraeos Lemnokis Cave 5_2.jpg"
+			},
+			{
+				"lat": 39.634, "lon": 78.194,
+				"name": "Maelstrom Cave",
+				"description": "1 of 3 entrances to the cave",
+				"image": "ASA Astraeos Maelstrom Cave_1.jpg"
+			},
+			{
+				"lat": 41.275, "lon": 78.286,
+				"name": "Maelstrom Cave",
+				"description": "1 of 3 entrances to the cave",
+				"image": "ASA Astraeos Maelstrom Cave_2.jpg"
+			},
+			{
+				"lat": 41.894, "lon": 78.044,
+				"name": "Maelstrom Cave",
+				"description": "1 of 3 entrances to the cave",
+				"image": "ASA Astraeos Maelstrom Cave_3.jpg"
+			},
+			{
+				"lat": 84.113, "lon": 98.842,
+				"name": "The Crawling Pit",
+				"description": "Rhyniognatha Drone spawns inside",
+				"image": "ASA Astraeos Crawling Pit.jpg"
+			},
+			{
+				"lat": 94.352, "lon": 96.054,
+				"name": "The Buried City",
+				"description": "Holds [[Artifact of the Destroyer]]",
+				"image": "ASA Astraeos Buried City.jpg"
+			},
+			{
+				"lat": 90.266, "lon": 92.86,
+				"name": "Sandspire Range Cave",
+				"description": " ",
+				"image": "ASA Astraeos Sandspire Range Cave.jpg"
+			},
+			{
+				"lat": 80.928, "lon": 90.227,
+				"name": "Pyranthos Cavern",
+				"description": " ",
+				"image": "ASA Astraeos Pyranthos Cavern.jpg"
+			},
+			{
+				"lat": 84.986, "lon": 80.506,
+				"name": "Suncrest Fields Cave",
+				"description": " ",
+				"image": "ASA Astraeos Suncrest Fields Cave_1.jpg"
+			},
+			{
+				"lat": 85.651, "lon": 81.992,
+				"name": "Suncrest Fields Cave",
+				"description": " ",
+				"image": "ASA Astraeos Suncrest Fields Cave_2.jpg"
+			},
+			{
+				"lat": 89.734, "lon": 77.123,
+				"name": "Embercrest Mountains Cave",
+				"description": "Home to [[Desmodus]]",
+				"image": "ASA Astraeos Embercrest Mountains Cave.jpg"
+			},
+			{
+				"lat": 92.032, "lon": 84.666,
+				"name": "Suncrest Fields Cave 2",
+				"description": " ",
+				"image": "ASA Astraeos Suncrest Fields Cave 2_1.jpg"
+			},
+			{
+				"lat": 92.754, "lon": 84.58,
+				"name": "Suncrest Fields Cave 2",
+				"description": " ",
+				"image": "ASA Astraeos Suncrest Fields Cave 2_2.jpg"
+			},
+			{
+				"lat": 92.339, "lon": 84.157,
+				"name": "Suncrest Fields Cave 2",
+				"description": " ",
+				"image": "ASA Astraeos Suncrest Fields Cave 2_3.jpg"
+			},
+			{
+				"lat": 90.26, "lon": 81.601,
+				"name": "Pyranthos Cave",
+				"description": " ",
+				"image": "ASA Astraeos Pyranthos Cave.jpg"
+			},
+			{
+				"lat": 92.622, "lon": 81.782,
+				"name": "Pyranthos Cave 2",
+				"description": " ",
+				"image": "ASA Astraeos Pyranthos Cave 2_1.jpg"
+			},
+			{
+				"lat": 94.887, "lon": 81.765,
+				"name": "Pyranthos Cave 2",
+				"description": " ",
+				"image": "ASA Astraeos Pyranthos Cave 2_2.jpg"
+			},
+			{
+				"lat": 97.315, "lon": 84.101,
+				"name": "Pyranthos Cave 3",
+				"description": " ",
+				"image": "ASA Astraeos Pyranthos Cave 3.jpg"
+			},
+			{
+				"lat": 94.002, "lon": 79.136,
+				"name": "Sunburied Hollow",
+				"description": "Holds [[Artifact of the Crag]] and [[Artifact of the Gatekeeper]]",
+				"image": "ASA Astraeos Sunburied Hollow.jpg"
+			},
+			{
+				"lat": 94.3, "lon": 65.65,
+				"name": "Hall of Fame",
+				"description": " ",
+				"image": "ASA Astraeos Hall of Fame.jpg"
+			},
+			{
+				"lat": 87.421, "lon": 79.504,
+				"name": "Suncrest Fields Cave 3",
+				"description": " ",
+				"image": "ASA Astraeos Suncrest Fields Cave 3.jpg"
+			},
+			{
+				"lat": 85.48, "lon": 58.885,
+				"name": "Pyranthos Cavern 2",
+				"description": " ",
+				"image": "ASA Astraeos Pyranthos Cavern 2.jpg"
+			},
+			{
+				"lat": 92.414, "lon": 61.874,
+				"name": "Embercrest Mountains Cave 2",
+				"description": " ",
+				"image": "ASA Astraeos Embercrest Mountains Cave 2.jpg"
+			},
+			{
+				"lat": 99.817, "lon": 56.125,
+				"name": "Blistered Sands Cavern",
+				"description": " ",
+				"image": "ASA Astraeos Blistered Sands Cavern.jpg"
+			},
+			{
+				"lat": 84.474, "lon": 54.378,
+				"name": "Pyranthos Cavern 3",
+				"description": " ",
+				"image": "ASA Astraeos Pyranthos Cavern 3.jpg"
+			},
+			{
+				"lat": 91.056, "lon": 74.024,
+				"name": "Sanctum of the Horned King",
+				"description": "Home of the [[Minotarchos]] which rewards [[Artifact of the Strong]]",
+				"image": "ASA Astraeos Sanctum of the Horned King.jpg"
+			},
+			{
+				"lat": 83.313, "lon": 49.266,
+				"name": "Pyranthos Cave 4",
+				"description": " ",
+				"image": "ASA Astraeos Pyranthos Cave 4_1.jpg"
+			},
+			{
+				"lat": 83.923, "lon": 48.955,
+				"name": "Pyranthos Cave 4",
+				"description": " ",
+				"image": "ASA Astraeos Pyranthos Cave 4_2.jpg"
+			},
+			{
+				"lat": 91.762, "lon": 45.987,
+				"name": "Pyranthos Cave 5",
+				"description": " ",
+				"image": "ASA Astraeos Pyranthos Cave 5.jpg"
+			},
+			{
+				"lat": 80.813, "lon": 71.982,
+				"name": "Coral Depths",
+				"description": "Holds [[Artifact of the Cunning]]",
+				"image": "ASA Astraeos Coral Depths.jpg"
+			},
+			{
+				"lat": 30.669, "lon": 85.649,
+				"name": "The Overgrown Tomb",
+				"description": "Holds [[Artifact of the Immune]]</br>inside has poison damage",
+				"image": "ASA Astraeos Overgrown Tomb.jpg"
+			},
+			{
+				"lat": 2.428, "lon": 97.636,
+				"name": "Icicle Caverns",
+				"description": "Holds [[Artifact of the Skylord]]",
+				"image": "ASA Astraeos Icicle Caverns.jpg"
+			},
+			{
+				"lat": 13.929, "lon": 16.732,
+				"name": "Starbloom Cavern",
+				"description": "Home to [[Rockdrake]]s",
+				"image": "ASA Astraeos Starbloom Cavern.jpg"
+			},
+			{
+				"lat": 76.653, "lon": 49.068,
+				"name": "Underwater Cave 1",
+				"description": " ",
+				"image": "ASA Astraeos Underwater Cave 1.jpg"
+			},
+			{
+				"lat": 74.326, "lon": 74.317,
+				"name": "Underwater Cave 2",
+				"description": " ",
+				"image": "ASA Astraeos Underwater Cave 2.jpg"
+			},
+			{
+				"lat": 78.992, "lon": 70.908,
+				"name": "Underwater Cave 3",
+				"description": " ",
+				"image": "ASA Astraeos Underwater Cave 3.jpg"
+			},
+			{
+				"lat": 71.067, "lon": 87.007,
+				"name": "Underwater Cave 4",
+				"description": " ",
+				"image": "ASA Astraeos Underwater Cave 4.jpg"
+			},
+			{
+				"lat": 73.589, "lon": 89.639,
+				"name": "Underwater Cave 5",
+				"description": " ",
+				"image": "ASA Astraeos Underwater Cave 5.jpg"
+			},
+			{
+				"lat": 30.054, "lon": 9.618,
+				"name": "Forgotten Temple",
+				"description": "Holds [[Artifact of the Hunter]]</br>Home to [[Desmodus]]",
+				"image": "ASA Astraeos Forgotten Temple.jpg"
+			},
+			{
+				"lat": 37.398, "lon": 22.53,
+				"name": "Old Tomb",
+				"description": "Holds [[Artifact of the Massive]]",
+				"image": "ASA Astraeos Old Tomb.jpg"
+			},
+			{
+				"lat": 24.548, "lon": 23.838,
+				"name": "Sunken Caverns",
+				"description": "Holds [[Artifact of the Clever]]",
+				"image": "ASA Astraeos Sunken Caverns.jpg"
+			},
+			{
+				"lat": 48.485, "lon": 49.84,
+				"name": "Sunken Temple",
+				"description": "Holds [[Artifact of the Brute]]",
+				"image": "ASA Astraeos Sunken Temple.jpg"
+			},
+			{
+				"lat": 67.753, "lon": 63.047,
+				"name": "Vulcano Cave",
+				"description": "Holds [[Artifact of the Pack]]",
+				"image": "ASA Astraeos Vulcano Cave.jpg"
+			},
+			{
+				"lat": 21.769, "lon": 43.236,
+				"name": "Artemis Tomb",
+				"description": "Holds [[Artifact of the Devourer]]",
+				"image": "ASA Astraeos Artemis Tomb.jpg"
+			}
+		]
+	}
+}

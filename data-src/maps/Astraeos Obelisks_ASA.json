@@ -1,0 +1,15 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.3.json",
+	"$fragment": true,
+	"markers": {
+		"obelisk-blue": [ { "lat": 8.58, "lon": 91.59 } ],
+		"obelisk-green": [ { "lat": 35.04, "lon": 15.89 } ],
+		"obelisk-red": [ { "lat": 88.31, "lon": 57.75 } ],
+		"minotaur-terminal": [ { "lat": 92.3, "lon": 74.28 } ],
+		"abyssanthos-terminal": [ { "lat": 89.96, "lon": 4.34 } ],
+		"kalydonios-terminal": [ { "lat": 1.2, "lon": 84.69 } ],
+		"colossus-terminal": [ { "lat": 57.63, "lon": 90.08 } ],
+		"kroaratos-terminal": [ { "lat": 46.82, "lon": 85.66 } ],
+		"shallocis-terminal": [ { "lat": 47.14, "lon": 116.27 } ]
+	}
+}

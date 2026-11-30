@@ -1,0 +1,481 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"$fragment": true,
+	"groups": {
+		"obelisk-blue": {
+			"name": "Blue Obelisk",
+			"fillColor": "#00a5ff", "size": 35, "icon": "Obelisk.png",
+			"strokeColor": "#fff",
+			"static": true
+		},
+		"obelisk-green": {
+			"name": "Green Obelisk",
+			"fillColor": "#14e800", "size": 35, "icon": "Obelisk.png",
+			"strokeColor": "#fff",
+			"static": true
+		},
+		"obelisk-red": {
+			"name": "Red Obelisk",
+			"fillColor": "#f70102", "size": 35, "icon": "Obelisk.png",
+			"strokeColor": "#fff",
+			"static": true
+		},
+		"obelisk-yellow": {
+			"name": "Yellow Obelisk",
+			"fillColor": "#FFFF00", "size": 35, "icon": "Obelisk.png",
+			"strokeColor": "#fff",
+			"static": true
+		},
+		"dragon-terminal": {
+			"name": "Dragon Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Dragon Portal.png"
+		},
+		"broodmother-terminal": {
+			"name": "Broodmother Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Broodmother Portal.png"
+		},
+		"megapithecus-terminal": {
+			"name": "Megapithecus Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Megapithecus Portal.png"
+		},
+		"rockwell-terminal": {
+			"name": "Rockwell Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Rockwell Trophy.png"
+		},
+		"desert-titan-terminal": {
+			"name": "Desert Titan Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Desert Titan Trophy.png"
+		},
+		"forest-titan-terminal": {
+			"name": "Forest Titan Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Forest Titan Trophy.png"
+		},
+		"ice-titan-terminal": {
+			"name": "Ice Titan Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Ice Titan Trophy.png"
+		},
+		"king-titan-terminal": {
+			"name": "King Titan Terminal",
+			"size": [ 36, 36 ],
+			"icon": "King Titan Trophy.png"
+		},
+		"lost-colony-terminal": {
+			"name": " Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Lost King Flag.png"
+		},
+		"LC-city-teleporter": {
+			"name": "City Teleport",
+			"size": [ 36, 36 ],
+			"icon": "LC City Teleporter icon.png"
+		},
+		"minotaur-terminal": {
+			"name": "Minotarchos Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Minotarchos_Summon.png"
+		},
+		"abyssanthos-terminal": {
+			"name": "Abyssalus Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Kraken_Flag.png"
+		},
+		"shallocis-terminal": {
+			"name": "Shallocis Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Kraken_Flag.png"
+		},
+		"kalydonios-terminal": {
+			"name": "Kalydonios & Erymanthian Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Boars_Summon.png"
+		},
+		"colossus-terminal": {
+			"name": "Colossus Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Colossus_Summon.png"
+		},
+		"kroaratos-terminal": {
+			"name": "Kroaratos Terminal",
+			"size": [ 36, 36 ],
+			"icon": "Boaratos_Summon.png"
+		},
+		"marker-c031525": {
+			"name": "Crate c031525",
+			"icon": "PieWGB.svg", "size": [ 30, 30 ]
+		},
+		"marker-c031530": {
+			"name": "Crate c031530",
+			"icon": "PieWGB.svg", "size": [ 30, 30 ]
+		},
+		"marker-c03153045": {
+			"name": "Crate c03153045",
+			"icon": "PieWGBP.svg", "size": [ 30, 30 ]
+		},
+		"marker-c0315304555": {
+			"name": "Crate c0315304555",
+			"icon": "PieWGBPY.svg", "size": [ 30, 30 ]
+		},
+		"marker-c15253545": {
+			"name": "Crate c15253545",
+			"icon": "PieGBPY.svg", "size": [ 30, 30 ]
+		},
+		"marker-c25354560": {
+			"name": "Crate c25354560",
+			"icon": "PieBPYR.svg", "size": [ 30, 30 ]
+		},
+		"marker-c304555": {
+			"name": "Crate c304555",
+			"icon": "PieBPY.svg", "size": [ 30, 30 ]
+		},
+		"marker-c30455570": {
+			"name": "Crate c30455570",
+			"icon": "PieBPYR.svg", "size": [ 30, 30 ]
+		},
+		"ambergris": {
+			"name": "Ambergris",
+			"size": 13.75, "icon": "Ambergris.png",
+			"fillColor": "#fcba03",
+			"strokeColor": "#fff"
+		},
+		"black-pearl": {
+			"name": "Black Pearl",
+			"size": 13.75, "icon": "Black Pearl.png",
+			"fillColor": "#223459",
+			"strokeColor": "#fff"
+		},
+		"cactus": {
+			"name": "Cactus Sap",
+			"size": 13.75, "icon": "Cactus Sap.png",
+			"fillColor": "#35824e",
+			"strokeColor": "#fff"
+		},
+		"citronal": {
+			"name": "Citronal",
+			"size": 13.75, "icon": "Citronal.png",
+			"fillColor": "#cacf3e",
+			"strokeColor": "#fff"
+		},
+		"crystal": {
+			"name": "Crystal",
+			"size": 13.75, "icon": "Crystal.png",
+			"fillColor": "#80d1cc",
+			"strokeColor": "#fff"
+		},
+		"crystal-rich": {
+			"name": "Crystal (Rich Deposit)",
+			"size": 13.75, "icon": "Crystal.png",
+			"fillColor": "#399691",
+			"strokeColor": "#fff"
+		},
+		"element-ore": {
+			"name": "Element Ore",
+			"size": 13.75, "icon": "Element Ore.png",
+			"fillColor": "#9d4bb8",
+			"strokeColor": "#fff"
+		},
+		"element-shard": {
+			"name": "Element Shard",
+			"size": 13.75, "icon": "Element Shard.png",
+			"fillColor": "#4485ad",
+			"strokeColor": "#fff"
+		},
+		"element-dust": {
+			"name": "Element Dust",
+			"size": 13.75, "icon": "Element Dust.png",
+			"fillColor": "#96d8eb",
+			"strokeColor": "#fff"
+		},
+		"clay": {
+			"name": "Clay",
+			"size": 13.75, "icon": "Clay.png",
+			"fillColor": "#a88f32",
+			"strokeColor": "#fff"
+		},
+		"gas": {
+			"name": "Congealed Gas Rock",
+			"size": 13.75, "icon": "Congealed Gas Ball.png",
+			"fillColor": "#bf32a3",
+			"extraMinZoomSize": 0.1,
+			"strokeColor": "#fff"
+		},
+		"gas-vein": {
+			"name": "Gas Vein",
+			"size": [ 28, 28 ],
+			"icon": "Gas Vein.png"
+		},
+		"gem-blue": {
+			"name": "Blue Gem",
+			"size": 13.75, "icon": "Blue Gem.png",
+			"fillColor": "#2424b5",
+			"strokeColor": "#fff"
+		},
+		"gem-green": {
+			"name": "Green Gem",
+			"size": 13.75, "icon": "Green Gem.png",
+			"fillColor": "#29994b",
+			"strokeColor": "#fff"
+		},
+		"gem-red": {
+			"name": "Red Gem",
+			"size": 13.75, "icon": "Red Gem.png",
+			"fillColor": "#b51b1b",
+			"strokeColor": "#fff"
+		},
+		"keratin": {
+			"name": "Keratin Bones",
+			"size": 13.75, "icon": "Keratin.png",
+			"fillColor": "#ebdfc5",
+			"strokeColor": "#fff"
+		},
+		"honey": {
+			"name": "Honey Rock",
+			"size": 13.75, "icon": "Giant Bee Honey.png",
+			"fillColor": "#b58733",
+			"strokeColor": "#fff"
+		},
+		"honey-cave": {
+			"name": "Honey Cave",
+			"icon": "CaveEntranceIcon.png", "size": 34, "fillColor": "#b58733",
+			"strokeColor": "#fff"
+		},
+		"longrass": {
+			"name": "Longrass",
+			"size": 13.75, "icon": "Longrass.png",
+			"fillColor": "#9cab3e",
+			"strokeColor": "#fff"
+		},
+		"metal-rich": {
+			"name": "Metal (Rich Deposit)",
+			"size": 13.75, "icon": "Metal.png",
+			"fillColor": "#b8ac30",
+			"strokeColor": "#fff"
+		},
+		"metal": {
+			"name": "Metal",
+			"size": 13.75, "icon": "Metal.png",
+			"fillColor": "#6e7a7d",
+			"strokeColor": "#fff"
+		},
+		"mutagel": {
+			"name": "Mutagel",
+			"size": 13.75, "icon": "Mutagel.png",
+			"fillColor": "#a832a0",
+			"strokeColor": "#fff"
+		},
+		"mushroom": {
+			"name": "Mushroom",
+			"size": 13.75, "icon": "Aggeravic Mushroom.png",
+			"fillColor": "#a832a0",
+			"strokeColor": "#fff"
+		},
+		"mutagen": {
+			"name": "Mutagen Bulbs",
+			"size": 28, "icon": "Mutagen.png"
+		},
+		"nameless-venom": {
+			"name": "Nameless Venom",
+			"size": 13.75, "icon": "Nameless Venom.png",
+			"fillColor": "#2ac225",
+			"strokeColor": "#fff"
+		},
+		"obsidian": {
+			"name": "Obsidian",
+			"size": 13.75, "icon": "Obsidian.png",
+			"fillColor": "#741e94",
+			"strokeColor": "#fff"
+		},
+		"oil-rock": {
+			"name": "Oil",
+			"size": 13.75, "icon": "Oil.png",
+			"fillColor": "#4e4854",
+			"strokeColor": "#fff"
+		},
+		"oil": {
+			"name": "Oil",
+			"size": 13.75, "icon": "Oil.png",
+			"fillColor": "#4e4854",
+			"strokeColor": "#fff"
+		},
+		"oil-vein": {
+			"name": "Oil Vein",
+			"size": [ 28, 28 ],
+			"icon": "Oil Vein.png"
+		},
+		"organic-polymer": {
+			"name": "Organic Polymer",
+			"size": 13.75, "icon": "Organic Polymer.png",
+			"fillColor": "#76a38f",
+			"strokeColor": "#fff"
+		},
+		"rare-flower": {
+			"name": "Rare Flower",
+			"size": 13.75, "icon": "Rare Flower.png",
+			"fillColor": "#72dadb",
+			"strokeColor": "#fff"
+		},
+		"rockarrot": {
+			"name": "Rockarrot",
+			"size": 13.75, "icon": "Rockarrot.png",
+			"fillColor": "#b07721",
+			"strokeColor": "#fff"
+		},
+		"salt": {
+			"name": "Salt",
+			"size": 13.75, "icon": "Salt.png",
+			"fillColor": "#cfc8be",
+			"strokeColor": "#fff"
+		},
+		"savoroot": {
+			"name": "Savoroot",
+			"size": 13.75, "icon": "Savoroot.png",
+			"fillColor": "#b0a97f",
+			"strokeColor": "#fff"
+		},
+		"silica": {
+			"name": "Silica Pearls",
+			"size": 13.75, "icon": "Silica Pearls.png",
+			"fillColor": "#c5c9c9",
+			"strokeColor": "#fff"
+		},
+		"silk": {
+			"name": "Silk",
+			"size": 13.75, "icon": "Silk.png",
+			"fillColor": "#d7c7d9",
+			"strokeColor": "#fff"
+		},
+		"sulfur": {
+			"name": "Sulfur",
+			"size": 13.75, "icon": "Sulfur.png",
+			"fillColor": "#dba47f",
+			"strokeColor": "#fff"
+		},
+		"plant-x": {
+			"name": "Plant Species X",
+			"icon": "Plant Species X Seed.png", "size": 30
+		},
+		"plant-y": {
+			"name": "Plant Species Y",
+			"icon": "Plant Species Y Seed.png", "size": 30
+		},
+		"plant-r": {
+			"name": "Plant Species R",
+			"icon": "Plant Species R Seed.png", "size": 30
+		},
+		"water-vein": {
+			"name": "Water Vein",
+			"size": 34, "icon": "Water Vein.png"
+		},
+		"charge-node": {
+			"name": "Charge Node",
+			"size": 36, "icon": "Charge Battery.png"
+		},
+		"attack-outpost": {
+			"name": "Attack Outpost",
+			"size": 34, "icon": "File:Keyboard a outline.png"
+		},
+		"defend-outpost": {
+			"name": "Defend Outpost",
+			"size": 34, "icon": "File:Keyboard d outline.png"
+		},
+		"ressource-outpost": {
+			"name": "Resource Defense",
+			"size": 34, "icon": "File:Keyboard r outline.png"
+		},
+		"rune": {
+			"name": "Rune",
+			"icon": "Runes.png", "size": 30,
+			"isCollectible": true
+		},
+		"dossier": {
+			"name": "Dossier",
+			"icon": "NoteHelena.png", "size": 30,
+			"isCollectible": true,
+			"article": "Dossier"
+		},
+		"explorer-note": {
+			"name": "Explorer Note",
+			"icon": "NoteMeiYin.png", "size": 30,
+			"isCollectible": true,
+			"article": "Explorer Notes"
+		},
+		"glitch": {
+			"name": "Glitch",
+			"icon": "NoteHLN-A.png", "size": 30,
+			"isCollectible": true,
+			"article": "Explorer Notes"
+		},
+		"cave-entrance": {
+			"name": "Cave entrance",
+			"icon": "CaveEntranceIcon.png", "size": 34
+		},
+		"artifact": {
+			"name": "Artifact",
+			"icon": "Artifact.png", "size": 40,
+			"isCollectible": true
+		},
+		"deep-sea-loot-crates": {
+			"name": "Deep Sea Loot Crate",
+			"icon": "Red Crate.png", "size": 36
+		},
+		"deinonychus-nest": {
+			"name": "Deinonychus Nest",
+			"fillColor": "#4e695e", "size": 17.5, "icon": "Deinonychus.png",
+			"strokeColor": "#a832a2"
+		},
+		"wyvern-nest": {
+			"name": "Wyvern Nest",
+			"fillColor": "#b8a146", "size": 17.5, "icon": "Wyvern.png",
+			"strokeColor": "#a832a2"
+		},
+		"ice-wyvern-nest": {
+			"name": "Ice Wyvern Nest",
+			"fillColor": "#6bc2d1", "size": 17.5, "icon": "Ice Wyvern.png",
+			"strokeColor": "#a832a2"
+		},
+		"rock-drake-nest": {
+			"name": "Rock Drake Nest",
+			"fillColor": "#5f3287", "size": 17.5, "icon": "Rock Drake.png",
+			"strokeColor": "#a832a2"
+		},
+		"magmasaur-nest": {
+			"name": "Magmasaur Nest",
+			"fillColor": "#c93214", "size": 17.5, "icon": "Magmasaur.png",
+			"strokeColor": "#a832a2"
+		},
+		"Shipwrecks": {
+			"name": "Shipwreck",
+			"fillColor": "#fd4a30", "size": 15, "icon": "Wooden_Raft.png",
+			"strokeColor": "#a832a2"
+		},
+		"orbital-supply-drops": {
+			"name": "Orbital Supply Drops",
+			"size": [ 36, 36 ],
+			"icon": "Orbital_Supply_Drop.png"
+		},
+		"element-nodes": {
+			"name": "Element Nodes",
+			"size": [ 36, 36 ],
+			"icon": "Element_Node.png"
+		},
+		"city-terminal": {
+			"name": "City Terminal",
+			"size": [ 36, 36 ],
+			"icon": "City_Terminal.png"
+		},
+		"mission": {
+			"name": "Mission",
+			"size": [ 36, 36 ],
+			"icon": "Mission_Area.png"
+		}
+	},
+	"categories": {
+		"cave": { "name": "Caves", "subtleText": "cave" }
+	}
+}

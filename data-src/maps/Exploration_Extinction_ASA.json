@@ -1,0 +1,1796 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"include": [
+		"Data:Maps/Standard group definitions",
+		"Data:Maps/Loot crate icons",
+		"Data:Maps/Extinction Obelisks/ASA"
+	],
+	"background": { "image": "Extinction map ASA.jpg" },
+	"settings": { "enableSearch": true },
+	"groups": {
+		"playerSpawns-SanctuaryCentral": {
+			"name": "Spawn: Sanctuary Central",
+			"fillColor": "#de00bd",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SanctuaryEast": {
+			"name": "Spawn: Sanctuary East",
+			"fillColor": "#ae00de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SanctuarySouthEast": {
+			"name": "Spawn: Sanctuary South East",
+			"fillColor": "#ae99de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SanctuarySouth": {
+			"name": "Spawn: Sanctuary South",
+			"fillColor": "#5900de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SanctuaryWest": {
+			"name": "Spawn: Sanctuary West",
+			"fillColor": "#00dbd4",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SunkenForestCentral": {
+			"name": "Spawn: Sunken Forest Central",
+			"fillColor": "#00d994",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SunkenForestEast": {
+			"name": "Spawn: Sunken Forest East",
+			"fillColor": "#00de4a",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SunkenForestWest": {
+			"name": "Spawn: Sunken Forest West",
+			"fillColor": "#99ff33",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SunkenForestUpper": {
+			"name": "Spawn: Sunken Forest Upper",
+			"fillColor": "#ffff00",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SunkenForestLower": {
+			"name": "Spawn: Sunken Forest Lower",
+			"fillColor": "#db8f00",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-DesertNorth": {
+			"name": "Spawn: Desert North",
+			"fillColor": "#d90b00",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-DesertEast": {
+			"name": "Spawn: Desert East",
+			"fillColor": "#ffd700",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-DesertSouth": {
+			"name": "Spawn: Desert South",
+			"fillColor": "#de00bd",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SnowNorth": {
+			"name": "Spawn: Snow North",
+			"fillColor": "#ae00de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SnowEast": {
+			"name": "Spawn: Snow East",
+			"fillColor": "#ae99de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SnowSouth": {
+			"name": "Spawn: Snow South",
+			"fillColor": "#5900de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		}
+	},
+	"markers": {
+		"explorer-note": [
+			{
+				"lat": 49.068, "lon": 75.276,
+				"name": "The One Who Waits #1 <span class=\"datamap-explorer-note-id\">(ID: 523)</span>",
+				"description": "Teleport command: <code>cheat spi 173341 -6389 -15340</code>",
+				"id": "expnote-oww-01"
+			},
+			{
+				"lat": 46.173, "lon": 56.313,
+				"name": "The One Who Waits #2 <span class=\"datamap-explorer-note-id\">(ID: 524)</span>",
+				"description": "Teleport command: <code>cheat spi 43297 -26246 -23546</code>",
+				"id": "expnote-oww-02"
+			},
+			{
+				"lat": 57.084, "lon": 57.513,
+				"name": "The One Who Waits #3 <span class=\"datamap-explorer-note-id\">(ID: 525)</span>",
+				"description": "Teleport command: <code>cheat spi 51527 48584 -23501</code>",
+				"id": "expnote-oww-03"
+			},
+			{
+				"lat": 56.145, "lon": 49.637,
+				"name": "The One Who Waits #4 <span class=\"datamap-explorer-note-id\">(ID: 526)</span>",
+				"description": "Teleport command: <code>cheat spi -2486 42146 -23128</code>",
+				"id": "expnote-oww-04"
+			},
+			{
+				"lat": 48.497, "lon": 41.396,
+				"name": "The One Who Waits #5 <span class=\"datamap-explorer-note-id\">(ID: 527)</span>",
+				"description": "Teleport command: <code>cheat spi -59006 -10306 -9158</code>",
+				"id": "expnote-oww-05"
+			},
+			{
+				"lat": 45.753, "lon": 32.468,
+				"name": "The One Who Waits #6 <span class=\"datamap-explorer-note-id\">(ID: 528)</span>",
+				"description": "Teleport command: <code>cheat spi -120233 -29126 -3986</code>",
+				"id": "expnote-oww-06"
+			},
+			{
+				"lat": 39.943, "lon": 42.752,
+				"name": "The One Who Waits #7 <span class=\"datamap-explorer-note-id\">(ID: 529)</span>",
+				"description": "Teleport command: <code>cheat spi -49709 -68968 -8412</code>",
+				"id": "expnote-oww-07"
+			},
+			{
+				"lat": 2.981, "lon": 46.535,
+				"name": "The One Who Waits #8 <span class=\"datamap-explorer-note-id\">(ID: 530)</span>",
+				"description": "Teleport command: <code>cheat spi -23763 -322457 -140610</code>",
+				"id": "expnote-oww-08"
+			},
+			{
+				"lat": 6.112, "lon": 48.597,
+				"name": "The One Who Waits #9 <span class=\"datamap-explorer-note-id\">(ID: 531)</span>",
+				"description": "Teleport command: <code>cheat spi -9624 -300984 -144900</code>",
+				"id": "expnote-oww-09"
+			},
+			{
+				"lat": 10.403, "lon": 51.194,
+				"name": "The One Who Waits #10 <span class=\"datamap-explorer-note-id\">(ID: 532)</span>",
+				"description": "Teleport command: <code>cheat spi 8185 -271555 -146142</code>",
+				"id": "expnote-oww-10"
+			},
+			{
+				"lat": 18.641, "lon": 13.346,
+				"name": "The One Who Waits #11 <span class=\"datamap-explorer-note-id\">(ID: 533)</span>",
+				"description": "Teleport command: <code>cheat spi -251376 -215058 1096</code>",
+				"id": "expnote-oww-11"
+			},
+			{
+				"lat": 15.908, "lon": 92.91,
+				"name": "The One Who Waits #12 <span class=\"datamap-explorer-note-id\">(ID: 534)</span>",
+				"description": "Teleport command: <code>cheat spi 294280 -233801 18865</code>",
+				"id": "expnote-oww-12"
+			},
+			{
+				"lat": -0.424, "lon": 90.906,
+				"name": "The One Who Waits #13 <span class=\"datamap-explorer-note-id\">(ID: 535)</span>",
+				"description": "Teleport command: <code>cheat spi 280536 -345808 -40794</code>",
+				"id": "expnote-oww-13"
+			},
+			{
+				"lat": 101.416, "lon": 89.38,
+				"name": "The One Who Waits #14 <span class=\"datamap-explorer-note-id\">(ID: 536)</span>",
+				"description": "Teleport command: <code>cheat spi 270070 352613 -62019</code>",
+				"id": "expnote-oww-14"
+			},
+			{
+				"lat": 104.961, "lon": 96.549,
+				"name": "The One Who Waits #15 <span class=\"datamap-explorer-note-id\">(ID: 537)</span>",
+				"description": "Teleport command: <code>cheat spi 319231 376922 -60486</code>",
+				"id": "expnote-oww-15"
+			},
+			{
+				"lat": 68.806, "lon": 12.101,
+				"name": "The One Who Waits #16 <span class=\"datamap-explorer-note-id\">(ID: 538)</span>",
+				"description": "Teleport command: <code>cheat spi -259911 128969 -24987</code>",
+				"id": "expnote-oww-16"
+			},
+			{
+				"lat": 45.982, "lon": 4.053,
+				"name": "The One Who Waits #17 <span class=\"datamap-explorer-note-id\">(ID: 539)</span>",
+				"description": "Teleport command: <code>cheat spi -315102 -27556 -21507</code>",
+				"id": "expnote-oww-17"
+			},
+			{
+				"lat": 37.002, "lon": 6.882,
+				"name": "The One Who Waits #18 <span class=\"datamap-explorer-note-id\">(ID: 540)</span>",
+				"description": "Teleport command: <code>cheat spi -295705 -89141 -18682</code>",
+				"id": "expnote-oww-18"
+			},
+			{
+				"lat": 14.119, "lon": 7.121,
+				"name": "The One Who Waits #19 <span class=\"datamap-explorer-note-id\">(ID: 541)</span>",
+				"description": "Teleport command: <code>cheat spi -294064 -246070 -81508</code>",
+				"id": "expnote-oww-19"
+			},
+			{
+				"lat": 18.395, "lon": 17.961,
+				"name": "The One Who Waits #20 <span class=\"datamap-explorer-note-id\">(ID: 542)</span>",
+				"description": "Teleport command: <code>cheat spi -219721 -216749 -104110</code>",
+				"id": "expnote-oww-20"
+			},
+			{
+				"lat": 11.974, "lon": 84.587,
+				"name": "The One Who Waits #21 <span class=\"datamap-explorer-note-id\">(ID: 543)</span>",
+				"description": "Teleport command: <code>cheat spi 237200 -260784 13508</code>",
+				"id": "expnote-oww-21"
+			},
+			{
+				"lat": 62.918, "lon": 96.21,
+				"name": "The One Who Waits #22 <span class=\"datamap-explorer-note-id\">(ID: 544)</span>",
+				"description": "Teleport command: <code>cheat spi 316908 88593 -144</code>",
+				"id": "expnote-oww-22"
+			},
+			{
+				"lat": 64.98, "lon": 42.791,
+				"name": "The One Who Waits #23 <span class=\"datamap-explorer-note-id\">(ID: 545)</span>",
+				"description": "Teleport command: <code>cheat spi -49437 102735 -11639</code>",
+				"id": "expnote-oww-23"
+			},
+			{
+				"lat": 46.342, "lon": 64.021,
+				"name": "The One Who Waits #24 <span class=\"datamap-explorer-note-id\">(ID: 546)</span>",
+				"description": "Teleport command: <code>cheat spi 96155 -25089 -17799</code>",
+				"id": "expnote-oww-24"
+			},
+			{
+				"lat": 42.963, "lon": 53.184,
+				"name": "The One Who Waits #25 <span class=\"datamap-explorer-note-id\">(ID: 547)</span>",
+				"description": "Teleport command: <code>cheat spi 21839 -48258 -12834</code>",
+				"id": "expnote-oww-25"
+			},
+			{
+				"lat": 46.922, "lon": 48.448,
+				"name": "The One Who Waits #26 <span class=\"datamap-explorer-note-id\">(ID: 548)</span>",
+				"description": "Teleport command: <code>cheat spi -10643 -21106 -13377</code>",
+				"id": "expnote-oww-26"
+			},
+			{
+				"lat": 45.196, "lon": 33.501,
+				"name": "The One Who Waits #27 <span class=\"datamap-explorer-note-id\">(ID: 549)</span>",
+				"description": "Teleport command: <code>cheat spi -113151 -32948 -4135</code>",
+				"id": "expnote-oww-27"
+			},
+			{
+				"lat": 54.984, "lon": 27.325,
+				"name": "The One Who Waits #28 <span class=\"datamap-explorer-note-id\">(ID: 550)</span>",
+				"description": "Teleport command: <code>cheat spi -155507 34177 -15918</code>",
+				"id": "expnote-oww-28"
+			},
+			{
+				"lat": 50.723, "lon": 39.017,
+				"name": "The One Who Waits #29 <span class=\"datamap-explorer-note-id\">(ID: 551)</span>",
+				"description": "Teleport command: <code>cheat spi -75322 4956 -9960</code>",
+				"id": "expnote-oww-29"
+			},
+			{
+				"lat": 49.726, "lon": 68.3,
+				"name": "The One Who Waits #30 <span class=\"datamap-explorer-note-id\">(ID: 552)</span>",
+				"description": "Teleport command: <code>cheat spi 125503 -1881 -24359</code>",
+				"id": "expnote-oww-30"
+			},
+			{
+				"lat": 50.973, "lon": 26.398,
+				"name": "Helena Note #1 <span class=\"datamap-explorer-note-id\">(ID: 553)</span>",
+				"description": "Teleport command: <code>cheat spi -161860 6674 -22163</code>",
+				"id": "expnote-helena-01"
+			},
+			{
+				"lat": 58.012, "lon": 34.245,
+				"name": "Helena Note #2 <span class=\"datamap-explorer-note-id\">(ID: 554)</span>",
+				"description": "Teleport command: <code>cheat spi -108051 54949 -27916</code>",
+				"id": "expnote-helena-02"
+			},
+			{
+				"lat": 59.974, "lon": 48.438,
+				"name": "Helena Note #3 <span class=\"datamap-explorer-note-id\">(ID: 555)</span>",
+				"description": "Teleport command: <code>cheat spi -10709 68398 -36753</code>",
+				"id": "expnote-helena-03"
+			},
+			{
+				"lat": 53.73, "lon": 56.214,
+				"name": "Helena Note #4 <span class=\"datamap-explorer-note-id\">(ID: 556)</span>",
+				"description": "Teleport command: <code>cheat spi 42615 25581 -37668</code>",
+				"id": "expnote-helena-04"
+			},
+			{
+				"lat": 65.331, "lon": 41.026,
+				"name": "Helena Note #5 <span class=\"datamap-explorer-note-id\">(ID: 557)</span>",
+				"description": "Teleport command: <code>cheat spi -61544 105142 -33349</code>",
+				"id": "expnote-helena-05"
+			},
+			{
+				"lat": 69.332, "lon": 56.562,
+				"name": "Helena Note #6 <span class=\"datamap-explorer-note-id\">(ID: 558)</span>",
+				"description": "Teleport command: <code>cheat spi 45001 132576 -29940</code>",
+				"id": "expnote-helena-06"
+			},
+			{
+				"lat": 63.291, "lon": 72.092,
+				"name": "Helena Note #7 <span class=\"datamap-explorer-note-id\">(ID: 559)</span>",
+				"description": "Teleport command: <code>cheat spi 151508 91147 -25554</code>",
+				"id": "expnote-helena-07"
+			},
+			{
+				"lat": 55.806, "lon": 84.203,
+				"name": "Helena Note #8 <span class=\"datamap-explorer-note-id\">(ID: 560)</span>",
+				"description": "Teleport command: <code>cheat spi 234566 39816 -21934</code>",
+				"id": "expnote-helena-08"
+			},
+			{
+				"lat": 47.472, "lon": 79.391,
+				"name": "Helena Note #9 <span class=\"datamap-explorer-note-id\">(ID: 561)</span>",
+				"description": "Teleport command: <code>cheat spi 201560 -17339 -20806</code>",
+				"id": "expnote-helena-09"
+			},
+			{
+				"lat": 28.12, "lon": 61.163,
+				"name": "Helena Note #10 <span class=\"datamap-explorer-note-id\">(ID: 562)</span>",
+				"description": "Teleport command: <code>cheat spi 76554 -150055 -10255</code>",
+				"id": "expnote-helena-10"
+			},
+			{
+				"lat": 23.424, "lon": 54.278,
+				"name": "Helena Note #11 <span class=\"datamap-explorer-note-id\">(ID: 563)</span>",
+				"description": "Teleport command: <code>cheat spi 29336 -182260 -14227</code>",
+				"id": "expnote-helena-11"
+			},
+			{
+				"lat": 14.67, "lon": 62.689,
+				"name": "Helena Note #12 <span class=\"datamap-explorer-note-id\">(ID: 564)</span>",
+				"description": "Teleport command: <code>cheat spi 87024 -242291 -10676</code>",
+				"id": "expnote-helena-12"
+			},
+			{
+				"lat": 20.82, "lon": 44.878,
+				"name": "Helena Note #13 <span class=\"datamap-explorer-note-id\">(ID: 565)</span>",
+				"description": "Teleport command: <code>cheat spi -35124 -200118 -15891</code>",
+				"id": "expnote-helena-13"
+			},
+			{
+				"lat": 39.917, "lon": 42.697,
+				"name": "Helena Note #14 <span class=\"datamap-explorer-note-id\">(ID: 566)</span>",
+				"description": "Teleport command: <code>cheat spi -50086 -69149 -21698</code>",
+				"id": "expnote-helena-14"
+			},
+			{
+				"lat": 42.705, "lon": 30.709,
+				"name": "Helena Note #15 <span class=\"datamap-explorer-note-id\">(ID: 567)</span>",
+				"description": "Teleport command: <code>cheat spi -132301 -50028 -4856</code>",
+				"id": "expnote-helena-15"
+			},
+			{
+				"lat": 50.981, "lon": 16.713,
+				"name": "Helena Note #16 <span class=\"datamap-explorer-note-id\">(ID: 568)</span>",
+				"description": "Teleport command: <code>cheat spi -228279 6728 -23208</code>",
+				"id": "expnote-helena-16"
+			},
+			{
+				"lat": 39.457, "lon": 9.818,
+				"name": "Helena Note #17 <span class=\"datamap-explorer-note-id\">(ID: 569)</span>",
+				"description": "Teleport command: <code>cheat spi -275571 -72304 -25884</code>",
+				"id": "expnote-helena-17"
+			},
+			{
+				"lat": 30.087, "lon": 19.864,
+				"name": "Helena Note #18 <span class=\"datamap-explorer-note-id\">(ID: 570)</span>",
+				"description": "Teleport command: <code>cheat spi -206670 -136561 -37241</code>",
+				"id": "expnote-helena-18"
+			},
+			{
+				"lat": 14.197, "lon": 12.282,
+				"name": "Helena Note #19 <span class=\"datamap-explorer-note-id\">(ID: 571)</span>",
+				"description": "Teleport command: <code>cheat spi -258667 -245537 -72074</code>",
+				"id": "expnote-helena-19"
+			},
+			{
+				"lat": 24.153, "lon": 6.36,
+				"name": "Helena Note #20 <span class=\"datamap-explorer-note-id\">(ID: 572)</span>",
+				"description": "Teleport command: <code>cheat spi -299281 -177260 -69398</code>",
+				"id": "expnote-helena-20"
+			},
+			{
+				"lat": 6.193, "lon": 1.512,
+				"name": "Helena Note #21 <span class=\"datamap-explorer-note-id\">(ID: 573)</span>",
+				"description": "Teleport command: <code>cheat spi -332533 -300426 -108767</code>",
+				"id": "expnote-helena-21"
+			},
+			{
+				"lat": 9.451, "lon": 5.39,
+				"name": "Helena Note #22 <span class=\"datamap-explorer-note-id\">(ID: 574)</span>",
+				"description": "Teleport command: <code>cheat spi -305936 -278085 -123662</code>",
+				"id": "expnote-helena-22"
+			},
+			{
+				"lat": 9.181, "lon": 13.364,
+				"name": "Helena Note #23 <span class=\"datamap-explorer-note-id\">(ID: 575)</span>",
+				"description": "Teleport command: <code>cheat spi -251246 -279936 -122711</code>",
+				"id": "expnote-helena-23"
+			},
+			{
+				"lat": 11.863, "lon": 19.438,
+				"name": "Helena Note #24 <span class=\"datamap-explorer-note-id\">(ID: 576)</span>",
+				"description": "Teleport command: <code>cheat spi -209594 -261546 -120627</code>",
+				"id": "expnote-helena-24"
+			},
+			{
+				"lat": 1.32, "lon": 26.572,
+				"name": "Helena Note #25 <span class=\"datamap-explorer-note-id\">(ID: 577)</span>",
+				"description": "Teleport command: <code>cheat spi -160670 -333849 -126664</code>",
+				"id": "expnote-helena-25"
+			},
+			{
+				"lat": 5.551, "lon": 37.294,
+				"name": "Helena Note #26 <span class=\"datamap-explorer-note-id\">(ID: 578)</span>",
+				"description": "Teleport command: <code>cheat spi -87136 -304830 -132328</code>",
+				"id": "expnote-helena-26"
+			},
+			{
+				"lat": 1.635, "lon": 42.228,
+				"name": "Helena Note #27 <span class=\"datamap-explorer-note-id\">(ID: 579)</span>",
+				"description": "Teleport command: <code>cheat spi -53302 -331690 -133586</code>",
+				"id": "expnote-helena-27"
+			},
+			{
+				"lat": -0.103, "lon": 48.002,
+				"name": "Helena Note #28 <span class=\"datamap-explorer-note-id\">(ID: 580)</span>",
+				"description": "Teleport command: <code>cheat spi -13699 -343609 -133769</code>",
+				"id": "expnote-helena-28"
+			},
+			{
+				"lat": 3.899, "lon": 47.236,
+				"name": "Helena Note #29 <span class=\"datamap-explorer-note-id\">(ID: 581)</span>",
+				"description": "Teleport command: <code>cheat spi -18953 -316159 -141168</code>",
+				"id": "expnote-helena-29"
+			},
+			{
+				"lat": 6.34, "lon": 44.064,
+				"name": "Helena Note #30 <span class=\"datamap-explorer-note-id\">(ID: 582)</span>",
+				"description": "Teleport command: <code>cheat spi -40713 -299417 -142940</code>",
+				"id": "expnote-helena-30"
+			},
+			{
+				"lat": 22.925, "lon": 53.516,
+				"name": "MeiYin Note #1 <span class=\"datamap-explorer-note-id\">(ID: 583)</span>",
+				"description": "Teleport command: <code>cheat spi 24112 -185679 -14318</code>",
+				"id": "expnote-meiyin-01"
+			},
+			{
+				"lat": 36.516, "lon": 26.057,
+				"name": "MeiYin Note #2 <span class=\"datamap-explorer-note-id\">(ID: 584)</span>",
+				"description": "Teleport command: <code>cheat spi -164202 -92476 -18837</code>",
+				"id": "expnote-meiyin-02"
+			},
+			{
+				"lat": 46.687, "lon": 17.966,
+				"name": "MeiYin Note #3 <span class=\"datamap-explorer-note-id\">(ID: 585)</span>",
+				"description": "Teleport command: <code>cheat spi -219686 -22720 -22783</code>",
+				"id": "expnote-meiyin-03"
+			},
+			{
+				"lat": 47.309, "lon": 5.947,
+				"name": "MeiYin Note #4 <span class=\"datamap-explorer-note-id\">(ID: 586)</span>",
+				"description": "Teleport command: <code>cheat spi -302117 -18453 -26067</code>",
+				"id": "expnote-meiyin-04"
+			},
+			{
+				"lat": 77.024, "lon": 41.324,
+				"name": "MeiYin Note #5 <span class=\"datamap-explorer-note-id\">(ID: 587)</span>",
+				"description": "Teleport command: <code>cheat spi -59501 185331 -28350</code>",
+				"id": "expnote-meiyin-05"
+			},
+			{
+				"lat": 74.07, "lon": 54.26,
+				"name": "MeiYin Note #6 <span class=\"datamap-explorer-note-id\">(ID: 588)</span>",
+				"description": "Teleport command: <code>cheat spi 29217 165069 -29958</code>",
+				"id": "expnote-meiyin-06"
+			},
+			{
+				"lat": 60.11, "lon": 77.373,
+				"name": "MeiYin Note #7 <span class=\"datamap-explorer-note-id\">(ID: 589)</span>",
+				"description": "Teleport command: <code>cheat spi 187727 69335 -22136</code>",
+				"id": "expnote-meiyin-07"
+			},
+			{
+				"lat": 41.937, "lon": 97.599,
+				"name": "MeiYin Note #8 <span class=\"datamap-explorer-note-id\">(ID: 590)</span>",
+				"description": "Teleport command: <code>cheat spi 326432 -55298 32443</code>",
+				"id": "expnote-meiyin-08"
+			},
+			{
+				"lat": 28.983, "lon": 86.985,
+				"name": "MeiYin Note #9 <span class=\"datamap-explorer-note-id\">(ID: 591)</span>",
+				"description": "Teleport command: <code>cheat spi 253641 -144134 10692</code>",
+				"id": "expnote-meiyin-09"
+			},
+			{
+				"lat": 22.567, "lon": 74.589,
+				"name": "MeiYin Note #10 <span class=\"datamap-explorer-note-id\">(ID: 592)</span>",
+				"description": "Teleport command: <code>cheat spi 168629 -188136 3468</code>",
+				"id": "expnote-meiyin-10"
+			},
+			{
+				"lat": 14.632, "lon": 82.455,
+				"name": "MeiYin Note #11 <span class=\"datamap-explorer-note-id\">(ID: 593)</span>",
+				"description": "Teleport command: <code>cheat spi 222576 -242552 18196</code>",
+				"id": "expnote-meiyin-11"
+			},
+			{
+				"lat": 11.708, "lon": 92.336,
+				"name": "MeiYin Note #12 <span class=\"datamap-explorer-note-id\">(ID: 594)</span>",
+				"description": "Teleport command: <code>cheat spi 290344 -262610 31364</code>",
+				"id": "expnote-meiyin-12"
+			},
+			{
+				"lat": 3.62, "lon": 75.974,
+				"name": "MeiYin Note #13 <span class=\"datamap-explorer-note-id\">(ID: 595)</span>",
+				"description": "Teleport command: <code>cheat spi 178133 -318072 14941</code>",
+				"id": "expnote-meiyin-13"
+			},
+			{
+				"lat": 17.678, "lon": 68.209,
+				"name": "MeiYin Note #14 <span class=\"datamap-explorer-note-id\">(ID: 596)</span>",
+				"description": "Teleport command: <code>cheat spi 124879 -221661 3958</code>",
+				"id": "expnote-meiyin-14"
+			},
+			{
+				"lat": 15.683, "lon": 63.685,
+				"name": "MeiYin Note #15 <span class=\"datamap-explorer-note-id\">(ID: 597)</span>",
+				"description": "Teleport command: <code>cheat spi 93854 -235347 -11268</code>",
+				"id": "expnote-meiyin-15"
+			},
+			{
+				"lat": 13.003, "lon": 83.235,
+				"name": "MeiYin Note #16 <span class=\"datamap-explorer-note-id\">(ID: 598)</span>",
+				"description": "Teleport command: <code>cheat spi 227927 -253723 -35723</code>",
+				"id": "expnote-meiyin-16"
+			},
+			{
+				"lat": 4.138, "lon": 66.899,
+				"name": "MeiYin Note #17 <span class=\"datamap-explorer-note-id\">(ID: 599)</span>",
+				"description": "Teleport command: <code>cheat spi 115892 -314519 4746</code>",
+				"id": "expnote-meiyin-17"
+			},
+			{
+				"lat": 23.568, "lon": 62.809,
+				"name": "MeiYin Note #18 <span class=\"datamap-explorer-note-id\">(ID: 600)</span>",
+				"description": "Teleport command: <code>cheat spi 87844 -181268 3444</code>",
+				"id": "expnote-meiyin-18"
+			},
+			{
+				"lat": 29.169, "lon": 27.366,
+				"name": "MeiYin Note #19 <span class=\"datamap-explorer-note-id\">(ID: 601)</span>",
+				"description": "Teleport command: <code>cheat spi -155224 -142861 -21314</code>",
+				"id": "expnote-meiyin-19"
+			},
+			{
+				"lat": 27.893, "lon": 22.987,
+				"name": "MeiYin Note #20 <span class=\"datamap-explorer-note-id\">(ID: 602)</span>",
+				"description": "Teleport command: <code>cheat spi -185258 -151613 -47402</code>",
+				"id": "expnote-meiyin-20"
+			},
+			{
+				"lat": 23.877, "lon": 17.661,
+				"name": "MeiYin Note #21 <span class=\"datamap-explorer-note-id\">(ID: 603)</span>",
+				"description": "Teleport command: <code>cheat spi -221784 -179151 -59316</code>",
+				"id": "expnote-meiyin-21"
+			},
+			{
+				"lat": 15.754, "lon": 6.915,
+				"name": "MeiYin Note #22 <span class=\"datamap-explorer-note-id\">(ID: 604)</span>",
+				"description": "Teleport command: <code>cheat spi -295477 -234858 -96598</code>",
+				"id": "expnote-meiyin-22"
+			},
+			{
+				"lat": 26.445, "lon": 10.05,
+				"name": "MeiYin Note #23 <span class=\"datamap-explorer-note-id\">(ID: 605)</span>",
+				"description": "Teleport command: <code>cheat spi -273975 -161543 -126822</code>",
+				"id": "expnote-meiyin-23"
+			},
+			{
+				"lat": 17.112, "lon": 26.323,
+				"name": "MeiYin Note #24 <span class=\"datamap-explorer-note-id\">(ID: 606)</span>",
+				"description": "Teleport command: <code>cheat spi -162374 -225545 -134596</code>",
+				"id": "expnote-meiyin-24"
+			},
+			{
+				"lat": 3.774, "lon": 29.614,
+				"name": "MeiYin Note #25 <span class=\"datamap-explorer-note-id\">(ID: 607)</span>",
+				"description": "Teleport command: <code>cheat spi -139808 -317015 -126146</code>",
+				"id": "expnote-meiyin-25"
+			},
+			{
+				"lat": 1.699, "lon": 47.186,
+				"name": "MeiYin Note #26 <span class=\"datamap-explorer-note-id\">(ID: 608)</span>",
+				"description": "Teleport command: <code>cheat spi -19296 -331249 -136862</code>",
+				"id": "expnote-meiyin-26"
+			},
+			{
+				"lat": 7.2, "lon": 44.763,
+				"name": "MeiYin Note #27 <span class=\"datamap-explorer-note-id\">(ID: 609)</span>",
+				"description": "Teleport command: <code>cheat spi -35912 -293525 -144714</code>",
+				"id": "expnote-meiyin-27"
+			},
+			{
+				"lat": 13.107, "lon": 9.509,
+				"name": "MeiYin Note #28 <span class=\"datamap-explorer-note-id\">(ID: 610)</span>",
+				"description": "Teleport command: <code>cheat spi -277688 -253015 -33123</code>",
+				"id": "expnote-meiyin-28"
+			},
+			{
+				"lat": 7.061, "lon": 24.895,
+				"name": "MeiYin Note #29 <span class=\"datamap-explorer-note-id\">(ID: 611)</span>",
+				"description": "Teleport command: <code>cheat spi -172172 -294479 -6254</code>",
+				"id": "expnote-meiyin-29"
+			},
+			{
+				"lat": 9.903, "lon": 12.252,
+				"name": "MeiYin Note #30 <span class=\"datamap-explorer-note-id\">(ID: 612)</span>",
+				"description": "Teleport command: <code>cheat spi -258875 -274983 -1520</code>",
+				"id": "expnote-meiyin-30"
+			},
+			{
+				"lat": 96.97, "lon": 71.945,
+				"name": "Diana Log #1 <span class=\"datamap-explorer-note-id\">(ID: 613)</span>",
+				"description": "Teleport command: <code>cheat spi 150498 322118 -25549</code>",
+				"id": "expnote-diana-01"
+			},
+			{
+				"lat": 82.788, "lon": 84.89,
+				"name": "Diana Log #2 <span class=\"datamap-explorer-note-id\">(ID: 614)</span>",
+				"description": "Teleport command: <code>cheat spi 239278 224862 -41173</code>",
+				"id": "expnote-diana-02"
+			},
+			{
+				"lat": 69.312, "lon": 85.331,
+				"name": "Diana Log #3 <span class=\"datamap-explorer-note-id\">(ID: 615)</span>",
+				"description": "Teleport command: <code>cheat spi 242301 132441 -26342</code>",
+				"id": "expnote-diana-03"
+			},
+			{
+				"lat": 49.09, "lon": 70.836,
+				"name": "Diana Log #4 <span class=\"datamap-explorer-note-id\">(ID: 616)</span>",
+				"description": "Teleport command: <code>cheat spi 142896 -6237 -24127</code>",
+				"id": "expnote-diana-04"
+			},
+			{
+				"lat": 45.819, "lon": 63.262,
+				"name": "Diana Log #5 <span class=\"datamap-explorer-note-id\">(ID: 617)</span>",
+				"description": "Teleport command: <code>cheat spi 90949 -28671 -23879</code>",
+				"id": "expnote-diana-05"
+			},
+			{
+				"lat": 44.234, "lon": 53.586,
+				"name": "Diana Log #6 <span class=\"datamap-explorer-note-id\">(ID: 618)</span>",
+				"description": "Teleport command: <code>cheat spi 24591 -39546 -23965</code>",
+				"id": "expnote-diana-06"
+			},
+			{
+				"lat": 55.723, "lon": 29.938,
+				"name": "Diana Log #7 <span class=\"datamap-explorer-note-id\">(ID: 619)</span>",
+				"description": "Teleport command: <code>cheat spi -137588 39250 -33483</code>",
+				"id": "expnote-diana-07"
+			},
+			{
+				"lat": 39.972, "lon": 22.962,
+				"name": "Diana Log #8 <span class=\"datamap-explorer-note-id\">(ID: 620)</span>",
+				"description": "Teleport command: <code>cheat spi -185428 -68771 -22340</code>",
+				"id": "expnote-diana-08"
+			},
+			{
+				"lat": 24.989, "lon": 15.859,
+				"name": "Diana Log #9 <span class=\"datamap-explorer-note-id\">(ID: 621)</span>",
+				"description": "Teleport command: <code>cheat spi -234138 -171524 -43744</code>",
+				"id": "expnote-diana-09"
+			},
+			{
+				"lat": 20.855, "lon": 18.549,
+				"name": "Diana Log #10 <span class=\"datamap-explorer-note-id\">(ID: 622)</span>",
+				"description": "Teleport command: <code>cheat spi -215691 -199877 -109634</code>",
+				"id": "expnote-diana-10"
+			},
+			{
+				"lat": 28.015, "lon": 19.235,
+				"name": "Diana Log #11 <span class=\"datamap-explorer-note-id\">(ID: 623)</span>",
+				"description": "Teleport command: <code>cheat spi -210987 -150770 -24169</code>",
+				"id": "expnote-diana-11"
+			},
+			{
+				"lat": 27.099, "lon": 35.586,
+				"name": "Diana Log #12 <span class=\"datamap-explorer-note-id\">(ID: 624)</span>",
+				"description": "Teleport command: <code>cheat spi -98851 -157053 -12050</code>",
+				"id": "expnote-diana-12"
+			},
+			{
+				"lat": 19.479, "lon": 43.552,
+				"name": "Diana Log #13 <span class=\"datamap-explorer-note-id\">(ID: 625)</span>",
+				"description": "Teleport command: <code>cheat spi -44224 -209316 -15334</code>",
+				"id": "expnote-diana-13"
+			},
+			{
+				"lat": 27.609, "lon": 46.899,
+				"name": "Diana Log #14 <span class=\"datamap-explorer-note-id\">(ID: 626)</span>",
+				"description": "Teleport command: <code>cheat spi -21267 -153558 -14240</code>",
+				"id": "expnote-diana-14"
+			},
+			{
+				"lat": 33.219, "lon": 64.401,
+				"name": "Diana Log #15 <span class=\"datamap-explorer-note-id\">(ID: 627)</span>",
+				"description": "Teleport command: <code>cheat spi 98765 -115081 -4912</code>",
+				"id": "expnote-diana-15"
+			},
+			{
+				"lat": 42.917, "lon": 75.716,
+				"name": "Diana Log #16 <span class=\"datamap-explorer-note-id\">(ID: 628)</span>",
+				"description": "Teleport command: <code>cheat spi 176361 -48577 -18273</code>",
+				"id": "expnote-diana-16"
+			},
+			{
+				"lat": 36.447, "lon": 95.321,
+				"name": "Diana Log #17 <span class=\"datamap-explorer-note-id\">(ID: 629)</span>",
+				"description": "Teleport command: <code>cheat spi 310814 -92945 31843</code>",
+				"id": "expnote-diana-17"
+			},
+			{
+				"lat": 30.667, "lon": 87.568,
+				"name": "Diana Log #18 <span class=\"datamap-explorer-note-id\">(ID: 630)</span>",
+				"description": "Teleport command: <code>cheat spi 257639 -132587 4482</code>",
+				"id": "expnote-diana-18"
+			},
+			{
+				"lat": 16.419, "lon": 65.168,
+				"name": "Diana Log #19 <span class=\"datamap-explorer-note-id\">(ID: 631)</span>",
+				"description": "Teleport command: <code>cheat spi 104019 -230297 4597</code>",
+				"id": "expnote-diana-19"
+			},
+			{
+				"lat": 11.254, "lon": 51.997,
+				"name": "Diana Log #20 <span class=\"datamap-explorer-note-id\">(ID: 632)</span>",
+				"description": "Teleport command: <code>cheat spi 13693 -265723 -2403</code>",
+				"id": "expnote-diana-20"
+			},
+			{
+				"lat": 17.062, "lon": 36.547,
+				"name": "Diana Log #21 <span class=\"datamap-explorer-note-id\">(ID: 633)</span>",
+				"description": "Teleport command: <code>cheat spi -92262 -225889 14881</code>",
+				"id": "expnote-diana-21"
+			},
+			{
+				"lat": 3.921, "lon": 26.076,
+				"name": "Diana Log #22 <span class=\"datamap-explorer-note-id\">(ID: 634)</span>",
+				"description": "Teleport command: <code>cheat spi -164074 -316009 -3743</code>",
+				"id": "expnote-diana-22"
+			},
+			{
+				"lat": 8.089, "lon": 39.477,
+				"name": "Diana Log #23 <span class=\"datamap-explorer-note-id\">(ID: 635)</span>",
+				"description": "Teleport command: <code>cheat spi -72167 -287426 9195</code>",
+				"id": "expnote-diana-23"
+			},
+			{
+				"lat": 0.939, "lon": 40.324,
+				"name": "Diana Log #24 <span class=\"datamap-explorer-note-id\">(ID: 636)</span>",
+				"description": "Teleport command: <code>cheat spi -66357 -336460 1520</code>",
+				"id": "expnote-diana-24"
+			},
+			{
+				"lat": -7.122, "lon": 42.466,
+				"name": "Diana Log #25 <span class=\"datamap-explorer-note-id\">(ID: 637)</span>",
+				"description": "Teleport command: <code>cheat spi -51666 -391744 9404</code>",
+				"id": "expnote-diana-25"
+			},
+			{
+				"lat": -11.133, "lon": 56.716,
+				"name": "Diana Log #26 <span class=\"datamap-explorer-note-id\">(ID: 638)</span>",
+				"description": "Teleport command: <code>cheat spi 46055 -419252 5677</code>",
+				"id": "expnote-diana-26"
+			},
+			{
+				"lat": -1.017, "lon": 58.896,
+				"name": "Diana Log #27 <span class=\"datamap-explorer-note-id\">(ID: 639)</span>",
+				"description": "Teleport command: <code>cheat spi 61009 -349877 8379</code>",
+				"id": "expnote-diana-27"
+			},
+			{
+				"lat": -6.158, "lon": 36.115,
+				"name": "Diana Log #28 <span class=\"datamap-explorer-note-id\">(ID: 640)</span>",
+				"description": "Teleport command: <code>cheat spi -95225 -385134 15024</code>",
+				"id": "expnote-diana-28"
+			},
+			{
+				"lat": 1.494, "lon": 43.743,
+				"name": "Diana Log #29 <span class=\"datamap-explorer-note-id\">(ID: 641)</span>",
+				"description": "Teleport command: <code>cheat spi -42911 -332653 26342</code>",
+				"id": "expnote-diana-29"
+			},
+			{
+				"lat": -4.748, "lon": 48.568,
+				"name": "Diana Log #30 <span class=\"datamap-explorer-note-id\">(ID: 642)</span>",
+				"description": "Teleport command: <code>cheat spi -9819 -375459 36342</code>",
+				"id": "expnote-diana-30"
+			},
+			{
+				"lat": 60.355, "lon": 71.351,
+				"name": "Santiago's Log #1 <span class=\"datamap-explorer-note-id\">(ID: 643)</span>",
+				"description": "Teleport command: <code>cheat spi 146422 71014 -25961</code>",
+				"id": "expnote-santiago-01"
+			},
+			{
+				"lat": 60.988, "lon": 48.08,
+				"name": "Santiago's Log #2 <span class=\"datamap-explorer-note-id\">(ID: 644)</span>",
+				"description": "Teleport command: <code>cheat spi -13167 75356 -32677</code>",
+				"id": "expnote-santiago-02"
+			},
+			{
+				"lat": 58.497, "lon": 23.177,
+				"name": "Santiago's Log #3 <span class=\"datamap-explorer-note-id\">(ID: 645)</span>",
+				"description": "Teleport command: <code>cheat spi -183954 58273 -31512</code>",
+				"id": "expnote-santiago-03"
+			},
+			{
+				"lat": 56.95, "lon": 50.182,
+				"name": "Santiago's Log #4 <span class=\"datamap-explorer-note-id\">(ID: 646)</span>",
+				"description": "Teleport command: <code>cheat spi 1247 47666 -36682</code>",
+				"id": "expnote-santiago-04"
+			},
+			{
+				"lat": 60.027, "lon": 54.321,
+				"name": "Santiago's Log #5 <span class=\"datamap-explorer-note-id\">(ID: 647)</span>",
+				"description": "Teleport command: <code>cheat spi 29630 68765 -23062</code>",
+				"id": "expnote-santiago-05"
+			},
+			{
+				"lat": 57.638, "lon": 33.856,
+				"name": "Santiago's Log #6 <span class=\"datamap-explorer-note-id\">(ID: 648)</span>",
+				"description": "Teleport command: <code>cheat spi -110718 52379 -7287</code>",
+				"id": "expnote-santiago-06"
+			},
+			{
+				"lat": 60.888, "lon": 39.149,
+				"name": "Santiago's Log #7 <span class=\"datamap-explorer-note-id\">(ID: 649)</span>",
+				"description": "Teleport command: <code>cheat spi -74418 74667 -35307</code>",
+				"id": "expnote-santiago-07"
+			},
+			{
+				"lat": 53.103, "lon": 41.591,
+				"name": "Santiago's Log #8 <span class=\"datamap-explorer-note-id\">(ID: 650)</span>",
+				"description": "Teleport command: <code>cheat spi -57667 21283 -23864</code>",
+				"id": "expnote-santiago-08"
+			},
+			{
+				"lat": 57.629, "lon": 42.794,
+				"name": "Santiago's Log #9 <span class=\"datamap-explorer-note-id\">(ID: 651)</span>",
+				"description": "Teleport command: <code>cheat spi -49419 52321 -35947</code>",
+				"id": "expnote-santiago-09"
+			},
+			{
+				"lat": 55.305, "lon": 54.326,
+				"name": "Santiago's Log #10 <span class=\"datamap-explorer-note-id\">(ID: 652)</span>",
+				"description": "Teleport command: <code>cheat spi 29671 36381 -23123</code>",
+				"id": "expnote-santiago-10"
+			},
+			{
+				"lat": 54.574, "lon": 62.792,
+				"name": "Santiago's Log #11 <span class=\"datamap-explorer-note-id\">(ID: 653)</span>",
+				"description": "Teleport command: <code>cheat spi 87730 31369 -24488</code>",
+				"id": "expnote-santiago-11"
+			},
+			{
+				"lat": 51.92, "lon": 78.764,
+				"name": "Santiago's Log #12 <span class=\"datamap-explorer-note-id\">(ID: 654)</span>",
+				"description": "Teleport command: <code>cheat spi 197264 13171 -45335</code>",
+				"id": "expnote-santiago-12"
+			},
+			{
+				"lat": 61.328, "lon": 72.846,
+				"name": "Santiago's Log #13 <span class=\"datamap-explorer-note-id\">(ID: 655)</span>",
+				"description": "Teleport command: <code>cheat spi 156677 77685 -24912</code>",
+				"id": "expnote-santiago-13"
+			},
+			{
+				"lat": 68.394, "lon": 64.56,
+				"name": "Santiago's Log #14 <span class=\"datamap-explorer-note-id\">(ID: 656)</span>",
+				"description": "Teleport command: <code>cheat spi 99855 126146 -28228</code>",
+				"id": "expnote-santiago-14"
+			},
+			{
+				"lat": 80.004, "lon": 50.243,
+				"name": "Santiago's Log #15 <span class=\"datamap-explorer-note-id\">(ID: 657)</span>",
+				"description": "Teleport command: <code>cheat spi 1665 205768 -36557</code>",
+				"id": "expnote-santiago-15"
+			},
+			{
+				"lat": 89.493, "lon": 35.416,
+				"name": "Santiago's Log #16 <span class=\"datamap-explorer-note-id\">(ID: 658)</span>",
+				"description": "Teleport command: <code>cheat spi -100014 270846 -22887</code>",
+				"id": "expnote-santiago-16"
+			},
+			{
+				"lat": 75.404, "lon": 28.559,
+				"name": "Santiago's Log #17 <span class=\"datamap-explorer-note-id\">(ID: 659)</span>",
+				"description": "Teleport command: <code>cheat spi -147041 174220 -33218</code>",
+				"id": "expnote-santiago-17"
+			},
+			{
+				"lat": 79.797, "lon": 14.577,
+				"name": "Santiago's Log #18 <span class=\"datamap-explorer-note-id\">(ID: 660)</span>",
+				"description": "Teleport command: <code>cheat spi -242932 204350 -32505</code>",
+				"id": "expnote-santiago-18"
+			},
+			{
+				"lat": 60.22, "lon": 29.768,
+				"name": "Santiago's Log #19 <span class=\"datamap-explorer-note-id\">(ID: 661)</span>",
+				"description": "Teleport command: <code>cheat spi -138754 70089 -33190</code>",
+				"id": "expnote-santiago-19"
+			},
+			{
+				"lat": 48.845, "lon": 28.523,
+				"name": "Santiago's Log #20 <span class=\"datamap-explorer-note-id\">(ID: 662)</span>",
+				"description": "Teleport command: <code>cheat spi -147286 -7921 -22709</code>",
+				"id": "expnote-santiago-20"
+			},
+			{
+				"lat": 44.35, "lon": 33.593,
+				"name": "Santiago's Log #21 <span class=\"datamap-explorer-note-id\">(ID: 663)</span>",
+				"description": "Teleport command: <code>cheat spi -112520 -38745 -18124</code>",
+				"id": "expnote-santiago-21"
+			},
+			{
+				"lat": 41.528, "lon": 41.057,
+				"name": "Santiago's Log #22 <span class=\"datamap-explorer-note-id\">(ID: 664)</span>",
+				"description": "Teleport command: <code>cheat spi -61333 -58101 -9524</code>",
+				"id": "expnote-santiago-22"
+			},
+			{
+				"lat": 50.697, "lon": 32.795,
+				"name": "Santiago's Log #23 <span class=\"datamap-explorer-note-id\">(ID: 665)</span>",
+				"description": "Teleport command: <code>cheat spi -117990 4779 -22568</code>",
+				"id": "expnote-santiago-23"
+			},
+			{
+				"lat": 42.782, "lon": 37.905,
+				"name": "Santiago's Log #24 <span class=\"datamap-explorer-note-id\">(ID: 666)</span>",
+				"description": "Teleport command: <code>cheat spi -82949 -49502 -21523</code>",
+				"id": "expnote-santiago-24"
+			},
+			{
+				"lat": 50.71, "lon": 64.65,
+				"name": "Santiago's Log #25 <span class=\"datamap-explorer-note-id\">(ID: 667)</span>",
+				"description": "Teleport command: <code>cheat spi 100468 4867 -24468</code>",
+				"id": "expnote-santiago-25"
+			},
+			{
+				"lat": 46.525, "lon": 62.52,
+				"name": "Santiago's Log #26 <span class=\"datamap-explorer-note-id\">(ID: 668)</span>",
+				"description": "Teleport command: <code>cheat spi 85860 -23835 -1525</code>",
+				"id": "expnote-santiago-26"
+			},
+			{
+				"lat": 46.71, "lon": 58.702,
+				"name": "Santiago's Log #27 <span class=\"datamap-explorer-note-id\">(ID: 669)</span>",
+				"description": "Teleport command: <code>cheat spi 59679 -22564 -5059</code>",
+				"id": "expnote-santiago-27"
+			},
+			{
+				"lat": 34.199, "lon": 50.961,
+				"name": "Santiago's Log #28 <span class=\"datamap-explorer-note-id\">(ID: 670)</span>",
+				"description": "Teleport command: <code>cheat spi 6593 -108362 -16324</code>",
+				"id": "expnote-santiago-28"
+			},
+			{
+				"lat": 39.08, "lon": 37.124,
+				"name": "Santiago's Log #29 <span class=\"datamap-explorer-note-id\">(ID: 671)</span>",
+				"description": "Teleport command: <code>cheat spi -88302 -74892 -19042</code>",
+				"id": "expnote-santiago-29"
+			},
+			{
+				"lat": 49.313, "lon": 30.386,
+				"name": "Santiago's Log #30 <span class=\"datamap-explorer-note-id\">(ID: 672)</span>",
+				"description": "Teleport command: <code>cheat spi -134512 -4713 -14953</code>",
+				"id": "expnote-santiago-30"
+			},
+			{
+				"lat": 69.117, "lon": 5.296,
+				"name": "Bob's Wasteland Tale #1 <span class=\"datamap-explorer-note-id\">(ID: 1270)</span>",
+				"description": "Teleport command: <code>cheat spi -306583 131107 -26081</code>",
+				"id": "expnote-bobs-01"
+			},
+			{
+				"lat": 96.941, "lon": 29.178,
+				"name": "Bob's Wasteland Tale #2 <span class=\"datamap-explorer-note-id\">(ID: 1271)</span>",
+				"description": "Teleport command: <code>cheat spi -142800 321919 -39799</code>",
+				"id": "expnote-bobs-02"
+			},
+			{
+				"lat": 61.396, "lon": 53.423,
+				"name": "Bob's Wasteland Tale #3 <span class=\"datamap-explorer-note-id\">(ID: 1272)</span>",
+				"description": "Teleport command: <code>cheat spi 23476 78155 -18806</code>",
+				"id": "expnote-bobs-03"
+			},
+			{
+				"lat": 92.014, "lon": 64.92,
+				"name": "Bob's Wasteland Tale #4 <span class=\"datamap-explorer-note-id\">(ID: 1273)</span>",
+				"description": "Teleport command: <code>cheat spi 102320 288135 -25217</code>",
+				"id": "expnote-bobs-04"
+			},
+			{
+				"lat": 77.587, "lon": 89.233,
+				"name": "Bob's Wasteland Tale #5 <span class=\"datamap-explorer-note-id\">(ID: 1274)</span>",
+				"description": "Teleport command: <code>cheat spi 269063 189193 -19105</code>",
+				"id": "expnote-bobs-05"
+			},
+			{
+				"lat": 44.103, "lon": 63.055,
+				"name": "Bob's Wasteland Tale #6 <span class=\"datamap-explorer-note-id\">(ID: 1275)</span>",
+				"description": "Teleport command: <code>cheat spi 89531 -40443 -7997</code>",
+				"id": "expnote-bobs-06"
+			},
+			{
+				"lat": 23.392, "lon": 40.593,
+				"name": "Bob's Wasteland Tale #7 <span class=\"datamap-explorer-note-id\">(ID: 1276)</span>",
+				"description": "Teleport command: <code>cheat spi -64516 -182475 -11408</code>",
+				"id": "expnote-bobs-07"
+			},
+			{
+				"lat": 47.051, "lon": 36.808,
+				"name": "Bob's Wasteland Tale #8 <span class=\"datamap-explorer-note-id\">(ID: 1277)</span>",
+				"description": "Teleport command: <code>cheat spi -90473 -20221 -4007</code>",
+				"id": "expnote-bobs-08"
+			},
+			{
+				"lat": 36.457, "lon": 8.226,
+				"name": "Bob's Wasteland Tale #9 <span class=\"datamap-explorer-note-id\">(ID: 1278)</span>",
+				"description": "Teleport command: <code>cheat spi -286489 -92881 -21070</code>",
+				"id": "expnote-bobs-09"
+			},
+			{
+				"lat": 4.519, "lon": 28.936,
+				"name": "Bob's Wasteland Tale #10 <span class=\"datamap-explorer-note-id\">(ID: 1279)</span>",
+				"description": "Teleport command: <code>cheat spi -144457 -311910 -1932</code>",
+				"id": "expnote-bobs-10"
+			}
+		],
+		"dossier": [
+			{
+				"lat": 21.1, "lon": 8.75,
+				"name": "Gacha Dossier <span class=\"datamap-explorer-note-id\">(ID: 673)</span>",
+				"description": "Teleport command: <code>cheat spi -282895 -198197 -109342</code>",
+				"id": "dossier-gacha"
+			},
+			{
+				"lat": 17.485, "lon": 51.365,
+				"name": "Gasbags Dossier <span class=\"datamap-explorer-note-id\">(ID: 674)</span>",
+				"description": "Teleport command: <code>cheat spi 9360 -222987 -11287</code>",
+				"id": "dossier-gasbags"
+			},
+			{
+				"lat": 17.799, "lon": 78.374,
+				"name": "Managarmr Dossier <span class=\"datamap-explorer-note-id\">(ID: 675)</span>",
+				"description": "Teleport command: <code>cheat spi 194590 -220835 18306</code>",
+				"id": "dossier-managarmr"
+			},
+			{
+				"lat": 5.551, "lon": 82.732,
+				"name": "Snow Owl Dossier <span class=\"datamap-explorer-note-id\">(ID: 676)</span>",
+				"description": "Teleport command: <code>cheat spi 224479 -304830 34392</code>",
+				"id": "dossier-snow-owl"
+			},
+			{
+				"lat": 93.966, "lon": 77.569,
+				"name": "Velonasaur Dossier <span class=\"datamap-explorer-note-id\">(ID: 677)</span>",
+				"description": "Teleport command: <code>cheat spi 189066 301519 -19537</code>",
+				"id": "dossier-velonasaur"
+			},
+			{
+				"lat": 56.958, "lon": 95.999,
+				"name": "Corrupted Dossier <span class=\"datamap-explorer-note-id\">(ID: 678)</span>",
+				"description": "Teleport command: <code>cheat spi 315462 47716 -348</code>",
+				"id": "dossier-corrupted"
+			},
+			{
+				"lat": 53.367, "lon": 18.978,
+				"name": "Mek Dossier <span class=\"datamap-explorer-note-id\">(ID: 682)</span>",
+				"description": "Teleport command: <code>cheat spi -212750 23092 -21844</code>",
+				"id": "dossier-mek"
+			},
+			{
+				"lat": -6.47, "lon": 40.625,
+				"name": "MegaMek Dossier <span class=\"datamap-explorer-note-id\">(ID: 683)</span>",
+				"description": "Teleport command: <code>cheat spi -64293 -387268 11027</code>",
+				"id": "dossier-megamek"
+			},
+			{
+				"lat": 52.502, "lon": 73.343,
+				"name": "Enforcer Dossier <span class=\"datamap-explorer-note-id\">(ID: 684)</span>",
+				"description": "Teleport command: <code>cheat spi 160083 17157 -44296</code>",
+				"id": "dossier-enforcer"
+			},
+			{
+				"lat": 58.232, "lon": 48.968,
+				"name": "Scout Dossier <span class=\"datamap-explorer-note-id\">(ID: 685)</span>",
+				"description": "Teleport command: <code>cheat spi -7079 56454 -37086</code>",
+				"id": "dossier-scout"
+			},
+			{
+				"lat": 56.287, "lon": 71.075,
+				"name": "Armadoggo Dossier <span class=\"datamap-explorer-note-id\">(ID: 1282)</span>",
+				"description": "Teleport command: <code>cheat spi 144531 43115 -29633</code>",
+				"id": "dossier-armadoggo"
+			},
+			{
+				"lat": 21.113, "lon": 49.388,
+				"name": "Dreadnoughtus Dossier <span class=\"datamap-explorer-note-id\">(ID: 1283)</span>",
+				"description": "Teleport command: <code>cheat spi -4200 -198110 -17283</code>",
+				"id": "dossier-dreadnoughtus"
+			}
+		],
+		"glitch": [
+			{
+				"lat": 90.638, "lon": 10.396,
+				"name": "HLN-A Discovery #12 <span class=\"datamap-explorer-note-id\">(ID: 699)</span>",
+				"description": "Teleport command: <code>cheat spi -271605 278694 -44531</code>",
+				"id": "glitch-hlna-12"
+			},
+			{
+				"lat": 24.106, "lon": 10.335,
+				"name": "HLN-A Discovery #13 <span class=\"datamap-explorer-note-id\">(ID: 700)</span>",
+				"description": "Teleport command: <code>cheat spi -272020 -177581 -24222</code>",
+				"id": "glitch-hlna-13"
+			},
+			{
+				"lat": 7.208, "lon": 58.684,
+				"name": "HLN-A Discovery #14 <span class=\"datamap-explorer-note-id\">(ID: 701)</span>",
+				"description": "Teleport command: <code>cheat spi 59558 -293466 14088</code>",
+				"id": "glitch-hlna-14"
+			},
+			{
+				"lat": 53.925, "lon": 80.962,
+				"name": "HLN-A Discovery #15 <span class=\"datamap-explorer-note-id\">(ID: 702)</span>",
+				"description": "Teleport command: <code>cheat spi 212336 26918 -44127</code>",
+				"id": "glitch-hlna-15"
+			},
+			{
+				"lat": 45.795, "lon": 8.724,
+				"name": "Genesis 2 Chronicles #16 <span class=\"datamap-explorer-note-id\">(ID: 868)</span>",
+				"description": "Teleport command: <code>cheat spi -283069 -28839 -25288</code>",
+				"id": "glitch-gen2-16"
+			},
+			{
+				"lat": 14.86, "lon": 13.647,
+				"name": "Genesis 2 Chronicles #17 <span class=\"datamap-explorer-note-id\">(ID: 869)</span>",
+				"description": "Teleport command: <code>cheat spi -249306 -240992 -67779</code>",
+				"id": "glitch-gen2-17"
+			},
+			{
+				"lat": 49.358, "lon": 58.805,
+				"name": "Genesis 2 Chronicles #18 <span class=\"datamap-explorer-note-id\">(ID: 870)</span>",
+				"description": "Teleport command: <code>cheat spi 60384 -4404 -20595</code>",
+				"id": "glitch-gen2-18"
+			},
+			{
+				"lat": 85.687, "lon": 97.2,
+				"name": "Genesis 2 Chronicles #19 <span class=\"datamap-explorer-note-id\">(ID: 871)</span>",
+				"description": "Teleport command: <code>cheat spi 323696 244741 -26407</code>",
+				"id": "glitch-gen2-19"
+			},
+			{
+				"lat": 7.892, "lon": 89.315,
+				"name": "Genesis 2 Chronicles #20 <span class=\"datamap-explorer-note-id\">(ID: 872)</span>",
+				"description": "Teleport command: <code>cheat spi 269623 -288776 38116</code>",
+				"id": "glitch-gen2-20"
+			}
+		],
+		"cave-crate cave cg:1 Ccc:b": [
+			{
+				"lat": 1.645, "lon": 42.143,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, EX, lvl 25)"
+			},
+			{
+				"lat": -1.044, "lon": 45.813,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, EX, lvl 25)"
+			}
+		],
+		"cave-crate cave cg:1 Ccc:y": [
+			{
+				"lat": 2.471, "lon": 46.613,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, EX, lvl 45)"
+			},
+			{
+				"lat": 2.903, "lon": 48.953,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, EX, lvl 45)"
+			}
+		],
+		"cave-crate cave cg:1 Ccc:r": [
+			{
+				"lat": 6.428, "lon": 47.372,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, EX, lvl 65)"
+			},
+			{
+				"lat": 7.442, "lon": 50.001,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, EX, lvl 65)"
+			},
+			{
+				"lat": 6.436, "lon": 45.67,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, EX, lvl 65)"
+			}
+		],
+		"cave-crate cave cg:3 Ccc:b": [
+			{
+				"lat": 102.65, "lon": 84.136,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, EX, lvl 25)"
+			},
+			{
+				"lat": 102.116, "lon": 86.272,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, EX, lvl 25)"
+			}
+		],
+		"cave-crate cave cg:3 Ccc:y": [
+			{
+				"lat": 93.799, "lon": 94.323,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, EX, lvl 45)"
+			},
+			{
+				"lat": 96.9, "lon": 93.141,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, EX, lvl 45)"
+			}
+		],
+		"cave-crate cave cg:3 Ccc:r": [
+			{
+				"lat": 101.563, "lon": 91.203,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, EX, lvl 65)"
+			},
+			{
+				"lat": 102.939, "lon": 96.934,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, EX, lvl 65)"
+			},
+			{
+				"lat": 100.115, "lon": 84.723,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, EX, lvl 65)"
+			}
+		],
+		"cave-crate cave cg:5 Ccc:b": [
+			{
+				"lat": 9.554, "lon": 98.293,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, EX, lvl 25)"
+			},
+			{
+				"lat": 8.957, "lon": 87.521,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, EX, lvl 25)"
+			}
+		],
+		"cave-crate cave cg:5 Ccc:y": [
+			{
+				"lat": 16.608, "lon": 84.507,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, EX, lvl 45)"
+			},
+			{
+				"lat": 14.086, "lon": 97.399,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, EX, lvl 45)"
+			}
+		],
+		"cave-crate cave cg:5 Ccc:r": [
+			{
+				"lat": 4.352, "lon": 90.813,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, EX, lvl 65)"
+			},
+			{
+				"lat": 17.085, "lon": 94.123,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, EX, lvl 65)"
+			},
+			{
+				"lat": 14.857, "lon": 94.722,
+				"isWikitext": true,
+				"description": "Respawns 14.29% of time approx. every 60 min to 120 min.\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, EX, lvl 65)"
+			}
+		],
+		"artifact cave cc:growth": [
+			{
+				"lat": 7.422, "lon": 49.116,
+				"isWikitext": true,
+				"name": "Artifact of Growth",
+				"description": "Respawns approx. every 10 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:chaos": [
+			{
+				"lat": 101.247, "lon": 94.386,
+				"isWikitext": true,
+				"name": "Artifact of Chaos",
+				"description": "Respawns approx. every 10 min (30 min with single-player settings)."
+			}
+		],
+		"artifact cave cc:void": [
+			{
+				"lat": 7.459, "lon": 89.629,
+				"isWikitext": true,
+				"name": "Artifact of the Void",
+				"description": "Respawns approx. every 10 min (30 min with single-player settings)."
+			}
+		],
+		"orbital-supply-drops": [
+			{
+				"lat": 22.262, "lon": 48.017,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 27.036, "lon": 53.22,
+				"isWikitext": true,
+				"description": "* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* Element Node (Gamma)\n* Element Node (Beta)"
+			},
+			{
+				"lat": 68.36, "lon": 61.505,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* Element Node (Gamma)\n* Element Node (Beta)"
+			},
+			{
+				"lat": 53.906, "lon": 88.704,
+				"isWikitext": true,
+				"description": "* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* Element Node (Gamma)\n* Element Node (Beta)"
+			},
+			{
+				"lat": 91.014, "lon": 24.563,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* Element Node (Gamma)\n* Element Node (Beta)"
+			},
+			{
+				"lat": 74.333, "lon": 35.862,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* Element Node (Gamma)\n* Element Node (Beta)"
+			},
+			{
+				"lat": 10.686, "lon": 13.432,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* Element Node (Gamma)\n* Element Node (Beta)"
+			},
+			{
+				"lat": 18.138, "lon": 55.825,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* Element Node (Gamma)\n* Element Node (Beta)"
+			},
+			{
+				"lat": 14.301, "lon": 24.713,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* <span style=\"color:#52438d\">Purple</span> (OSD, Legendary)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 71.741, "lon": 57.346,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* Element Node (Gamma)\n* Element Node (Beta)"
+			},
+			{
+				"lat": 75.637, "lon": 42.468,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* Element Node (Gamma)\n* Element Node (Beta)"
+			},
+			{
+				"lat": 87.191, "lon": 39.121,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* <span style=\"color:#52438d\">Purple</span> (OSD, Legendary)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 23.266, "lon": 39.598,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 69.688, "lon": 41.847,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 51.306, "lon": 13.797,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 59.961, "lon": 97.218,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 32.979, "lon": 46.642,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 12.862, "lon": 33.268,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* <span style=\"color:#52438d\">Purple</span> (OSD, Legendary)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 68.155, "lon": 35.507,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* Element Node (Gamma)\n* Element Node (Beta)"
+			},
+			{
+				"lat": 70.813, "lon": 27.972,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 25.97, "lon": 38.083,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 62.529, "lon": 74.929,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 37.504, "lon": 73.024,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* <span style=\"color:#52438d\">Purple</span> (OSD, Legendary)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 42.417, "lon": 7.139,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* <span style=\"color:#52438d\">Purple</span> (OSD, Legendary)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 17.977, "lon": 6.085,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 54.921, "lon": 9.345,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 42.15, "lon": 82.104,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 69.425, "lon": 49.278,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 45.364, "lon": 91.461,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* <span style=\"color:#52438d\">Purple</span> (OSD, Legendary)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 83.51, "lon": 58.47,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 30.838, "lon": 52.667,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* Element Node (Gamma)\n* Element Node (Beta)"
+			},
+			{
+				"lat": 32.339, "lon": 7.768,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 31.914, "lon": 38.757,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 37.751, "lon": 29.786,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 25.47, "lon": 59.462,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* <span style=\"color:#52438d\">Purple</span> (OSD, Legendary)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 38.279, "lon": 23.233,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 33.569, "lon": 59.197,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* <span style=\"color:#52438d\">Purple</span> (OSD, Legendary)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 63.807, "lon": 30.296,
+				"isWikitext": true,
+				"description": "\n* <span style=\"color:#5362a9\">Blue</span> (OSD, Gamma)\n* <span style=\"color:#889159\">Yellow</span> (OSD, Beta)\n* <span style=\"color:#a24e5a\">Red</span> (OSD, Alpha)\n* <span style=\"color:#52438d\">Purple</span> (OSD, Legendary)\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			}
+		],
+		"element-nodes": [
+			{
+				"lat": 11.53, "lon": 6.504,
+				"isWikitext": true,
+				"description": "\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			},
+			{
+				"lat": 73.695, "lon": 12.671,
+				"isWikitext": true,
+				"description": "\n* Element Node (Gamma)"
+			},
+			{
+				"lat": 31.89, "lon": 34.989,
+				"isWikitext": true,
+				"description": "\n* Element Node (Gamma)\n* Element Node (Beta)\n* Element Node (Alpha)"
+			}
+		],
+		"city-terminal": [
+			{ "lat": 43.546, "lon": 56.058 },
+			{ "lat": 47.711, "lon": 40.934 },
+			{ "lat": 64.896, "lon": 10.839 },
+			{ "lat": 59.514, "lon": 33.981 },
+			{ "lat": 49.831, "lon": 74.193 },
+			{ "lat": 43.487, "lon": 30.774 },
+			{ "lat": 51.401, "lon": 66.006 },
+			{ "lat": 52.512, "lon": 47.79 },
+			{ "lat": 52.061, "lon": 47.79 },
+			{ "lat": 46.235, "lon": 46.201 },
+			{ "lat": 47.357, "lon": 59.523 },
+			{ "lat": 62.278, "lon": 97.625 },
+			{ "lat": 44.906, "lon": 46.66 },
+			{ "lat": 45.474, "lon": 46.66 },
+			{ "lat": 53.703, "lon": 22.446 },
+			{ "lat": 47.113, "lon": 49.924 },
+			{ "lat": 40.333, "lon": 97.465 },
+			{ "lat": 46.846, "lon": 53.48 },
+			{ "lat": 26.701, "lon": 19.601 },
+			{ "lat": 46.276, "lon": 37.719 },
+			{ "lat": 50.732, "lon": 37.084 },
+			{ "lat": 74.319, "lon": 40.846 },
+			{ "lat": 17.926, "lon": 93.665 },
+			{ "lat": 74.48, "lon": 68.752 },
+			{ "lat": 72.027, "lon": 90.524 },
+			{ "lat": 86.475, "lon": 96.997 },
+			{ "lat": 95.962, "lon": 71.596 }
+		],
+		"playerSpawns-SanctuaryCentral": [
+			{ "lat": 39.7, "lon": 46 },
+			{ "lat": 39.4, "lon": 43.5 },
+			{ "lat": 45.4, "lon": 41.1 },
+			{ "lat": 46.6, "lon": 54.4 },
+			{ "lat": 40.3, "lon": 42.3 },
+			{ "lat": 47.3, "lon": 42.3 },
+			{ "lat": 53.9, "lon": 43.6 },
+			{ "lat": 51.9, "lon": 38.3 },
+			{ "lat": 45, "lon": 40.9 },
+			{ "lat": 43.4, "lon": 51.7 },
+			{ "lat": 49.9, "lon": 52.2 },
+			{ "lat": 50.3, "lon": 52.3 },
+			{ "lat": 46.5, "lon": 51.9 },
+			{ "lat": 49.5, "lon": 55.2 },
+			{ "lat": 43, "lon": 55 },
+			{ "lat": 41.3, "lon": 48 }
+		],
+		"playerSpawns-SanctuaryEast": [
+			{ "lat": 51.6, "lon": 67.1 },
+			{ "lat": 53.8, "lon": 68.3 },
+			{ "lat": 54.2, "lon": 63.4 },
+			{ "lat": 51.4, "lon": 60.2 },
+			{ "lat": 49.7, "lon": 58.7 },
+			{ "lat": 45.4, "lon": 63.9 },
+			{ "lat": 45.3, "lon": 57.4 },
+			{ "lat": 51, "lon": 60.6 },
+			{ "lat": 51.8, "lon": 59.8 },
+			{ "lat": 50.3, "lon": 74.3 },
+			{ "lat": 49.1, "lon": 74.3 },
+			{ "lat": 50.4, "lon": 70.6 },
+			{ "lat": 51.8, "lon": 66.2 },
+			{ "lat": 51.4, "lon": 65.1 },
+			{ "lat": 46.6, "lon": 70.4 },
+			{ "lat": 50.5, "lon": 72.8 },
+			{ "lat": 52.2, "lon": 69.8 }
+		],
+		"playerSpawns-SanctuarySouthEast": [
+			{ "lat": 55.4, "lon": 64.7 },
+			{ "lat": 54.9, "lon": 57.5 },
+			{ "lat": 53.4, "lon": 50.6 },
+			{ "lat": 59.3, "lon": 57.8 },
+			{ "lat": 57.7, "lon": 44.4 },
+			{ "lat": 57.3, "lon": 43.3 },
+			{ "lat": 55.5, "lon": 45.1 },
+			{ "lat": 53.9, "lon": 51.2 },
+			{ "lat": 59.3, "lon": 55.8 },
+			{ "lat": 59.8, "lon": 50.3 },
+			{ "lat": 60, "lon": 48.6 },
+			{ "lat": 56.3, "lon": 54.6 }
+		],
+		"playerSpawns-SanctuarySouth": [
+			{ "lat": 56.9, "lon": 36.6 },
+			{ "lat": 56.1, "lon": 39.8 },
+			{ "lat": 60.1, "lon": 38.5 },
+			{ "lat": 54.3, "lon": 33.1 },
+			{ "lat": 59.3, "lon": 39.7 },
+			{ "lat": 61.1, "lon": 37.4 },
+			{ "lat": 55, "lon": 33.3 },
+			{ "lat": 55.6, "lon": 40.2 },
+			{ "lat": 61.8, "lon": 41.8 }
+		],
+		"playerSpawns-SanctuaryWest": [
+			{ "lat": 51.4, "lon": 36.4 },
+			{ "lat": 42.6, "lon": 37.8 },
+			{ "lat": 41.9, "lon": 34.9 },
+			{ "lat": 45.2, "lon": 32.6 },
+			{ "lat": 55.5, "lon": 33.5 },
+			{ "lat": 54.1, "lon": 26.1 },
+			{ "lat": 48.5, "lon": 30.5 },
+			{ "lat": 49.1, "lon": 25.6 },
+			{ "lat": 52.8, "lon": 26.8 },
+			{ "lat": 47.1, "lon": 33.1 },
+			{ "lat": 51.5, "lon": 30.2 },
+			{ "lat": 43.3, "lon": 32.1 }
+		],
+		"playerSpawns-SunkenForestCentral": [
+			{ "lat": 14.4, "lon": 19.3 },
+			{ "lat": 19.3, "lon": 14.9 },
+			{ "lat": 21.8, "lon": 9.8 },
+			{ "lat": 19.2, "lon": 14.1 },
+			{ "lat": 16.6, "lon": 11.6 },
+			{ "lat": 19.7, "lon": 8.2 },
+			{ "lat": 21.8, "lon": 8.8 },
+			{ "lat": 13, "lon": 14.4 },
+			{ "lat": 14.7, "lon": 18 }
+		],
+		"playerSpawns-SunkenForestEast": [
+			{ "lat": 11.3, "lon": 27.2 },
+			{ "lat": 6.8, "lon": 28.8 },
+			{ "lat": 5.1, "lon": 27.4 },
+			{ "lat": 2.8, "lon": 25.9 },
+			{ "lat": 6.9, "lon": 21.4 },
+			{ "lat": 5.9, "lon": 17.5 },
+			{ "lat": 9.4, "lon": 17.7 },
+			{ "lat": 11.6, "lon": 21.2 },
+			{ "lat": 25.6, "lon": 22.5 },
+			{ "lat": 2.2, "lon": 15.7 },
+			{ "lat": 1.7, "lon": 22.6 },
+			{ "lat": 13.8, "lon": 30.5 },
+			{ "lat": 13.2, "lon": 23 }
+		],
+		"playerSpawns-SunkenForestWest": [
+			{ "lat": 25.8, "lon": 2.2 },
+			{ "lat": 15.4, "lon": 1.2 },
+			{ "lat": 11.2, "lon": 0.6 },
+			{ "lat": 5.3, "lon": 7.4 },
+			{ "lat": 4.9, "lon": 10.1 },
+			{ "lat": 11.4, "lon": -0.4 },
+			{ "lat": 24.5, "lon": 9.9 },
+			{ "lat": 22.1, "lon": 2.5 },
+			{ "lat": 26.1, "lon": 6.4 },
+			{ "lat": 26.2, "lon": 7.9 },
+			{ "lat": 23.3, "lon": 8.3 },
+			{ "lat": 25.3, "lon": 5.1 }
+		],
+		"playerSpawns-SunkenForestUpper": [
+			{ "lat": 15, "lon": 17 },
+			{ "lat": 12.9, "lon": 7.4 },
+			{ "lat": 23, "lon": 12.3 }
+		],
+		"playerSpawns-SunkenForestLower": [
+			{ "lat": 28, "lon": 18.4 },
+			{ "lat": 28.1, "lon": 13.8 },
+			{ "lat": 26.3, "lon": 23.1 },
+			{ "lat": 31.1, "lon": 19.5 },
+			{ "lat": 26.5, "lon": 6.8 }
+		],
+		"playerSpawns-DesertNorth": [
+			{ "lat": 82.8, "lon": 76.3 },
+			{ "lat": 81.3, "lon": 76.2 },
+			{ "lat": 81.3, "lon": 76.7 },
+			{ "lat": 80.7, "lon": 77.4 },
+			{ "lat": 80.5, "lon": 80.4 },
+			{ "lat": 81.8, "lon": 73.8 },
+			{ "lat": 81.1, "lon": 76.8 },
+			{ "lat": 80.8, "lon": 77.1 },
+			{ "lat": 80.3, "lon": 78.6 },
+			{ "lat": 80.7, "lon": 79.2 },
+			{ "lat": 80.6, "lon": 79.6 },
+			{ "lat": 83.2, "lon": 80.7 }
+		],
+		"playerSpawns-DesertEast": [
+			{ "lat": 82.3, "lon": 87.2 },
+			{ "lat": 81.7, "lon": 87.5 },
+			{ "lat": 81.9, "lon": 89.5 },
+			{ "lat": 81.9, "lon": 91.1 },
+			{ "lat": 83.2, "lon": 88.2 },
+			{ "lat": 82.9, "lon": 88.7 },
+			{ "lat": 84.6, "lon": 87.5 },
+			{ "lat": 81.6, "lon": 86.9 },
+			{ "lat": 82, "lon": 89.7 },
+			{ "lat": 81.8, "lon": 90.8 },
+			{ "lat": 83, "lon": 91.2 },
+			{ "lat": 81.4, "lon": 85.8 }
+		],
+		"playerSpawns-DesertSouth": [
+			{ "lat": 88.4, "lon": 76.1 },
+			{ "lat": 86.6, "lon": 79.1 },
+			{ "lat": 87.3, "lon": 80.4 },
+			{ "lat": 90.7, "lon": 79.4 },
+			{ "lat": 86.5, "lon": 79.7 },
+			{ "lat": 89.2, "lon": 81.5 },
+			{ "lat": 90.5, "lon": 79.8 },
+			{ "lat": 89.6, "lon": 79.9 },
+			{ "lat": 86.9, "lon": 84.2 },
+			{ "lat": 86.9, "lon": 84.2 },
+			{ "lat": 86.9, "lon": 83.6 },
+			{ "lat": 90.1, "lon": 78.5 }
+		],
+		"playerSpawns-SnowNorth": [
+			{ "lat": 6.7, "lon": 89.7 },
+			{ "lat": 2.9, "lon": 87 },
+			{ "lat": 1.7, "lon": 80.5 },
+			{ "lat": 1.6, "lon": 79 },
+			{ "lat": 3, "lon": 77 },
+			{ "lat": 6, "lon": 73.7 },
+			{ "lat": 14.1, "lon": 83 },
+			{ "lat": 14.1, "lon": 80.1 },
+			{ "lat": 16.4, "lon": 74.7 },
+			{ "lat": 14.1, "lon": 76.4 },
+			{ "lat": 8.2, "lon": 77.7 },
+			{ "lat": 8.3, "lon": 69.4 },
+			{ "lat": 5.5, "lon": 70.3 }
+		],
+		"playerSpawns-SnowEast": [
+			{ "lat": 10.4, "lon": 95 },
+			{ "lat": 13.9, "lon": 96.5 },
+			{ "lat": 15.4, "lon": 95.7 },
+			{ "lat": 14.6, "lon": 93.9 },
+			{ "lat": 12.2, "lon": 96.2 }
+		],
+		"playerSpawns-SnowSouth": [
+			{ "lat": 17.2, "lon": 86.8 },
+			{ "lat": 18.5, "lon": 85.2 },
+			{ "lat": 19.3, "lon": 82.2 },
+			{ "lat": 22.5, "lon": 86.7 },
+			{ "lat": 27.9, "lon": 78.9 },
+			{ "lat": 26.4, "lon": 79.5 },
+			{ "lat": 22.5, "lon": 70.6 },
+			{ "lat": 21.7, "lon": 68.3 },
+			{ "lat": 20.1, "lon": 72.7 },
+			{ "lat": 31.5, "lon": 86.4 },
+			{ "lat": 30.4, "lon": 85.7 },
+			{ "lat": 22.3, "lon": 70.5 },
+			{ "lat": 18.9, "lon": 67.6 },
+			{ "lat": 22.9, "lon": 69.7 },
+			{ "lat": 23.2, "lon": 70.4 }
+		]
+	}
+}

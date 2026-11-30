@@ -1,0 +1,973 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.3.json",
+	"include": [
+		"Data:Maps/Standard group definitions",
+		"Data:Maps/Loot crate icons",
+		"Data:Maps/Lost Colony Caves/ASA"
+	],
+	"background": { "image": "Lost Colony Map ASA.jpg" },
+	"settings": { "enableSearch": true },
+	"groups": {
+		"playerSpawns-SouthTundra": {
+			"name": "Spawn: South Tundra",
+			"fillColor": "#de00bd",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-NorthTundra": {
+			"name": "Spawn: North Tundra",
+			"fillColor": "#ae00de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-WestTundra": {
+			"name": "Spawn: West Tundra",
+			"fillColor": "#ae99de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-NorthMountains": {
+			"name": "Spawn: North Mountains",
+			"fillColor": "#5900de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-SouthMountains": {
+			"name": "Spawn: South Mountains",
+			"fillColor": "#00dbd4",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-EastMountains": {
+			"name": "Spawn: East Mountains",
+			"fillColor": "#00d994",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-City": {
+			"name": "Spawn: City",
+			"fillColor": "#00de4a",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		}
+	},
+	"markers": {
+		"lost-colony-terminal": [
+			{
+				"lat": 18.623, "lon": 75.922,
+				"name": "Boss Teleporter",
+				"description": "Gives you acces to the Bossfight",
+				"image": "ASA Lost Colony Boss Teleport.jpg"
+			}
+		],
+		"LC-city-teleporter": [
+			{
+				"lat": 47.326, "lon": 50.541,
+				"name": "City Teleporter - ruined city",
+				"description": "Connects to the teleporter: City Teleporter - lower city"
+			},
+			{
+				"lat": 46.509, "lon": 53.212,
+				"name": "City Teleporter - lower city",
+				"description": "Connects to the teleporter: City Teleporter - ruined city"
+			},
+			{
+				"lat": 37.069, "lon": 64.622,
+				"name": "City Teleporter - lower city east",
+				"description": "Connects to the teleporter: City Teleporter - upper city east"
+			},
+			{
+				"lat": 33.448, "lon": 60.362,
+				"name": "City Teleporter - lower city west",
+				"description": "Connects to the teleporter: City Teleporter - upper city west"
+			},
+			{
+				"lat": 53.943, "lon": 59.016,
+				"name": "City Teleporter - upper city east",
+				"description": "Connects to the teleporter: City Teleporter - lower city east"
+			},
+			{
+				"lat": 40.838, "lon": 46.672,
+				"name": "City Teleporter - upper city west",
+				"description": "Connects to the teleporter: City Teleporter - lower city west"
+			}
+		],
+		"dossier": [
+			{
+				"lat": 47.783, "lon": 93.582,
+				"name": "Ossidon Dossier <span class=\"datamap-explorer-note-id\">(ID: 1326)</span>",
+				"description": "Teleport command: <code>cheat spi 355628 -18087 31107 7.30 -15.04</code>",
+				"image": "ASA Lost Colony ExpNote ID 1326.jpg"
+			},
+			{
+				"lat": 65.134, "lon": 82.135,
+				"name": "Gloon Dossier <span class=\"datamap-explorer-note-id\">(ID: 1328)</span>",
+				"description": "Teleport command: <code>cheat spi 262225 123493 26557 61.49 -7.28</code>",
+				"image": "ASA Lost Colony ExpNote ID 1328.jpg"
+			},
+			{
+				"lat": 97.625, "lon": 75.431,
+				"name": "Malwyn Dossier <span class=\"datamap-explorer-note-id\">(ID: 1329)</span>",
+				"description": "Teleport command: <code>cheat spi 207514 388618 4690 49.24 -4.97</code>",
+				"image": "ASA Lost Colony ExpNote ID 1329.jpg"
+			},
+			{
+				"lat": 93.569, "lon": 44.826,
+				"name": "Aureliax Dossier <span class=\"datamap-explorer-note-id\">(ID: 1330)</span>",
+				"description": "Teleport command: <code>cheat spi -42217 355524 -43046 3.22 -17.68</code>",
+				"image": "ASA Lost Colony ExpNote ID 1330.jpg"
+			},
+			{
+				"lat": 84.547, "lon": 11.197,
+				"name": "Veilwyn Dossier <span class=\"datamap-explorer-note-id\">(ID: 1331)</span>",
+				"description": "Teleport command: <code>cheat spi -316632 281901 -49959 -56.85 -9.65</code>",
+				"image": "ASA Lost Colony ExpNote ID 1331.jpg"
+			},
+			{
+				"lat": 76.912, "lon": 19.041,
+				"name": "Solwyn Dossier <span class=\"datamap-explorer-note-id\">(ID: 1332)</span>",
+				"description": "Teleport command: <code>cheat spi -252628 219598 -49730 -64.62 -10.62</code>",
+				"image": "ASA Lost Colony ExpNote ID 1332.jpg"
+			},
+			{
+				"lat": 55.136, "lon": 49.206,
+				"name": "Gigadesmodus Dossier <span class=\"datamap-explorer-note-id\">(ID: 1333)</span>",
+				"description": "Teleport command: <code>cheat spi -6478 41910 -337148 -93.09 -26.77</code></br>This note is in the Bossarena.",
+				"image": "ASA Lost Colony ExpNote ID 1333.jpg"
+			},
+			{
+				"lat": 54.314, "lon": 55.903,
+				"name": "Thrall Dossier <span class=\"datamap-explorer-note-id\">(ID: 1335)</span>",
+				"description": "Teleport command: <code>cheat spi 48169 35200 -338477 84.49 -22.56</code></br>This note is in the Bossarena.",
+				"image": "ASA Lost Colony ExpNote ID 1335.jpg"
+			}
+		],
+		"explorer-note": [
+			{
+				"lat": 92.1, "lon": 13.552,
+				"name": "Rockwell #1 <span class=\"datamap-explorer-note-id\">(ID: 1291)</span>",
+				"description": "Teleport command: <code>cheat spi -297414 343539 -54847 -123.21 -15.78</code>",
+				"image": "ASA Lost Colony ExpNote ID 1291.jpg"
+			},
+			{
+				"lat": 96.662, "lon": 10.47,
+				"name": "Rockwell #2 <span class=\"datamap-explorer-note-id\">(ID: 1292)</span>",
+				"description": "Teleport command: <code>cheat spi -322564 380764 -52130 -12.15 -33.73</code>",
+				"image": "ASA Lost Colony ExpNote ID 1292.jpg"
+			},
+			{
+				"lat": 84.637, "lon": 16.827,
+				"name": "Rockwell #3 <span class=\"datamap-explorer-note-id\">(ID: 1293)</span>",
+				"description": "Teleport command: <code>cheat spi -270694 282638 -42669 -157.36 -36.40</code>",
+				"image": "ASA Lost Colony ExpNote ID 1293.jpg"
+			},
+			{
+				"lat": 51.716, "lon": 36.1,
+				"name": "Rockwell #4 <span class=\"datamap-explorer-note-id\">(ID: 1294)</span>",
+				"description": "Teleport command: <code>cheat spi -113426 13999 -63971 -107.02 -19.69</code>",
+				"image": "ASA Lost Colony ExpNote ID 1294.jpg"
+			},
+			{
+				"lat": 38.796, "lon": 48.357,
+				"name": "Rockwell #5 <span class=\"datamap-explorer-note-id\">(ID: 1295)</span>",
+				"description": "Teleport command: <code>cheat spi -13410 -91422 2776 154.82 -13.55</code>",
+				"image": "ASA Lost Colony ExpNote ID 1295.jpg"
+			},
+			{
+				"lat": 35.005, "lon": 48.634,
+				"name": "Rockwell #6 <span class=\"datamap-explorer-note-id\">(ID: 1296)</span>",
+				"description": "Teleport command: <code>cheat spi -11147 -122363 8050 137.49 -16.31</code>",
+				"image": "ASA Lost Colony ExpNote ID 1296.jpg"
+			},
+			{
+				"lat": 53.284, "lon": 61.242,
+				"name": "Rockwell #7 <span class=\"datamap-explorer-note-id\">(ID: 1297)</span>",
+				"description": "Teleport command: <code>cheat spi 91732 26795 8379 -97.57 -23.33</code>",
+				"image": "ASA Lost Colony ExpNote ID 1297.jpg"
+			},
+			{
+				"lat": 47.154, "lon": 63.967,
+				"name": "Rockwell #8 <span class=\"datamap-explorer-note-id\">(ID: 1298)</span>",
+				"description": "Teleport command: <code>cheat spi 113969 -23225 7765 58.44 -13.88</code>",
+				"image": "ASA Lost Colony ExpNote ID 1298.jpg"
+			},
+			{
+				"lat": 25.559, "lon": 77.268,
+				"name": "Rockwell #9 <span class=\"datamap-explorer-note-id\">(ID: 1299)</span>",
+				"description": "Teleport command: <code>cheat spi 222510 -199436 -6345 -82.64 -17.37</code>",
+				"image": "ASA Lost Colony ExpNote ID 1299.jpg"
+			},
+			{
+				"lat": 52.548, "lon": 59.894,
+				"name": "Rockwell #10 <span class=\"datamap-explorer-note-id\">(ID: 1300)</span>",
+				"description": "Teleport command: <code>cheat spi 80736 20794 -340027 -110.14 -25.93</code></br>This note is in the Bossarena.",
+				"image": "ASA Lost Colony ExpNote ID 1300.jpg"
+			},
+			{
+				"lat": 39.2, "lon": 51.188,
+				"name": "Darius #1 <span class=\"datamap-explorer-note-id\">(ID: 1301)</span>",
+				"description": "Teleport command: <code>cheat spi 9692 -88127 -12057 -37.22 -8.84</code>",
+				"image": "ASA Lost Colony ExpNote ID 1301.jpg"
+			},
+			{
+				"lat": 39.815, "lon": 61.047,
+				"name": "Darius #2 <span class=\"datamap-explorer-note-id\">(ID: 1302)</span>",
+				"description": "Teleport command: <code>cheat spi 90143 -83109 -24970 32.39 -19.22</code>",
+				"image": "ASA Lost Colony ExpNote ID 1302.jpg"
+			},
+			{
+				"lat": 43.738, "lon": 63.994,
+				"name": "Darius #3 <span class=\"datamap-explorer-note-id\">(ID: 1303)</span>",
+				"description": "Teleport command: <code>cheat spi 114188 -51096 -2348 -128.82 -3.31</code>",
+				"image": "ASA Lost Colony ExpNote ID 1303.jpg"
+			},
+			{
+				"lat": 20.798, "lon": 63.713,
+				"name": "Darius #4 <span class=\"datamap-explorer-note-id\">(ID: 1304)</span>",
+				"description": "Teleport command: <code>cheat spi 111902 -238291 23141 156.36 -11.04</code>",
+				"image": "ASA Lost Colony ExpNote ID 1304.jpg"
+			},
+			{
+				"lat": 40.538, "lon": 76.731,
+				"name": "Darius #5 <span class=\"datamap-explorer-note-id\">(ID: 1305)</span>",
+				"description": "Teleport command: <code>cheat spi 218121 -77213 4846 -148.46 -13.98</code>",
+				"image": "ASA Lost Colony ExpNote ID 1305.jpg"
+			},
+			{
+				"lat": 51.239, "lon": 93.086,
+				"name": "Darius #6 <span class=\"datamap-explorer-note-id\">(ID: 1306)</span>",
+				"description": "Teleport command: <code>cheat spi 351585 10113 27062 -89.94 1.62</code>",
+				"image": "ASA Lost Colony ExpNote ID 1306.jpg"
+			},
+			{
+				"lat": 12.562, "lon": 44.464,
+				"name": "Darius #7 <span class=\"datamap-explorer-note-id\">(ID: 1307)</span>",
+				"description": "Teleport command: <code>cheat spi -45177 -305494 30011 112.71 -16.44</code>",
+				"image": "ASA Lost Colony ExpNote ID 1307.jpg"
+			},
+			{
+				"lat": 47.441, "lon": 49.196,
+				"name": "Darius #8 <span class=\"datamap-explorer-note-id\">(ID: 1308)</span>",
+				"description": "Teleport command: <code>cheat spi -6559 -20879 -61940 136.46 -20.20</code>",
+				"image": "ASA Lost Colony ExpNote ID 1308.jpg"
+			},
+			{
+				"lat": 18.123, "lon": 22.46,
+				"name": "Darius #9 <span class=\"datamap-explorer-note-id\">(ID: 1309)</span>",
+				"description": "Teleport command: <code>cheat spi -224728 -260118 -55207 -162.56 -11.60</code>",
+				"image": "ASA Lost Colony ExpNote ID 1309.jpg"
+			},
+			{
+				"lat": 60.923, "lon": 59.975,
+				"name": "Darius #10 <span class=\"datamap-explorer-note-id\">(ID: 1310)</span>",
+				"description": "Teleport command: <code>cheat spi 81396 89132 -31996 74.56 0.31</code>",
+				"image": "ASA Lost Colony ExpNote ID 1310.jpg"
+			}
+		],
+		"defend-outpost": [
+			{
+				"lat": 40.418, "lon": 10.5,
+				"name": "Large Defend Outpost",
+				"description": "this location can spawn up to large defend outposts"
+			},
+			{
+				"lat": 69.473, "lon": 6.829,
+				"name": "Large Defend Outpost",
+				"description": "this location can spawn up to large defend outposts"
+			},
+			{
+				"lat": 62.381, "lon": 12.361,
+				"name": "Small Defend Outpost",
+				"description": "this location can spawn up to small defend outposts"
+			},
+			{
+				"lat": 77.666, "lon": 5.441,
+				"name": "Large Defend Outpost",
+				"description": "this location can spawn up to large defend outposts"
+			},
+			{
+				"lat": 68.856, "lon": 22.862,
+				"name": "Small Defend Outpost",
+				"description": "this location can spawn up to small defend outposts"
+			},
+			{
+				"lat": 97.949, "lon": 13.259,
+				"name": "Small Defend Outpost",
+				"description": "this location can spawn up to small defend outposts"
+			},
+			{
+				"lat": 59.957, "lon": 30.869,
+				"name": "Large Defend Outpost",
+				"description": "this location can spawn up to large defend outposts"
+			},
+			{
+				"lat": 56.871, "lon": 38.115,
+				"name": "Small Defend Outpost",
+				"description": "this location can spawn up to small defend outposts"
+			},
+			{
+				"lat": 22.819, "lon": 11.561,
+				"name": "Large Defend Outpost",
+				"description": "this location can spawn up to large defend outposts"
+			},
+			{
+				"lat": 70.359, "lon": 67.276,
+				"name": "Small Defend Outpost",
+				"description": "this location can spawn up to small defend outposts"
+			},
+			{
+				"lat": 85.186, "lon": 86.966,
+				"name": "Small Defend Outpost",
+				"description": "this location can spawn up to small defend outposts"
+			}
+		],
+		"attack-outpost": [
+			{
+				"lat": 39.485, "lon": 3.212,
+				"name": "Large Attack Outpost",
+				"description": "this location can spawn up to large attack outposts"
+			},
+			{
+				"lat": 54.594, "lon": 4.596,
+				"name": "Large Attack Outpost",
+				"description": "this location can spawn up to large attack outposts"
+			},
+			{
+				"lat": 93.765, "lon": 28.027,
+				"name": "Medium Attack Outpost",
+				"description": "this location can spawn up to medium attack outposts"
+			},
+			{
+				"lat": 40.373, "lon": 28.481,
+				"name": "Medium Attack Outpost",
+				"description": "this location can spawn up to medium attack outposts"
+			},
+			{
+				"lat": 73.703, "lon": 61.543,
+				"name": "Small Attack Outpost",
+				"description": "this location can spawn up to small attack outposts"
+			},
+			{
+				"lat": 91.298, "lon": 92.346,
+				"name": "Medium Attack Outpost",
+				"description": "this location can spawn up to medium attack outposts"
+			},
+			{
+				"lat": 94.478, "lon": 95.246,
+				"name": "Small Attack Outpost",
+				"description": "this location can spawn up to small attack outposts"
+			},
+			{
+				"lat": 91.283, "lon": 85.851,
+				"name": "Small Attack Outpost",
+				"description": "this location can spawn up to small attack outposts"
+			},
+			{
+				"lat": 70.176, "lon": 86.109,
+				"name": "Medium Attack Outpost",
+				"description": "this location can spawn up to medium attack outposts"
+			},
+			{
+				"lat": 50.257, "lon": 90.586,
+				"name": "Small Attack Outpost",
+				"description": "this location can spawn up to small attack outposts"
+			},
+			{
+				"lat": 42.222, "lon": 52.052,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 43.588, "lon": 56.09,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 48.813, "lon": 57,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 40.838, "lon": 58.897,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 37.563, "lon": 58.683,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 38.306, "lon": 57.025,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 34.843, "lon": 52.688,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 32.011, "lon": 58.752,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 33.914, "lon": 59.302,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 36.288, "lon": 63.359,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 38.387, "lon": 62.626,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 43.873, "lon": 65.608,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 38.662, "lon": 67.495,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 35.926, "lon": 58.426,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 41.225, "lon": 63.66,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 40.465, "lon": 66.398,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 30.14, "lon": 62.797,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 26.519, "lon": 61.369,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 25.585, "lon": 63.224,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 23.227, "lon": 61.029,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 44.261, "lon": 59.913,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 32.702, "lon": 64.322,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 40.069, "lon": 72.379,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 33.644, "lon": 79.297,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 36.676, "lon": 73.367,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 35.763, "lon": 74.123,
+				"name": "City Attack Outpost"
+			},
+			{
+				"lat": 37.606, "lon": 78.203,
+				"name": "City Attack Outpost"
+			}
+		],
+		"ressource-outpost": [
+			{ "lat": 95.962, "lon": 27.335 },
+			{ "lat": 76.317, "lon": 95.257 },
+			{ "lat": 95.327, "lon": 5.136 },
+			{ "lat": 73.798, "lon": 15.912 },
+			{ "lat": 62.48, "lon": 5.428 },
+			{ "lat": 44.497, "lon": 6.826 },
+			{ "lat": 4.078, "lon": 16.409 },
+			{ "lat": 33.589, "lon": 28.511 },
+			{ "lat": 2.792, "lon": 51.742 },
+			{ "lat": 15.943, "lon": 41.513 },
+			{ "lat": 62.785, "lon": 69.941 },
+			{ "lat": 57.691, "lon": 91.461 },
+			{ "lat": 69.398, "lon": 95.955 },
+			{ "lat": 76.422, "lon": 92.291 },
+			{ "lat": 95.471, "lon": 85.026 },
+			{ "lat": 97.408, "lon": 76.029 },
+			{ "lat": 88.211, "lon": 45.906 },
+			{ "lat": 95.284, "lon": 33.911 },
+			{ "lat": 90.315, "lon": 19.488 },
+			{ "lat": 86.297, "lon": 5.411 },
+			{ "lat": 38.7, "lon": 15.7 },
+			{ "lat": 96, "lon": 27.4 }
+		],
+		"cave-crate cave cg:0 Ccc:bry": [
+			{
+				"lat": 47.263, "lon": 26.837,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 51.142, "lon": 21.428,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 47.454, "lon": 25.367,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 48.44, "lon": 23.904,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 54.253, "lon": 21.959,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 55.285, "lon": 20.852,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 55.422, "lon": 25.004,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 54.761, "lon": 28.122,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 50.29, "lon": 26.238,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 44.523, "lon": 25.781,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 53.522, "lon": 25.06,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			}
+		],
+		"cave-crate cave cg:1 Ccc:bry": [
+			{
+				"lat": 84.63, "lon": 71.938,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 91.39, "lon": 67.743,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 89.089, "lon": 68.896,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 91.854, "lon": 69.871,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 92.378, "lon": 71.48,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 90.484, "lon": 71.866,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 93.922, "lon": 70.091,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 95.17, "lon": 67.325,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 96.564, "lon": 66.924,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 90.804, "lon": 69.937,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 92.603, "lon": 68.574,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			}
+		],
+		"cave-crate cave cg:2 Ccc:bry": [
+			{
+				"lat": 5.429, "lon": 29.998,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 8.138, "lon": 31.557,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 6.554, "lon": 30.404,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 8.076, "lon": 30.366,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 7.802, "lon": 33.087,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 5.56, "lon": 32.775,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 6.387, "lon": 31.086,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 4.54, "lon": 32.881,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 3.493, "lon": 32.167,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 4.209, "lon": 31.527,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 5.242, "lon": 32.212,
+				"isWikitext": true,
+				"description": "Respawns 9.09% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Cave, Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Cave, Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Cave, Tier 3, lvl 60, Lost Colony table)"
+			}
+		],
+		"surface-crate cg:3 cc:bry": [
+			{
+				"lat": 45.028, "lon": 52.694,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 42.091, "lon": 52.777,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 41.837, "lon": 50.55,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 40.82, "lon": 52.282,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 38.487, "lon": 54.424,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 35.657, "lon": 55.941,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 40.29, "lon": 62.717,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 42.191, "lon": 63.904,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 43.066, "lon": 60.184,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 47.556, "lon": 56.982,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 46.678, "lon": 55.812,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 46.17, "lon": 57.619,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 48.082, "lon": 63.716,
+				"isWikitext": true,
+				"description": "Respawns 7.69% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			}
+		],
+		"surface-crate cg:4 cc:bry": [
+			{
+				"lat": 43.212, "lon": 69.686,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 34.616, "lon": 62.739,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 37.604, "lon": 60.654,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 38.64, "lon": 64.058,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 24.664, "lon": 62.02,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 27.73, "lon": 64.221,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 32.404, "lon": 69.808,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 35.173, "lon": 71.734,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 34.838, "lon": 73.273,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 36.31, "lon": 72.594,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 37.325, "lon": 73.403,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 35.611, "lon": 75.71,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 38.55, "lon": 78.559,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 34.284, "lon": 78.004,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 33.518, "lon": 76.094,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 24.158, "lon": 59.666,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 24.965, "lon": 60.752,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 28.985, "lon": 59.199,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 32.815, "lon": 64.825,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 32.584, "lon": 67.387,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			},
+			{
+				"lat": 21.944, "lon": 61.727,
+				"isWikitext": true,
+				"description": "Respawns 4.76% of time approx. every 60 min to 120 min.\n* <span style=\"color:#5362a9\">Blue</span> (Tier 1, lvl 35, Lost Colony table)\n* <span style=\"color:#889159\">Yellow</span> (Tier 2, lvl 45, Lost Colony table)\n* <span style=\"color:#a24e5a\">Red</span> (Tier 3, lvl 60, Lost Colony table)"
+			}
+		],
+		"playerSpawns-SouthTundra": [
+			{ "lat": 96.3, "lon": 2.5 },
+			{ "lat": 90.9, "lon": 5.1 },
+			{ "lat": 86, "lon": 2.6 },
+			{ "lat": 96.7, "lon": 8.9 },
+			{ "lat": 95.9, "lon": 1.8 },
+			{ "lat": 89.6, "lon": 3 },
+			{ "lat": 96.6, "lon": 5.4 },
+			{ "lat": 96.7, "lon": 4.4 },
+			{ "lat": 93.8, "lon": 2.6 },
+			{ "lat": 89.7, "lon": 4.7 },
+			{ "lat": 89.3, "lon": 4.8 },
+			{ "lat": 89.4, "lon": 2.9 },
+			{ "lat": 90.1, "lon": 3.5 },
+			{ "lat": 88.3, "lon": 2.7 },
+			{ "lat": 93.9, "lon": 4.4 },
+			{ "lat": 96.1, "lon": 5.8 },
+			{ "lat": 94.2, "lon": 3.1 },
+			{ "lat": 95, "lon": 7.9 }
+		],
+		"playerSpawns-NorthTundra": [
+			{ "lat": 13.1, "lon": 10.3 },
+			{ "lat": 8.1, "lon": 4.8 },
+			{ "lat": 15.2, "lon": 7.6 },
+			{ "lat": 16.5, "lon": 4.1 },
+			{ "lat": 13.5, "lon": 2.5 },
+			{ "lat": 11.5, "lon": 3.5 },
+			{ "lat": 10.4, "lon": 2.6 },
+			{ "lat": 7.9, "lon": 5 },
+			{ "lat": 7, "lon": 4.2 },
+			{ "lat": 6, "lon": 7.1 },
+			{ "lat": 7.5, "lon": 10.9 },
+			{ "lat": 10.6, "lon": 5.6 },
+			{ "lat": 10.8, "lon": 5.6 },
+			{ "lat": 16.5, "lon": 4.9 },
+			{ "lat": 16.3, "lon": 4.8 }
+		],
+		"playerSpawns-WestTundra": [
+			{ "lat": 76.6, "lon": 14.1 },
+			{ "lat": 71.8, "lon": 14.7 },
+			{ "lat": 77.7, "lon": 9.5 },
+			{ "lat": 66.8, "lon": 4.3 },
+			{ "lat": 70.2, "lon": 8.1 },
+			{ "lat": 71.5, "lon": 14.6 },
+			{ "lat": 68.6, "lon": 7.6 },
+			{ "lat": 70.1, "lon": 7.8 },
+			{ "lat": 63.3, "lon": 11.6 },
+			{ "lat": 71.7, "lon": 6.2 },
+			{ "lat": 63, "lon": 7.2 },
+			{ "lat": 69.4, "lon": 6.5 },
+			{ "lat": 65.9, "lon": 5.6 },
+			{ "lat": 77.1, "lon": 4.6 },
+			{ "lat": 67.1, "lon": 5.9 },
+			{ "lat": 80.2, "lon": 1.8 }
+		],
+		"playerSpawns-NorthMountains": [
+			{ "lat": 4.1, "lon": 46.8 },
+			{ "lat": 2.7, "lon": 46.6 },
+			{ "lat": 2.6, "lon": 42.2 },
+			{ "lat": 5.7, "lon": 48.2 },
+			{ "lat": 6.7, "lon": 50.7 },
+			{ "lat": 5.8, "lon": 53.2 },
+			{ "lat": 4.4, "lon": 57.4 },
+			{ "lat": 2.1, "lon": 53.1 },
+			{ "lat": 4.7, "lon": 44.4 },
+			{ "lat": 4.2, "lon": 45.4 },
+			{ "lat": 8.3, "lon": 44.1 },
+			{ "lat": 10.3, "lon": 41.2 },
+			{ "lat": 11.1, "lon": 42.6 },
+			{ "lat": 11, "lon": 45.1 },
+			{ "lat": 12.1, "lon": 43.6 },
+			{ "lat": 12.7, "lon": 42.7 },
+			{ "lat": 13.3, "lon": 42.8 },
+			{ "lat": 13.9, "lon": 44 },
+			{ "lat": 12.6, "lon": 44.6 },
+			{ "lat": 13.5, "lon": 39.3 },
+			{ "lat": 14.8, "lon": 41.4 },
+			{ "lat": 17.4, "lon": 39.3 }
+		],
+		"playerSpawns-SouthMountains": [
+			{ "lat": 95.1, "lon": 57.4 },
+			{ "lat": 96.1, "lon": 55.8 },
+			{ "lat": 94.9, "lon": 58.5 },
+			{ "lat": 94.5, "lon": 60.8 },
+			{ "lat": 94.9, "lon": 61.5 },
+			{ "lat": 94.6, "lon": 64.2 }
+		],
+		"playerSpawns-EastMountains": [
+			{ "lat": 65.1, "lon": 83.8 },
+			{ "lat": 62.6, "lon": 85.6 },
+			{ "lat": 64.7, "lon": 85.6 },
+			{ "lat": 64.7, "lon": 85.3 },
+			{ "lat": 61.6, "lon": 84.1 },
+			{ "lat": 62.2, "lon": 84.7 },
+			{ "lat": 62.3, "lon": 86.4 },
+			{ "lat": 67, "lon": 83.9 },
+			{ "lat": 67.1, "lon": 84.1 },
+			{ "lat": 67.1, "lon": 84 },
+			{ "lat": 65.8, "lon": 82.4 },
+			{ "lat": 61.9, "lon": 84.4 },
+			{ "lat": 62.7, "lon": 82.9 },
+			{ "lat": 75.4, "lon": 91.7 },
+			{ "lat": 76.5, "lon": 95 },
+			{ "lat": 78.7, "lon": 97.9 },
+			{ "lat": 82.3, "lon": 98.7 },
+			{ "lat": 84.3, "lon": 98.9 },
+			{ "lat": 87.8, "lon": 98.3 }
+		],
+		"playerSpawns-City": [
+			{ "lat": 47, "lon": 49.2 },
+			{ "lat": 48.1, "lon": 51.1 },
+			{ "lat": 49.4, "lon": 52.2 },
+			{ "lat": 48.2, "lon": 48.1 },
+			{ "lat": 49.1, "lon": 47.3 },
+			{ "lat": 48.4, "lon": 45.8 },
+			{ "lat": 52.4, "lon": 49 },
+			{ "lat": 52, "lon": 49.4 },
+			{ "lat": 49.4, "lon": 50.9 }
+		]
+	}
+}

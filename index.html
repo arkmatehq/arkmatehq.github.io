@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arkify</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HOME SCREEN: pick which game -->
+  <div id="home" class="home">
+    <h1>Ark<span>ify</span></h1>
+    <p>Taming, breeding and maps for ARK. Which game are you playing?</p>
+    <div class="game-choice">
+      <button data-game="ase">
+        <strong>Evolved</strong>
+        <small>ARK: Survival Evolved</small>
+      </button>
+      <button data-game="asa">
+        <strong>Ascended</strong>
+        <small>ARK: Survival Ascended</small>
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN APP: sidebar + top bar + page -->
+  <div id="app" class="app" hidden>
+    <aside class="sidebar">
+      <div class="logo">Ark<span>ify</span></div>
+      <nav>
+        <button data-page="taming">Taming</button>
+        <button data-page="breeding">Breeding</button>
+        <button data-page="maps">Maps</button>
+      </nav>
+      <!-- Map list and filters will appear here when the Maps page is open -->
+      <div id="sidebar-extra"></div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <span id="game-name" class="game-name"></span>
+        <div class="topbar-buttons">
+          <button data-page="multipliers">Multipliers</button>
+          <button id="go-home">Home</button>
+        </div>
+      </header>
+
+      <main>
+        <section id="page-taming" class="page">
+          <h2>Taming</h2>
+
+          <!-- Step 1: multipliers must be confirmed before anything else shows -->
+          <div class="card" id="tame-mults-card">
+            <h3>Step 1: Check your server's taming multipliers</h3>
+            <div id="tame-mults" class="form-grid"></div>
+            <p class="hint">Not sure? Official servers use 1 for all of these. They're the same as in the Multipliers menu.</p>
+            <button id="tame-mults-ok" class="primary">These are right ✓</button>
+          </div>
+          <div class="card summary-bar" id="tame-mults-summary" hidden>
+            <span id="tame-mults-text"></span>
+            <button id="tame-mults-change" class="small">Change</button>
+          </div>
+
+          <div id="tame-step2" hidden>
+          <div class="card form-grid">
+            <label>Creature
+              <input id="tame-species" list="tame-species-list" placeholder="Start typing… e.g. Rex" autocomplete="off">
+            </label>
+            <label>Level (1–5000)
+              <input id="tame-level" type="number" min="1" max="5000" value="150">
+            </label>
+            <label>Food
+              <select id="tame-food"></select>
+            </label>
+            <label>How much food you have
+              <input id="tame-have" type="number" min="0" placeholder="optional">
+            </label>
+            <label class="check">
+              <input id="tame-sanguine" type="checkbox"> Sanguine Elixir (30% less food)
+            </label>
+          </div>
+          <div id="tame-result"></div>
+          </div>
+          <datalist id="tame-species-list"></datalist>
+        </section>
+        <section id="page-breeding" class="page">
+          <h2>Breeding</h2>
+
+          <!-- Step 1: multipliers must be confirmed before anything else shows -->
+          <div class="card" id="breed-mults-card">
+            <h3>Step 1: Check your server's breeding multipliers</h3>
+            <div id="breed-mults" class="form-grid"></div>
+            <p class="hint">Not sure? Official servers use 1 for all of these. They're the same as in the Multipliers menu.</p>
+            <button id="breed-mults-ok" class="primary">These are right ✓</button>
+          </div>
+          <div class="card summary-bar" id="breed-mults-summary" hidden>
+            <span id="breed-mults-text"></span>
+            <button id="breed-mults-change" class="small">Change</button>
+          </div>
+
+          <div id="breed-step2" hidden>
+            <div class="card form-grid">
+              <label>Creature
+                <input id="breed-species" list="breed-species-list" placeholder="Start typing… e.g. Rex" autocomplete="off">
+              </label>
+            </div>
+            <div id="breed-times"></div>
+            <div id="breed-parents"></div>
+            <div id="breed-odds"></div>
+            <datalist id="breed-species-list"></datalist>
+          </div>
+        </section>
+        <section id="page-maps" class="page">
+          <div class="map-header">
+            <h2 id="map-title">Maps</h2>
+            <input id="map-search" type="search" placeholder="Search… e.g. Helena, Artifact of the Hunter">
+            <div class="zoom-buttons">
+              <button id="map-zoom-in" title="Zoom in">+</button>
+              <button id="map-zoom-out" title="Zoom out">−</button>
+              <button id="map-zoom-reset" title="Show the whole map">Reset</button>
+            </div>
+          </div>
+          <div id="map-notes"></div>
+          <div class="map-layout">
+            <div id="map-wrap" class="map-wrap"></div>
+            <div id="map-details" class="card map-details"></div>
+          </div>
+          <div class="card">
+            <h3 id="map-list-title">Locations</h3>
+            <div id="map-list"></div>
+          </div>
+          <p class="hint">Locations come from the <a href="https://ark.wiki.gg" target="_blank" rel="noopener">ARK wiki</a>
+            interactive maps (CC BY-NC-SA 3.0). Scroll to zoom, drag to move around.</p>
+        </section>
+        <section id="page-multipliers" class="page">
+          <h2>Multipliers <small id="mult-game"></small></h2>
+          <p class="hint">Set these to match your server. Official servers use 1 for everything.
+            Changes save automatically, and Evolved and Ascended keep separate settings.</p>
+          <div class="presets">
+            <button id="preset-official">Official (all 1x)</button>
+            <button id="preset-event">Breeding/taming event (2x)</button>
+            <span id="mult-saved" class="saved" hidden>Saved ✓</span>
+          </div>
+          <div id="mult-form"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/maps.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1382 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"include": [
+		"Data:Maps/Standard group definitions",
+		"Data:Maps/Loot crate icons"
+	],
+	"background": { "image": "Genesis Part 1 Map ASA.jpg" },
+	"settings": { "enableSearch": true },
+	"groups": {
+		"playerSpawns-BogMedium": {
+			"name": "Spawn: Bog [Medium]",
+			"fillColor": "#ae00de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-ArcticMedium": {
+			"name": "Spawn: Arctic [Medium]",
+			"fillColor": "#ae99de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-VolcanicHard": {
+			"name": "Spawn: Volcanic [Hard]",
+			"fillColor": "#5900de",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		},
+		"playerSpawns-LunarVeryHard": {
+			"name": "Spawn: Lunar [Very Hard]",
+			"fillColor": "#00dbd4",
+			"strokeColor": "#fff",
+			"size": 13.75, "icon": "Simple Bed.png"
+		}
+	},
+	"markers": {
+		"glitch": [
+			{
+				"lat": 89.174, "lon": 20.14,
+				"name": "Story Glitch Discovery #1 <span class=\"datamap-explorer-note-id\">(ID: 703)</span>",
+				"description": "Teleport command: <code>cheat spi -244856 321231 -17373</code>",
+				"id": "glitch-story-01"
+			},
+			{
+				"lat": 77.167, "lon": 10.992,
+				"name": "Story Glitch Discovery #2 <span class=\"datamap-explorer-note-id\">(ID: 704)</span>",
+				"description": "Teleport command: <code>cheat spi -319867 222770 -28308</code>",
+				"id": "glitch-story-02"
+			},
+			{
+				"lat": 83.809, "lon": 21.98,
+				"name": "Story Glitch Discovery #3 <span class=\"datamap-explorer-note-id\">(ID: 705)</span>",
+				"description": "Teleport command: <code>cheat spi -229763 277231 -9717</code>",
+				"id": "glitch-story-03"
+			},
+			{
+				"lat": 64.501, "lon": 33.954,
+				"name": "Story Glitch Discovery #4 <span class=\"datamap-explorer-note-id\">(ID: 706)</span>",
+				"description": "Teleport command: <code>cheat spi -131581 118906 -9757</code>",
+				"id": "glitch-story-04"
+			},
+			{
+				"lat": 91.724, "lon": 39.798,
+				"name": "Story Glitch Discovery #5 <span class=\"datamap-explorer-note-id\">(ID: 707)</span>",
+				"description": "Teleport command: <code>cheat spi -83656 342137 -21752</code>",
+				"id": "glitch-story-05"
+			},
+			{
+				"lat": 82.972, "lon": 53.986,
+				"name": "Story Glitch Discovery #6 <span class=\"datamap-explorer-note-id\">(ID: 708)</span>",
+				"description": "Teleport command: <code>cheat spi 32681 270370 -27287</code>",
+				"id": "glitch-story-06"
+			},
+			{
+				"lat": 91.423, "lon": 13.396,
+				"name": "Story Glitch Discovery #7 <span class=\"datamap-explorer-note-id\">(ID: 709)</span>",
+				"description": "Teleport command: <code>cheat spi -300154 339666 -28685</code>",
+				"id": "glitch-story-07"
+			},
+			{
+				"lat": 64.632, "lon": 28.274,
+				"name": "Story Glitch Discovery #8 <span class=\"datamap-explorer-note-id\">(ID: 710)</span>",
+				"description": "Teleport command: <code>cheat spi -178154 119982 -19029</code>",
+				"id": "glitch-story-08"
+			},
+			{
+				"lat": 80.136, "lon": 84.441,
+				"name": "Story Glitch Discovery #9 <span class=\"datamap-explorer-note-id\">(ID: 711)</span>",
+				"description": "Teleport command: <code>cheat spi 282413 247118 15147</code>",
+				"id": "glitch-story-09"
+			},
+			{
+				"lat": 82.445, "lon": 82.973,
+				"name": "Story Glitch Discovery #10 <span class=\"datamap-explorer-note-id\">(ID: 712)</span>",
+				"description": "Teleport command: <code>cheat spi 270377 266049 17550</code>",
+				"id": "glitch-story-10"
+			},
+			{
+				"lat": 76.73, "lon": 82.204,
+				"name": "Story Glitch Discovery #11 <span class=\"datamap-explorer-note-id\">(ID: 713)</span>",
+				"description": "Teleport command: <code>cheat spi 264072 219186 39835</code>",
+				"id": "glitch-story-11"
+			},
+			{
+				"lat": 80.288, "lon": 93.101,
+				"name": "Story Glitch Discovery #12 <span class=\"datamap-explorer-note-id\">(ID: 714)</span>",
+				"description": "Teleport command: <code>cheat spi 353427 248363 7853</code>",
+				"id": "glitch-story-12"
+			},
+			{
+				"lat": 71.071, "lon": 94.791,
+				"name": "Story Glitch Discovery #13 <span class=\"datamap-explorer-note-id\">(ID: 715)</span>",
+				"description": "Teleport command: <code>cheat spi 367285 172781 210</code>",
+				"id": "glitch-story-13"
+			},
+			{
+				"lat": 77.072, "lon": 84.334,
+				"name": "Story Glitch Discovery #14 <span class=\"datamap-explorer-note-id\">(ID: 716)</span>",
+				"description": "Teleport command: <code>cheat spi 281537 221990 9021</code>",
+				"id": "glitch-story-14"
+			},
+			{
+				"lat": 73.113, "lon": 62.535,
+				"name": "Story Glitch Discovery #15 <span class=\"datamap-explorer-note-id\">(ID: 717)</span>",
+				"description": "Teleport command: <code>cheat spi 102788 189530 2275</code>",
+				"id": "glitch-story-15"
+			},
+			{
+				"lat": 22.161, "lon": 80.711,
+				"name": "Story Glitch Discovery #16 <span class=\"datamap-explorer-note-id\">(ID: 718)</span>",
+				"description": "Teleport command: <code>cheat spi 251828 -228280 31431</code>",
+				"id": "glitch-story-16"
+			},
+			{
+				"lat": 47.944, "lon": 80.166,
+				"name": "Story Glitch Discovery #17 <span class=\"datamap-explorer-note-id\">(ID: 719)</span>",
+				"description": "Teleport command: <code>cheat spi 247361 -16858 -25957</code>",
+				"id": "glitch-story-17"
+			},
+			{
+				"lat": 39.266, "lon": 83.144,
+				"name": "Story Glitch Discovery #18 <span class=\"datamap-explorer-note-id\">(ID: 720)</span>",
+				"description": "Teleport command: <code>cheat spi 271777 -88022 -8341</code>",
+				"id": "glitch-story-18"
+			},
+			{
+				"lat": 33.799, "lon": 96.368,
+				"name": "Story Glitch Discovery #19 <span class=\"datamap-explorer-note-id\">(ID: 721)</span>",
+				"description": "Teleport command: <code>cheat spi 380214 -132846 -8711</code>",
+				"id": "glitch-story-19"
+			},
+			{
+				"lat": 7.843, "lon": 77.257,
+				"name": "Story Glitch Discovery #20 <span class=\"datamap-explorer-note-id\">(ID: 722)</span>",
+				"description": "Teleport command: <code>cheat spi 223506 -345684 7131</code>",
+				"id": "glitch-story-20"
+			},
+			{
+				"lat": 22.52, "lon": 89.125,
+				"name": "Story Glitch Discovery #21 <span class=\"datamap-explorer-note-id\">(ID: 723)</span>",
+				"description": "Teleport command: <code>cheat spi 320824 -225337 -15906</code>",
+				"id": "glitch-story-21"
+			},
+			{
+				"lat": 8.112, "lon": 98.577,
+				"name": "Story Glitch Discovery #22 <span class=\"datamap-explorer-note-id\">(ID: 724)</span>",
+				"description": "Teleport command: <code>cheat spi 398327 -343483 -8170</code>",
+				"id": "glitch-story-22"
+			},
+			{
+				"lat": 33.009, "lon": 78.643,
+				"name": "Story Glitch Discovery #23 <span class=\"datamap-explorer-note-id\">(ID: 725)</span>",
+				"description": "Teleport command: <code>cheat spi 234870 -139328 -6190</code>",
+				"id": "glitch-story-23"
+			},
+			{
+				"lat": 41.536, "lon": 31.055,
+				"name": "Story Glitch Discovery #33 <span class=\"datamap-explorer-note-id\">(ID: 735)</span>",
+				"description": "Teleport command: <code>cheat spi -155352 -69401 -18288</code>",
+				"id": "glitch-story-33"
+			},
+			{
+				"lat": 9.541, "lon": 33.837,
+				"name": "Story Glitch Discovery #34 <span class=\"datamap-explorer-note-id\">(ID: 736)</span>",
+				"description": "Teleport command: <code>cheat spi -132534 -331762 -22228</code>",
+				"id": "glitch-story-34"
+			},
+			{
+				"lat": 13.398, "lon": 4.569,
+				"name": "Story Glitch Discovery #35 <span class=\"datamap-explorer-note-id\">(ID: 737)</span>",
+				"description": "Teleport command: <code>cheat spi -372537 -300135 -37696</code>",
+				"id": "glitch-story-35"
+			},
+			{
+				"lat": 51.165, "lon": 3.778,
+				"name": "Story Glitch Discovery #36 <span class=\"datamap-explorer-note-id\">(ID: 738)</span>",
+				"description": "Teleport command: <code>cheat spi -379017 9550 -26168</code>",
+				"id": "glitch-story-36"
+			},
+			{
+				"lat": 92.945, "lon": 63.511,
+				"name": "Tidbit Glitch Discovery #1 <span class=\"datamap-explorer-note-id\">(ID: 739)</span>",
+				"description": "Teleport command: <code>cheat spi 110793 352149 -34</code>",
+				"id": "glitch-tidbit-01"
+			},
+			{
+				"lat": 78.904, "lon": 75.553,
+				"name": "Tidbit Glitch Discovery #2 <span class=\"datamap-explorer-note-id\">(ID: 740)</span>",
+				"description": "Teleport command: <code>cheat spi 209536 237011 3065</code>",
+				"id": "glitch-tidbit-02"
+			},
+			{
+				"lat": 72.074, "lon": 86.066,
+				"name": "Tidbit Glitch Discovery #3 <span class=\"datamap-explorer-note-id\">(ID: 741)</span>",
+				"description": "Teleport command: <code>cheat spi 295744 181011 287</code>",
+				"id": "glitch-tidbit-03"
+			},
+			{
+				"lat": 70.787, "lon": 72.422,
+				"name": "Tidbit Glitch Discovery #4 <span class=\"datamap-explorer-note-id\">(ID: 742)</span>",
+				"description": "Teleport command: <code>cheat spi 183862 170450 464</code>",
+				"id": "glitch-tidbit-04"
+			},
+			{
+				"lat": 82.664, "lon": 45.108,
+				"name": "Tidbit Glitch Discovery #9 <span class=\"datamap-explorer-note-id\">(ID: 747)</span>",
+				"description": "Teleport command: <code>cheat spi -40112 267844 -16915</code>",
+				"id": "glitch-tidbit-09"
+			},
+			{
+				"lat": 75.687, "lon": 25.741,
+				"name": "Tidbit Glitch Discovery #10 <span class=\"datamap-explorer-note-id\">(ID: 748)</span>",
+				"description": "Teleport command: <code>cheat spi -198921 210634 8660</code>",
+				"id": "glitch-tidbit-10"
+			},
+			{
+				"lat": 79.785, "lon": 20.889,
+				"name": "Tidbit Glitch Discovery #11 <span class=\"datamap-explorer-note-id\">(ID: 749)</span>",
+				"description": "Teleport command: <code>cheat spi -238709 244235 -22003</code>",
+				"id": "glitch-tidbit-11"
+			},
+			{
+				"lat": 70.693, "lon": 13.207,
+				"name": "Tidbit Glitch Discovery #12 <span class=\"datamap-explorer-note-id\">(ID: 750)</span>",
+				"description": "Teleport command: <code>cheat spi -301704 169682 -11856</code>",
+				"id": "glitch-tidbit-12"
+			},
+			{
+				"lat": 17.066, "lon": 3.579,
+				"name": "Tidbit Glitch Discovery #13 <span class=\"datamap-explorer-note-id\">(ID: 751)</span>",
+				"description": "Teleport command: <code>cheat spi -380651 -270057 -32316</code>",
+				"id": "glitch-tidbit-13"
+			},
+			{
+				"lat": 38.272, "lon": 34.922,
+				"name": "Tidbit Glitch Discovery #14 <span class=\"datamap-explorer-note-id\">(ID: 752)</span>",
+				"description": "Teleport command: <code>cheat spi -123642 -96168 -32064</code>",
+				"id": "glitch-tidbit-14"
+			},
+			{
+				"lat": 27.955, "lon": 28.155,
+				"name": "Tidbit Glitch Discovery #15 <span class=\"datamap-explorer-note-id\">(ID: 753)</span>",
+				"description": "Teleport command: <code>cheat spi -179127 -180771 -16127</code>",
+				"id": "glitch-tidbit-15"
+			},
+			{
+				"lat": 1.829, "lon": 35.678,
+				"name": "Tidbit Glitch Discovery #16 <span class=\"datamap-explorer-note-id\">(ID: 754)</span>",
+				"description": "Teleport command: <code>cheat spi -117444 -395002 -21785</code>",
+				"id": "glitch-tidbit-16"
+			},
+			{
+				"lat": 41.361, "lon": 89.289,
+				"name": "Tidbit Glitch Discovery #17 <span class=\"datamap-explorer-note-id\">(ID: 755)</span>",
+				"description": "Teleport command: <code>cheat spi 322172 -70839 -29082</code>",
+				"id": "glitch-tidbit-17"
+			},
+			{
+				"lat": 41.858, "lon": 83.448,
+				"name": "Tidbit Glitch Discovery #18 <span class=\"datamap-explorer-note-id\">(ID: 756)</span>",
+				"description": "Teleport command: <code>cheat spi 274273 -66765 -15696</code>",
+				"id": "glitch-tidbit-18"
+			},
+			{
+				"lat": 13.917, "lon": 74.609,
+				"name": "Tidbit Glitch Discovery #19 <span class=\"datamap-explorer-note-id\">(ID: 757)</span>",
+				"description": "Teleport command: <code>cheat spi 201792 -295878 13268</code>",
+				"id": "glitch-tidbit-19"
+			},
+			{
+				"lat": 22.036, "lon": 88.76,
+				"name": "Tidbit Glitch Discovery #20 <span class=\"datamap-explorer-note-id\">(ID: 758)</span>",
+				"description": "Teleport command: <code>cheat spi 317830 -229309 -11760</code>",
+				"id": "glitch-tidbit-20"
+			},
+			{
+				"lat": 35.286, "lon": 17.44,
+				"name": "Tidbit Glitch Discovery #21 <span class=\"datamap-explorer-note-id\">(ID: 759)</span>",
+				"description": "Teleport command: <code>cheat spi -266990 -120654 -25962</code>",
+				"id": "glitch-tidbit-21"
+			},
+			{
+				"lat": 50.666, "lon": 21.526,
+				"name": "Tidbit Glitch Discovery #22 <span class=\"datamap-explorer-note-id\">(ID: 760)</span>",
+				"description": "Teleport command: <code>cheat spi -233484 5458 37586</code>",
+				"id": "glitch-tidbit-22"
+			},
+			{
+				"lat": 16.205, "lon": 18.932,
+				"name": "Tidbit Glitch Discovery #23 <span class=\"datamap-explorer-note-id\">(ID: 761)</span>",
+				"description": "Teleport command: <code>cheat spi -254759 -277120 25696</code>",
+				"id": "glitch-tidbit-23"
+			},
+			{
+				"lat": 19.756, "lon": 27.866,
+				"name": "Tidbit Glitch Discovery #24 <span class=\"datamap-explorer-note-id\">(ID: 762)</span>",
+				"description": "Teleport command: <code>cheat spi -181498 -248004 2623</code>",
+				"id": "glitch-tidbit-24"
+			},
+			{
+				"lat": 20.562, "lon": 21.374,
+				"name": "Tidbit Glitch Discovery #25 <span class=\"datamap-explorer-note-id\">(ID: 763)</span>",
+				"description": "Teleport command: <code>cheat spi -234738 -241389 -25690</code>",
+				"id": "glitch-tidbit-25"
+			},
+			{
+				"lat": 26.81, "lon": 4.945,
+				"name": "Tidbit Glitch Discovery #26 <span class=\"datamap-explorer-note-id\">(ID: 764)</span>",
+				"description": "Teleport command: <code>cheat spi -369449 -190158 -25567</code>",
+				"id": "glitch-tidbit-26"
+			},
+			{
+				"lat": 29.402, "lon": 10.662,
+				"name": "Tidbit Glitch Discovery #27 <span class=\"datamap-explorer-note-id\">(ID: 765)</span>",
+				"description": "Teleport command: <code>cheat spi -322575 -168902 9329</code>",
+				"id": "glitch-tidbit-27"
+			},
+			{
+				"lat": 46.628, "lon": 16.37,
+				"name": "Tidbit Glitch Discovery #28 <span class=\"datamap-explorer-note-id\">(ID: 766)</span>",
+				"description": "Teleport command: <code>cheat spi -275771 -27651 -30431</code>",
+				"id": "glitch-tidbit-28"
+			},
+			{
+				"lat": 51.077, "lon": 25.821,
+				"name": "Tidbit Glitch Discovery #29 <span class=\"datamap-explorer-note-id\">(ID: 767)</span>",
+				"description": "Teleport command: <code>cheat spi -198269 8827 -12430</code>",
+				"id": "glitch-tidbit-29"
+			},
+			{
+				"lat": 72.822, "lon": 79.347,
+				"name": "Tidbit Glitch Discovery #30 <span class=\"datamap-explorer-note-id\">(ID: 768)</span>",
+				"description": "Teleport command: <code>cheat spi 240643 187138 5545</code>",
+				"id": "glitch-tidbit-30"
+			},
+			{
+				"lat": 71.003, "lon": 82.444,
+				"name": "Tidbit Glitch Discovery #31 <span class=\"datamap-explorer-note-id\">(ID: 769)</span>",
+				"description": "Teleport command: <code>cheat spi 266038 172227 3894</code>",
+				"id": "glitch-tidbit-31"
+			},
+			{
+				"lat": 68.235, "lon": 81.636,
+				"name": "Tidbit Glitch Discovery #32 <span class=\"datamap-explorer-note-id\">(ID: 770)</span>",
+				"description": "Teleport command: <code>cheat spi 259416 149531 2</code>",
+				"id": "glitch-tidbit-32"
+			},
+			{
+				"lat": 77.617, "lon": 82.532,
+				"name": "Tidbit Glitch Discovery #33 <span class=\"datamap-explorer-note-id\">(ID: 771)</span>",
+				"description": "Teleport command: <code>cheat spi 266765 226462 12375</code>",
+				"id": "glitch-tidbit-33"
+			},
+			{
+				"lat": 78.854, "lon": 84.088,
+				"name": "Tidbit Glitch Discovery #34 <span class=\"datamap-explorer-note-id\">(ID: 772)</span>",
+				"description": "Teleport command: <code>cheat spi 279520 236606 14669</code>",
+				"id": "glitch-tidbit-34"
+			},
+			{
+				"lat": 62.541, "lon": 64.2,
+				"name": "Tidbit Glitch Discovery #35 <span class=\"datamap-explorer-note-id\">(ID: 773)</span>",
+				"description": "Teleport command: <code>cheat spi 116443 102833 8227</code>",
+				"id": "glitch-tidbit-35"
+			},
+			{
+				"lat": 79.612, "lon": 94.733,
+				"name": "Tidbit Glitch Discovery #36 <span class=\"datamap-explorer-note-id\">(ID: 774)</span>",
+				"description": "Teleport command: <code>cheat spi 366809 242818 -5270</code>",
+				"id": "glitch-tidbit-36"
+			},
+			{
+				"lat": 67.618, "lon": 83.978,
+				"name": "Tidbit Glitch Discovery #37 <span class=\"datamap-explorer-note-id\">(ID: 775)</span>",
+				"description": "Teleport command: <code>cheat spi 278622 144465 1380</code>",
+				"id": "glitch-tidbit-37"
+			},
+			{
+				"lat": 59.84, "lon": 65.065,
+				"name": "Tidbit Glitch Discovery #38 <span class=\"datamap-explorer-note-id\">(ID: 776)</span>",
+				"description": "Teleport command: <code>cheat spi 123536 80690 6346</code>",
+				"id": "glitch-tidbit-38"
+			},
+			{
+				"lat": 40.758, "lon": 80.268,
+				"name": "Tidbit Glitch Discovery #39 <span class=\"datamap-explorer-note-id\">(ID: 777)</span>",
+				"description": "Teleport command: <code>cheat spi 248195 -75788 -10329</code>",
+				"id": "glitch-tidbit-39"
+			},
+			{
+				"lat": 28.314, "lon": 71.595,
+				"name": "Tidbit Glitch Discovery #40 <span class=\"datamap-explorer-note-id\">(ID: 778)</span>",
+				"description": "Teleport command: <code>cheat spi 177081 -177822 -14993</code>",
+				"id": "glitch-tidbit-40"
+			},
+			{
+				"lat": 30.869, "lon": 96.813,
+				"name": "Tidbit Glitch Discovery #41 <span class=\"datamap-explorer-note-id\">(ID: 779)</span>",
+				"description": "Teleport command: <code>cheat spi 383864 -156876 -5721</code>",
+				"id": "glitch-tidbit-41"
+			},
+			{
+				"lat": 11.341, "lon": 79.233,
+				"name": "Tidbit Glitch Discovery #42 <span class=\"datamap-explorer-note-id\">(ID: 780)</span>",
+				"description": "Teleport command: <code>cheat spi 239708 -317007 29280</code>",
+				"id": "glitch-tidbit-42"
+			},
+			{
+				"lat": 13.116, "lon": 95.266,
+				"name": "Tidbit Glitch Discovery #43 <span class=\"datamap-explorer-note-id\">(ID: 781)</span>",
+				"description": "Teleport command: <code>cheat spi 371180 -302447 27138</code>",
+				"id": "glitch-tidbit-43"
+			},
+			{
+				"lat": 38.16, "lon": 80.296,
+				"name": "Tidbit Glitch Discovery #44 <span class=\"datamap-explorer-note-id\">(ID: 782)</span>",
+				"description": "Teleport command: <code>cheat spi 248427 -97091 -12767</code>",
+				"id": "glitch-tidbit-44"
+			},
+			{
+				"lat": 40.09, "lon": 72.814,
+				"name": "Tidbit Glitch Discovery #45 <span class=\"datamap-explorer-note-id\">(ID: 783)</span>",
+				"description": "Teleport command: <code>cheat spi 187072 -81258 -18255</code>",
+				"id": "glitch-tidbit-45"
+			},
+			{
+				"lat": 25.597, "lon": 90.802,
+				"name": "Tidbit Glitch Discovery #46 <span class=\"datamap-explorer-note-id\">(ID: 784)</span>",
+				"description": "Teleport command: <code>cheat spi 334573 -200108 -14246</code>",
+				"id": "glitch-tidbit-46"
+			},
+			{
+				"lat": 3.515, "lon": 97.569,
+				"name": "Tidbit Glitch Discovery #47 <span class=\"datamap-explorer-note-id\">(ID: 785)</span>",
+				"description": "Teleport command: <code>cheat spi 390067 -381177 -14997</code>",
+				"id": "glitch-tidbit-47"
+			},
+			{
+				"lat": 14.349, "lon": 75.077,
+				"name": "Tidbit Glitch Discovery #57 <span class=\"datamap-explorer-note-id\">(ID: 795)</span>",
+				"description": "Teleport command: <code>cheat spi 205631 -292336 34169</code>",
+				"id": "glitch-tidbit-57"
+			},
+			{
+				"lat": 5.671, "lon": 81.363,
+				"name": "Tidbit Glitch Discovery #58 <span class=\"datamap-explorer-note-id\">(ID: 796)</span>",
+				"description": "Teleport command: <code>cheat spi 257174 -363495 1259</code>",
+				"id": "glitch-tidbit-58"
+			},
+			{
+				"lat": 75.542, "lon": 84.586,
+				"name": "Biome Glitch Discovery Bog #1 <span class=\"datamap-explorer-note-id\">(ID: 797)</span>",
+				"description": "Teleport command: <code>cheat spi 283603 209443 16119</code>",
+				"id": "glitch-bog-01"
+			},
+			{
+				"lat": 59.419, "lon": 94.577,
+				"name": "Biome Glitch Discovery Bog #2 <span class=\"datamap-explorer-note-id\">(ID: 798)</span>",
+				"description": "Teleport command: <code>cheat spi 365530 77234 302</code>",
+				"id": "glitch-bog-02"
+			},
+			{
+				"lat": 81.362, "lon": 83.88,
+				"name": "Biome Glitch Discovery Bog #3 <span class=\"datamap-explorer-note-id\">(ID: 799)</span>",
+				"description": "Teleport command: <code>cheat spi 277813 257166 6927</code>",
+				"id": "glitch-bog-03"
+			},
+			{
+				"lat": 75.848, "lon": 84.083,
+				"name": "Biome Glitch Discovery Bog #4 <span class=\"datamap-explorer-note-id\">(ID: 800)</span>",
+				"description": "Teleport command: <code>cheat spi 279480 211951 68958</code>",
+				"id": "glitch-bog-04"
+			},
+			{
+				"lat": 63.047, "lon": 62.138,
+				"name": "Biome Glitch Discovery Bog #5 <span class=\"datamap-explorer-note-id\">(ID: 801)</span>",
+				"description": "Teleport command: <code>cheat spi 99534 106987 -5204</code>",
+				"id": "glitch-bog-05"
+			},
+			{
+				"lat": 93.745, "lon": 81.711,
+				"name": "Biome Glitch Discovery Bog #6 <span class=\"datamap-explorer-note-id\">(ID: 802)</span>",
+				"description": "Teleport command: <code>cheat spi 260026 358705 598</code>",
+				"id": "glitch-bog-06"
+			},
+			{
+				"lat": 46.244, "lon": 3.992,
+				"name": "Biome Glitch Discovery Moon #1 <span class=\"datamap-explorer-note-id\">(ID: 803)</span>",
+				"description": "Teleport command: <code>cheat spi -377268 -30801 -19388</code>",
+				"id": "glitch-lunar-01"
+			},
+			{
+				"lat": 14.591, "lon": 26.068,
+				"name": "Biome Glitch Discovery Moon #2 <span class=\"datamap-explorer-note-id\">(ID: 804)</span>",
+				"description": "Teleport command: <code>cheat spi -196243 -290351 4936</code>",
+				"id": "glitch-lunar-02"
+			},
+			{
+				"lat": 13.68, "lon": 19.205,
+				"name": "Biome Glitch Discovery Moon #3 <span class=\"datamap-explorer-note-id\">(ID: 805)</span>",
+				"description": "Teleport command: <code>cheat spi -252518 -297824 30433</code>",
+				"id": "glitch-lunar-03"
+			},
+			{
+				"lat": 24.689, "lon": 31.28,
+				"name": "Biome Glitch Discovery Moon #4 <span class=\"datamap-explorer-note-id\">(ID: 806)</span>",
+				"description": "Teleport command: <code>cheat spi -153505 -207549 -24319</code>",
+				"id": "glitch-lunar-04"
+			},
+			{
+				"lat": 27.286, "lon": 34.289,
+				"name": "Biome Glitch Discovery Moon #5 <span class=\"datamap-explorer-note-id\">(ID: 807)</span>",
+				"description": "Teleport command: <code>cheat spi -128834 -186258 -34902</code>",
+				"id": "glitch-lunar-05"
+			},
+			{
+				"lat": 19.853, "lon": 10.636,
+				"name": "Biome Glitch Discovery Moon #6 <span class=\"datamap-explorer-note-id\">(ID: 808)</span>",
+				"description": "Teleport command: <code>cheat spi -322790 -247209 -33687</code>",
+				"id": "glitch-lunar-06"
+			},
+			{
+				"lat": 29.799, "lon": 20.271,
+				"name": "Biome Glitch Discovery Moon #7 <span class=\"datamap-explorer-note-id\">(ID: 809)</span>",
+				"description": "Teleport command: <code>cheat spi -243775 -165648 35468</code>",
+				"id": "glitch-lunar-07"
+			},
+			{
+				"lat": 45.437, "lon": 13.487,
+				"name": "Biome Glitch Discovery Moon #8 <span class=\"datamap-explorer-note-id\">(ID: 810)</span>",
+				"description": "Teleport command: <code>cheat spi -299404 -37414 16912</code>",
+				"id": "glitch-lunar-08"
+			},
+			{
+				"lat": 68.062, "lon": 33.964,
+				"name": "Biome Glitch Discovery Snow #1 <span class=\"datamap-explorer-note-id\">(ID: 817)</span>",
+				"description": "Teleport command: <code>cheat spi -131496 148112 3620</code>",
+				"id": "glitch-snow-01"
+			},
+			{
+				"lat": 88.278, "lon": 30.662,
+				"name": "Biome Glitch Discovery Snow #2 <span class=\"datamap-explorer-note-id\">(ID: 818)</span>",
+				"description": "Teleport command: <code>cheat spi -158570 313881 16703</code>",
+				"id": "glitch-snow-02"
+			},
+			{
+				"lat": 81.665, "lon": 25.078,
+				"name": "Biome Glitch Discovery Snow #3 <span class=\"datamap-explorer-note-id\">(ID: 819)</span>",
+				"description": "Teleport command: <code>cheat spi -204365 259657 -6809</code>",
+				"id": "glitch-snow-03"
+			},
+			{
+				"lat": 84.611, "lon": 13.735,
+				"name": "Biome Glitch Discovery Snow #4 <span class=\"datamap-explorer-note-id\">(ID: 820)</span>",
+				"description": "Teleport command: <code>cheat spi -297375 283814 -9365</code>",
+				"id": "glitch-snow-04"
+			},
+			{
+				"lat": 72.434, "lon": 19.041,
+				"name": "Biome Glitch Discovery Snow #5 <span class=\"datamap-explorer-note-id\">(ID: 821)</span>",
+				"description": "Teleport command: <code>cheat spi -253861 183956 -23666</code>",
+				"id": "glitch-snow-05"
+			},
+			{
+				"lat": 66.228, "lon": 25.287,
+				"name": "Biome Glitch Discovery Snow #6 <span class=\"datamap-explorer-note-id\">(ID: 822)</span>",
+				"description": "Teleport command: <code>cheat spi -202650 133066 -12739</code>",
+				"id": "glitch-snow-06"
+			},
+			{
+				"lat": 76.664, "lon": 22.688,
+				"name": "Biome Glitch Discovery Snow #7 <span class=\"datamap-explorer-note-id\">(ID: 823)</span>",
+				"description": "Teleport command: <code>cheat spi -223957 218647 -12714</code>",
+				"id": "glitch-snow-07"
+			},
+			{
+				"lat": 80.323, "lon": 18.217,
+				"name": "Biome Glitch Discovery Snow #8 <span class=\"datamap-explorer-note-id\">(ID: 824)</span>",
+				"description": "Teleport command: <code>cheat spi -260623 248648 -4507</code>",
+				"id": "glitch-snow-08"
+			},
+			{
+				"lat": 86.629, "lon": 6.925,
+				"name": "Biome Glitch Discovery Snow #9 <span class=\"datamap-explorer-note-id\">(ID: 825)</span>",
+				"description": "Teleport command: <code>cheat spi -353214 300358 -17162</code>",
+				"id": "glitch-snow-09"
+			},
+			{
+				"lat": 43.07, "lon": 95.507,
+				"name": "Biome Glitch Discovery Volcanic #1 <span class=\"datamap-explorer-note-id\">(ID: 826)</span>",
+				"description": "Teleport command: <code>cheat spi 373158 -56825 -30868</code>",
+				"id": "glitch-volcano-01"
+			},
+			{
+				"lat": 20.451, "lon": 84.794,
+				"name": "Biome Glitch Discovery Volcanic #2 <span class=\"datamap-explorer-note-id\">(ID: 827)</span>",
+				"description": "Teleport command: <code>cheat spi 285313 -242305 18791</code>",
+				"id": "glitch-volcano-02"
+			},
+			{
+				"lat": 46.788, "lon": 71.449,
+				"name": "Biome Glitch Discovery Volcanic #3 <span class=\"datamap-explorer-note-id\">(ID: 828)</span>",
+				"description": "Teleport command: <code>cheat spi 175878 -26337 -27815</code>",
+				"id": "glitch-volcano-03"
+			},
+			{
+				"lat": 31.661, "lon": 85.162,
+				"name": "Biome Glitch Discovery Volcanic #4 <span class=\"datamap-explorer-note-id\">(ID: 829)</span>",
+				"description": "Teleport command: <code>cheat spi 288330 -150383 1135</code>",
+				"id": "glitch-volcano-04"
+			},
+			{
+				"lat": 21.743, "lon": 71.384,
+				"name": "Biome Glitch Discovery Volcanic #5 <span class=\"datamap-explorer-note-id\">(ID: 830)</span>",
+				"description": "Teleport command: <code>cheat spi 175352 -231704 1009</code>",
+				"id": "glitch-volcano-05"
+			},
+			{
+				"lat": 18.315, "lon": 84.909,
+				"name": "Biome Glitch Discovery Volcanic #6 <span class=\"datamap-explorer-note-id\">(ID: 831)</span>",
+				"description": "Teleport command: <code>cheat spi 286250 -259818 -20115</code>",
+				"id": "glitch-volcano-06"
+			},
+			{
+				"lat": 1.896, "lon": 83.644,
+				"name": "Biome Glitch Discovery Volcanic #7 <span class=\"datamap-explorer-note-id\">(ID: 832)</span>",
+				"description": "Teleport command: <code>cheat spi 275877 -394456 -16886</code>",
+				"id": "glitch-volcano-07"
+			},
+			{
+				"lat": 49.641, "lon": 23.316,
+				"name": "Story Glitch Discovery #37 <span class=\"datamap-explorer-note-id\">(ID: 833)</span>",
+				"description": "Teleport command: <code>cheat spi -218813 -2942 46050</code>",
+				"id": "glitch-story-37"
+			},
+			{
+				"lat": 29.944, "lon": 27.125,
+				"name": "Story Glitch Discovery #38 <span class=\"datamap-explorer-note-id\">(ID: 834)</span>",
+				"description": "Teleport command: <code>cheat spi -187576 -164456 30871</code>",
+				"id": "glitch-story-38"
+			},
+			{
+				"lat": 33.789, "lon": 17.404,
+				"name": "Story Glitch Discovery #39 <span class=\"datamap-explorer-note-id\">(ID: 835)</span>",
+				"description": "Teleport command: <code>cheat spi -267288 -132929 -16521</code>",
+				"id": "glitch-story-39"
+			},
+			{
+				"lat": 48.485, "lon": 9.012,
+				"name": "Story Glitch Discovery #40 <span class=\"datamap-explorer-note-id\">(ID: 836)</span>",
+				"description": "Teleport command: <code>cheat spi -336105 -12420 -35028</code>",
+				"id": "glitch-story-40"
+			},
+			{
+				"lat": 91.229, "lon": 10.015,
+				"name": "Tidbit Glitch Discovery #59 <span class=\"datamap-explorer-note-id\">(ID: 837)</span>",
+				"description": "Teleport command: <code>cheat spi -327877 338079 -12967</code>",
+				"id": "glitch-tidbit-59"
+			},
+			{
+				"lat": 96.388, "lon": 5.608,
+				"name": "Tidbit Glitch Discovery #60 <span class=\"datamap-explorer-note-id\">(ID: 838)</span>",
+				"description": "Teleport command: <code>cheat spi -364014 380384 -18346</code>",
+				"id": "glitch-tidbit-60"
+			},
+			{
+				"lat": 95.409, "lon": 25.471,
+				"name": "Tidbit Glitch Discovery #61 <span class=\"datamap-explorer-note-id\">(ID: 839)</span>",
+				"description": "Teleport command: <code>cheat spi -201136 372354 -19662</code>",
+				"id": "glitch-tidbit-61"
+			},
+			{
+				"lat": 59.271, "lon": 74.584,
+				"name": "Tidbit Glitch Discovery #62 <span class=\"datamap-explorer-note-id\">(ID: 840)</span>",
+				"description": "Teleport command: <code>cheat spi 201586 76024 5775</code>",
+				"id": "glitch-tidbit-62"
+			},
+			{
+				"lat": 64.713, "lon": 81.746,
+				"name": "Tidbit Glitch Discovery #63 <span class=\"datamap-explorer-note-id\">(ID: 841)</span>",
+				"description": "Teleport command: <code>cheat spi 260314 120649 239</code>",
+				"id": "glitch-tidbit-63"
+			},
+			{
+				"lat": 77.996, "lon": 74.89,
+				"name": "Tidbit Glitch Discovery #64 <span class=\"datamap-explorer-note-id\">(ID: 842)</span>",
+				"description": "Teleport command: <code>cheat spi 204097 229571 10563</code>",
+				"id": "glitch-tidbit-64"
+			},
+			{
+				"lat": 87.627, "lon": 78.938,
+				"name": "Tidbit Glitch Discovery #65 <span class=\"datamap-explorer-note-id\">(ID: 843)</span>",
+				"description": "Teleport command: <code>cheat spi 237292 308543 38</code>",
+				"id": "glitch-tidbit-65"
+			},
+			{
+				"lat": 38.358, "lon": 2.298,
+				"name": "Tidbit Glitch Discovery #68 <span class=\"datamap-explorer-note-id\">(ID: 846)</span>",
+				"description": "Teleport command: <code>cheat spi -391159 -95466 -25873</code>",
+				"id": "glitch-tidbit-68"
+			},
+			{
+				"lat": 73.055, "lon": 14.06,
+				"name": "Tidbit Glitch Discovery #69 <span class=\"datamap-explorer-note-id\">(ID: 847)</span>",
+				"description": "Teleport command: <code>cheat spi -294711 189050 -24135</code>",
+				"id": "glitch-tidbit-69"
+			},
+			{
+				"lat": 79.595, "lon": 25.548,
+				"name": "Tidbit Glitch Discovery #70 <span class=\"datamap-explorer-note-id\">(ID: 848)</span>",
+				"description": "Teleport command: <code>cheat spi -200508 242683 3817</code>",
+				"id": "glitch-tidbit-70"
+			},
+			{
+				"lat": 76.376, "lon": 28.785,
+				"name": "Tidbit Glitch Discovery #71 <span class=\"datamap-explorer-note-id\">(ID: 849)</span>",
+				"description": "Teleport command: <code>cheat spi -173960 216282 42011</code>",
+				"id": "glitch-tidbit-71"
+			},
+			{
+				"lat": 94.821, "lon": 33.471,
+				"name": "Tidbit Glitch Discovery #72 <span class=\"datamap-explorer-note-id\">(ID: 850)</span>",
+				"description": "Teleport command: <code>cheat spi -135539 367531 -9260</code>",
+				"id": "glitch-tidbit-72"
+			},
+			{
+				"lat": 78.792, "lon": 41.523,
+				"name": "Tidbit Glitch Discovery #73 <span class=\"datamap-explorer-note-id\">(ID: 851)</span>",
+				"description": "Teleport command: <code>cheat spi -69516 236096 -11651</code>",
+				"id": "glitch-tidbit-73"
+			},
+			{
+				"lat": 72.084, "lon": 27.938,
+				"name": "Tidbit Glitch Discovery #74 <span class=\"datamap-explorer-note-id\">(ID: 852)</span>",
+				"description": "Teleport command: <code>cheat spi -180907 181089 6899</code>",
+				"id": "glitch-tidbit-74"
+			},
+			{
+				"lat": 50.377, "lon": 22.938,
+				"name": "Genesis 2 Chronicles #21 <span class=\"datamap-explorer-note-id\">(ID: 873)</span>",
+				"description": "Teleport command: <code>cheat spi -221907 3095 45768</code>",
+				"id": "glitch-gen2-21"
+			},
+			{
+				"lat": 69.855, "lon": 95.786,
+				"name": "Genesis 2 Chronicles #23 <span class=\"datamap-explorer-note-id\">(ID: 875)</span>",
+				"description": "Teleport command: <code>cheat spi 375443 162815 -2077</code>",
+				"id": "glitch-gen2-23"
+			},
+			{
+				"lat": 45.84, "lon": 97.176,
+				"name": "Genesis 2 Chronicles #24 <span class=\"datamap-explorer-note-id\">(ID: 876)</span>",
+				"description": "Teleport command: <code>cheat spi 386839 -34115 -30601</code>",
+				"id": "glitch-gen2-24"
+			},
+			{
+				"lat": 74.428, "lon": 13.214,
+				"name": "Genesis 2 Chronicles #25 <span class=\"datamap-explorer-note-id\">(ID: 877)</span>",
+				"description": "Teleport command: <code>cheat spi -301645 200311 -28153</code>",
+				"id": "glitch-gen2-25"
+			}
+		],
+		"mission": [
+			{
+				"lat": 42.238, "lon": 18.515,
+				"isWikitext": true,
+				"description": "\n* Hunting by Moonlight\n* It's a Bug Hunt"
+			},
+			{
+				"lat": 49.099, "lon": 25.178,
+				"isWikitext": true,
+				"description": "\n* A Captain's Conquest\n* King of the Moon"
+			},
+			{
+				"lat": 38.906, "lon": 97.027,
+				"isWikitext": true,
+				"description": "\n* Allo and Goodbye\n* Hunt in the Heat"
+			},
+			{
+				"lat": 64.163, "lon": 28.4,
+				"isWikitext": true,
+				"description": "\n* The Rhino 500"
+			},
+			{
+				"lat": 65.353, "lon": 20.316,
+				"isWikitext": true,
+				"description": "\n* Home Is Where the Pouch Is"
+			},
+			{
+				"lat": 74.393, "lon": 13.218,
+				"isWikitext": true,
+				"description": "\n* Ice Fishin'"
+			},
+			{
+				"lat": 76.546, "lon": 19.548,
+				"isWikitext": true,
+				"description": "\n* Searching the Fro-zone"
+			},
+			{
+				"lat": 67.337, "lon": 49.797,
+				"isWikitext": true,
+				"description": "\n* Built Fjord Tough"
+			},
+			{
+				"lat": 83.242, "lon": 43.672,
+				"isWikitext": true,
+				"description": "\n* Deer-ly Departed\n* Hyde and Seek"
+			},
+			{
+				"lat": 67.815, "lon": 38.893,
+				"isWikitext": true,
+				"description": "\n* Mammoths on Parade\n* Ruffle Some Feathers"
+			},
+			{
+				"lat": 76.432, "lon": 28.396,
+				"isWikitext": true,
+				"description": "\n* Saber Slalom"
+			},
+			{
+				"lat": 55.351, "lon": 94.473,
+				"isWikitext": true,
+				"description": "\n* Dodoball Pick-Up Game (10 Min)\n* Dodoball Pick-Up Game (2 Min)\n* Dodoball Pick-Up Game (5 Min)\n* Dodoball Shot Clock"
+			},
+			{
+				"lat": 13.039, "lon": 21.738,
+				"isWikitext": true,
+				"description": "\n* This Little Light of Mine"
+			},
+			{
+				"lat": 28.026, "lon": 98.818,
+				"isWikitext": true,
+				"description": "\n* The Summit Tour"
+			},
+			{
+				"lat": 97.085, "lon": 80.037,
+				"isWikitext": true,
+				"description": "\n* Just a Hop, Skip, and a Jump Away"
+			},
+			{
+				"lat": 95.251, "lon": 77.623,
+				"isWikitext": true,
+				"description": "\n* Bog Fishin'"
+			},
+			{
+				"lat": 5.304, "lon": 76.423,
+				"isWikitext": true,
+				"description": "\n* Out of the Frying Pan..."
+			},
+			{
+				"lat": 73.38, "lon": 96.44,
+				"isWikitext": true,
+				"description": "\n* Another Bog Hunt"
+			},
+			{
+				"lat": 30.829, "lon": 22.071,
+				"isWikitext": true,
+				"description": "\n* To Boldly Go"
+			},
+			{
+				"lat": 94.668, "lon": 64.17,
+				"isWikitext": true,
+				"description": "\n* Bog Beatdown"
+			},
+			{
+				"lat": 4.12, "lon": 24.013,
+				"isWikitext": true,
+				"description": "\n* TEKnological Terrors"
+			},
+			{
+				"lat": 66.209, "lon": 97.929,
+				"isWikitext": true,
+				"description": "\n* Cheaper by the Pack\n* Web Search"
+			},
+			{
+				"lat": 94.502, "lon": 59.426,
+				"isWikitext": true,
+				"description": "\n* Spy Vs Spino\n* Swamp Placid"
+			},
+			{
+				"lat": 28.554, "lon": 96.016,
+				"isWikitext": true,
+				"description": "\n* Kingslayer\n* We Will Rock You"
+			},
+			{
+				"lat": 50.375, "lon": 21.93,
+				"isWikitext": true,
+				"description": "\n* Bulbdogball Pick-Up Game (10 Min)\n* Bulbdogball Pick-Up Game (2 Min)\n* Bulbdogball Pick-Up Game (5 Min)\n* Space Jam"
+			},
+			{
+				"lat": 93.69, "lon": 75.462,
+				"isWikitext": true,
+				"description": "\n* \"King of Swing\" Grand Prix"
+			},
+			{
+				"lat": 29.081, "lon": 95.116,
+				"isWikitext": true,
+				"description": "\n* Gotta Go Fast"
+			},
+			{
+				"lat": 39.556, "lon": 91.237,
+				"isWikitext": true,
+				"description": "\n* Dead Heat"
+			},
+			{
+				"lat": 62.896, "lon": 93.689,
+				"isWikitext": true,
+				"description": "\n* Bog Rally"
+			},
+			{
+				"lat": 64.965, "lon": 30.419,
+				"isWikitext": true,
+				"description": "\n* Mound Over Matter"
+			},
+			{
+				"lat": 81.985, "lon": 73.077,
+				"isWikitext": true,
+				"description": "\n* Along Came Pollen"
+			},
+			{
+				"lat": 27.617, "lon": 96.077,
+				"isWikitext": true,
+				"description": "\n* The Egg-straction"
+			},
+			{
+				"lat": 21.626, "lon": 7.595,
+				"isWikitext": true,
+				"description": "\n* Don't Fear the Reaper King"
+			},
+			{
+				"lat": 38.108, "lon": 90.707,
+				"isWikitext": true,
+				"description": "\n* One Hell of a Treasure Hunt"
+			},
+			{
+				"lat": 47.948, "lon": 21.418,
+				"isWikitext": true,
+				"description": "\n* Tokyo Skifft"
+			},
+			{
+				"lat": 43.691, "lon": 89.395,
+				"isWikitext": true,
+				"description": "\n* Magma Medley Melee"
+			}
+		],
+		"magmasaur-nest": [
+			{ "lat": 23.498, "lon": 89.436 },
+			{ "lat": 18.058, "lon": 87.009 },
+			{ "lat": 22.774, "lon": 89.64 },
+			{ "lat": 17.148, "lon": 86.415 },
+			{ "lat": 23.06, "lon": 89.268 },
+			{ "lat": 18.719, "lon": 86.805 },
+			{ "lat": 21.456, "lon": 86.306 },
+			{ "lat": 22.8, "lon": 90.589 },
+			{ "lat": 23.885, "lon": 90.288 },
+			{ "lat": 17.761, "lon": 86.269 },
+			{ "lat": 22.318, "lon": 89.632 },
+			{ "lat": 18.214, "lon": 85.411 },
+			{ "lat": 22.639, "lon": 90.107 },
+			{ "lat": 17.01, "lon": 85.767 },
+			{ "lat": 17.335, "lon": 86.964 }
+		],
+		"oil-vein": [
+			{ "lat": 1.821, "lon": 84.833 },
+			{ "lat": 4.825, "lon": 71.04 },
+			{ "lat": 47.664, "lon": 72.49 },
+			{ "lat": 38.339, "lon": 82.106 },
+			{ "lat": 15.368, "lon": 98.802 },
+			{ "lat": 5.522, "lon": 94.126 },
+			{ "lat": 24.862, "lon": 73.101 },
+			{ "lat": 39.928, "lon": 71.006 },
+			{ "lat": 2.525, "lon": 91.658 },
+			{ "lat": 21.372, "lon": 89.629 },
+			{ "lat": 1.788, "lon": 97.384 },
+			{ "lat": 4.629, "lon": 72.793 },
+			{ "lat": 5.213, "lon": 97.977 },
+			{ "lat": 1.858, "lon": 86.494 },
+			{ "lat": 6.29, "lon": 70.932 },
+			{ "lat": 2.439, "lon": 93.241 },
+			{ "lat": 34.487, "lon": 75.339 },
+			{ "lat": 1.987, "lon": 90.85 },
+			{ "lat": 3.733, "lon": 72.913 },
+			{ "lat": 39.725, "lon": 70.634 },
+			{ "lat": 47.782, "lon": 76.384 },
+			{ "lat": 13.725, "lon": 96.446 },
+			{ "lat": 21.31, "lon": 90.126 },
+			{ "lat": 17.246, "lon": 98.772 },
+			{ "lat": 25.507, "lon": 73.203 },
+			{ "lat": 3.055, "lon": 97.663 },
+			{ "lat": 20.348, "lon": 72.014 },
+			{ "lat": 20.159, "lon": 72.304 }
+		],
+		"playerSpawns-BogMedium": [
+			{ "lat": 93.3, "lon": 82.2 },
+			{ "lat": 93.5, "lon": 95.4 },
+			{ "lat": 93.4, "lon": 94.9 },
+			{ "lat": 93.8, "lon": 95.3 },
+			{ "lat": 94, "lon": 96.1 },
+			{ "lat": 77.4, "lon": 90.8 },
+			{ "lat": 77.3, "lon": 90.5 },
+			{ "lat": 77.7, "lon": 90.5 },
+			{ "lat": 78.1, "lon": 91.4 },
+			{ "lat": 56.1, "lon": 91.8 },
+			{ "lat": 55.2, "lon": 91.6 },
+			{ "lat": 55.6, "lon": 91.9 },
+			{ "lat": 56.4, "lon": 92.2 },
+			{ "lat": 56.4, "lon": 78.6 },
+			{ "lat": 55.1, "lon": 78.5 },
+			{ "lat": 55.6, "lon": 78.8 },
+			{ "lat": 57.4, "lon": 79.4 },
+			{ "lat": 56.3, "lon": 63.5 },
+			{ "lat": 55.8, "lon": 64.6 },
+			{ "lat": 56.2, "lon": 64.4 },
+			{ "lat": 57.4, "lon": 62.8 },
+			{ "lat": 72, "lon": 63.2 },
+			{ "lat": 72.1, "lon": 64.5 },
+			{ "lat": 72.6, "lon": 65.2 },
+			{ "lat": 73.6, "lon": 62.8 },
+			{ "lat": 89.3, "lon": 62.5 },
+			{ "lat": 88.8, "lon": 63.7 },
+			{ "lat": 89.1, "lon": 64.5 },
+			{ "lat": 89.9, "lon": 62 },
+			{ "lat": 89.1, "lon": 64.5 },
+			{ "lat": 93.4, "lon": 82 },
+			{ "lat": 93.2, "lon": 81.5 },
+			{ "lat": 93.4, "lon": 81.7 },
+			{ "lat": 93.3, "lon": 82.2 },
+			{ "lat": 93.5, "lon": 95.4 },
+			{ "lat": 93.4, "lon": 94.9 },
+			{ "lat": 93.8, "lon": 95.3 },
+			{ "lat": 94, "lon": 96.1 },
+			{ "lat": 77.4, "lon": 90.8 },
+			{ "lat": 77.3, "lon": 90.5 },
+			{ "lat": 77.7, "lon": 90.5 },
+			{ "lat": 78.1, "lon": 91.4 },
+			{ "lat": 56.1, "lon": 91.8 },
+			{ "lat": 55.2, "lon": 91.6 },
+			{ "lat": 55.6, "lon": 91.9 },
+			{ "lat": 56.4, "lon": 92.2 },
+			{ "lat": 56.4, "lon": 78.6 },
+			{ "lat": 55.1, "lon": 78.5 },
+			{ "lat": 55.6, "lon": 78.8 },
+			{ "lat": 57.4, "lon": 79.4 },
+			{ "lat": 56.3, "lon": 63.5 },
+			{ "lat": 55.8, "lon": 64.6 },
+			{ "lat": 56.2, "lon": 64.4 },
+			{ "lat": 57.4, "lon": 62.8 },
+			{ "lat": 72, "lon": 63.2 },
+			{ "lat": 72.1, "lon": 64.5 },
+			{ "lat": 72.6, "lon": 65.2 },
+			{ "lat": 73.6, "lon": 62.8 },
+			{ "lat": 89.3, "lon": 62.5 },
+			{ "lat": 88.8, "lon": 63.7 },
+			{ "lat": 89.9, "lon": 62 },
+			{ "lat": 92.4, "lon": 81.6 },
+			{ "lat": 92.7, "lon": 80.4 },
+			{ "lat": 93.9, "lon": 80.1 },
+			{ "lat": 94.2, "lon": 81.9 },
+			{ "lat": 92.2, "lon": 96.1 },
+			{ "lat": 93.8, "lon": 96.9 },
+			{ "lat": 93.5, "lon": 93.9 },
+			{ "lat": 94.3, "lon": 94.5 },
+			{ "lat": 77.3, "lon": 92 },
+			{ "lat": 76.7, "lon": 89.9 },
+			{ "lat": 78.5, "lon": 90.2 },
+			{ "lat": 78.9, "lon": 91.7 },
+			{ "lat": 57.1, "lon": 90.3 },
+			{ "lat": 57, "lon": 93.2 },
+			{ "lat": 55.2, "lon": 90.3 },
+			{ "lat": 54, "lon": 93.9 },
+			{ "lat": 54.5, "lon": 77.8 },
+			{ "lat": 56.4, "lon": 77.4 },
+			{ "lat": 57.6, "lon": 77.7 },
+			{ "lat": 56.2, "lon": 79.5 },
+			{ "lat": 57.3, "lon": 65.5 },
+			{ "lat": 59.2, "lon": 62.7 },
+			{ "lat": 55.1, "lon": 65.6 },
+			{ "lat": 55.9, "lon": 62.3 },
+			{ "lat": 71, "lon": 63.3 },
+			{ "lat": 71.2, "lon": 65.1 },
+			{ "lat": 73.5, "lon": 64.8 },
+			{ "lat": 74.8, "lon": 62.1 },
+			{ "lat": 88, "lon": 63.4 },
+			{ "lat": 88.4, "lon": 65.5 },
+			{ "lat": 90.5, "lon": 63.2 },
+			{ "lat": 90.8, "lon": 64.7 },
+			{ "lat": 93.4, "lon": 82 },
+			{ "lat": 93.2, "lon": 81.5 },
+			{ "lat": 93.4, "lon": 81.7 }
+		],
+		"playerSpawns-ArcticMedium": [
+			{ "lat": 79.2, "lon": 10.3 },
+			{ "lat": 96.6, "lon": 7.3 },
+			{ "lat": 94.7, "lon": 24.3 },
+			{ "lat": 94.6, "lon": 24.2 },
+			{ "lat": 94.4, "lon": 24 },
+			{ "lat": 84.5, "lon": 17.2 },
+			{ "lat": 83.4, "lon": 17.1 },
+			{ "lat": 83.8, "lon": 17.1 },
+			{ "lat": 93.4, "lon": 29 },
+			{ "lat": 82.6, "lon": 25.8 },
+			{ "lat": 82.4, "lon": 25.7 },
+			{ "lat": 83.1, "lon": 25.6 },
+			{ "lat": 69.3, "lon": 6.5 },
+			{ "lat": 69.3, "lon": 6.8 },
+			{ "lat": 76.3, "lon": 11.3 },
+			{ "lat": 76.3, "lon": 11.6 },
+			{ "lat": 76.4, "lon": 11.8 },
+			{ "lat": 76.1, "lon": 11.8 },
+			{ "lat": 94.4, "lon": 23.8 },
+			{ "lat": 94.6, "lon": 7.6 },
+			{ "lat": 82.9, "lon": 25.4 },
+			{ "lat": 95.6, "lon": 7.6 },
+			{ "lat": 79, "lon": 10.3 },
+			{ "lat": 79.5, "lon": 10.2 },
+			{ "lat": 79.7, "lon": 10.3 },
+			{ "lat": 70.4, "lon": 9.5 },
+			{ "lat": 69.9, "lon": 10.2 },
+			{ "lat": 69.7, "lon": 9.5 },
+			{ "lat": 70, "lon": 9.8 },
+			{ "lat": 75.1, "lon": 14.7 },
+			{ "lat": 69.4, "lon": 6.6 },
+			{ "lat": 94.7, "lon": 28.1 },
+			{ "lat": 95.7, "lon": 30.2 },
+			{ "lat": 91.6, "lon": 28 },
+			{ "lat": 82.2, "lon": 16.1 },
+			{ "lat": 83.1, "lon": 18.2 },
+			{ "lat": 86, "lon": 17.9 },
+			{ "lat": 84, "lon": 25.5 },
+			{ "lat": 82.1, "lon": 24.5 },
+			{ "lat": 80.4, "lon": 24.5 },
+			{ "lat": 84.3, "lon": 24.1 },
+			{ "lat": 70, "lon": 9.8 },
+			{ "lat": 69.7, "lon": 9.5 },
+			{ "lat": 69.9, "lon": 10.2 },
+			{ "lat": 70.4, "lon": 9.5 },
+			{ "lat": 79.7, "lon": 10.3 },
+			{ "lat": 79.5, "lon": 10.2 },
+			{ "lat": 79.2, "lon": 10.3 },
+			{ "lat": 79, "lon": 10.3 },
+			{ "lat": 96.7, "lon": 7.6 },
+			{ "lat": 96.6, "lon": 7.3 },
+			{ "lat": 95.6, "lon": 7.6 },
+			{ "lat": 94.6, "lon": 7.6 },
+			{ "lat": 94.7, "lon": 24.3 },
+			{ "lat": 94.6, "lon": 24.2 },
+			{ "lat": 94.4, "lon": 24 },
+			{ "lat": 94.4, "lon": 23.8 },
+			{ "lat": 84.5, "lon": 17.2 },
+			{ "lat": 83.4, "lon": 17.1 },
+			{ "lat": 83.8, "lon": 17.1 },
+			{ "lat": 93.4, "lon": 29 },
+			{ "lat": 82.6, "lon": 25.8 },
+			{ "lat": 82.4, "lon": 25.7 },
+			{ "lat": 83.1, "lon": 25.6 },
+			{ "lat": 82.9, "lon": 25.4 },
+			{ "lat": 76.1, "lon": 11.8 },
+			{ "lat": 76.4, "lon": 11.8 },
+			{ "lat": 76.3, "lon": 11.6 },
+			{ "lat": 76.3, "lon": 11.3 },
+			{ "lat": 75.1, "lon": 14.7 },
+			{ "lat": 69.3, "lon": 6.8 },
+			{ "lat": 69.4, "lon": 6.6 },
+			{ "lat": 69.3, "lon": 6.5 },
+			{ "lat": 96.7, "lon": 7.6 }
+		],
+		"playerSpawns-VolcanicHard": [
+			{ "lat": 43.4, "lon": 94.2 },
+			{ "lat": 43.5, "lon": 94.3 },
+			{ "lat": 43.6, "lon": 94 },
+			{ "lat": 43.7, "lon": 94.4 },
+			{ "lat": 23.8, "lon": 98.1 },
+			{ "lat": 24, "lon": 97.8 },
+			{ "lat": 23.7, "lon": 97.7 },
+			{ "lat": 24.1, "lon": 97.7 },
+			{ "lat": 4.1, "lon": 97.6 },
+			{ "lat": 4.3, "lon": 97.6 },
+			{ "lat": 4.1, "lon": 97.4 },
+			{ "lat": 4.4, "lon": 97.2 },
+			{ "lat": 2.6, "lon": 81.5 },
+			{ "lat": 2.9, "lon": 81.5 },
+			{ "lat": 2.6, "lon": 81.3 },
+			{ "lat": 2.9, "lon": 81.1 },
+			{ "lat": 4.3, "lon": 73.5 },
+			{ "lat": 3.9, "lon": 72.3 },
+			{ "lat": 5.6, "lon": 72.5 },
+			{ "lat": 4.5, "lon": 71.7 },
+			{ "lat": 26.7, "lon": 73.1 },
+			{ "lat": 27, "lon": 73.1 },
+			{ "lat": 26.8, "lon": 72.7 },
+			{ "lat": 26.6, "lon": 72.7 },
+			{ "lat": 44.8, "lon": 76.4 },
+			{ "lat": 45.1, "lon": 77.1 },
+			{ "lat": 45.4, "lon": 75.9 },
+			{ "lat": 45.1, "lon": 75.9 },
+			{ "lat": 44.6, "lon": 88.9 },
+			{ "lat": 45, "lon": 89.3 },
+			{ "lat": 45.2, "lon": 88.4 },
+			{ "lat": 22.8, "lon": 98.4 },
+			{ "lat": 22.9, "lon": 97.1 },
+			{ "lat": 25.1, "lon": 97.8 },
+			{ "lat": 23.4, "lon": 96.2 },
+			{ "lat": 2, "lon": 80.3 },
+			{ "lat": 3, "lon": 79.7 },
+			{ "lat": 3.5, "lon": 82.6 },
+			{ "lat": 2, "lon": 83.3 },
+			{ "lat": 3.1, "lon": 97.8 },
+			{ "lat": 3.8, "lon": 96.3 },
+			{ "lat": 5.1, "lon": 96.1 },
+			{ "lat": 5.7, "lon": 98.2 },
+			{ "lat": 4.1, "lon": 75.4 },
+			{ "lat": 2, "lon": 75.3 },
+			{ "lat": 6.6, "lon": 71.6 },
+			{ "lat": 6.1, "lon": 73.1 },
+			{ "lat": 43.4, "lon": 88.6 },
+			{ "lat": 44.2, "lon": 90.5 },
+			{ "lat": 46.1, "lon": 89.3 },
+			{ "lat": 45.9, "lon": 87.2 },
+			{ "lat": 42.6, "lon": 94 },
+			{ "lat": 44.3, "lon": 95 },
+			{ "lat": 43.9, "lon": 93.6 },
+			{ "lat": 43.3, "lon": 95.1 },
+			{ "lat": 44.1, "lon": 75.7 },
+			{ "lat": 46.3, "lon": 77.3 },
+			{ "lat": 45.9, "lon": 75.4 },
+			{ "lat": 44.2, "lon": 77.5 },
+			{ "lat": 28.1, "lon": 74.1 },
+			{ "lat": 28.6, "lon": 72 },
+			{ "lat": 25.9, "lon": 72.1 },
+			{ "lat": 27.4, "lon": 75.7 },
+			{ "lat": 43.4, "lon": 94.2 },
+			{ "lat": 43.5, "lon": 94.3 },
+			{ "lat": 43.6, "lon": 94 },
+			{ "lat": 43.7, "lon": 94.4 },
+			{ "lat": 23.8, "lon": 98.1 },
+			{ "lat": 24, "lon": 97.8 },
+			{ "lat": 23.7, "lon": 97.7 },
+			{ "lat": 24.1, "lon": 97.7 },
+			{ "lat": 4.1, "lon": 97.6 },
+			{ "lat": 4.3, "lon": 97.6 },
+			{ "lat": 4.1, "lon": 97.4 },
+			{ "lat": 4.4, "lon": 97.2 },
+			{ "lat": 2.6, "lon": 81.5 },
+			{ "lat": 2.9, "lon": 81.5 },
+			{ "lat": 2.6, "lon": 81.3 },
+			{ "lat": 2.9, "lon": 81.1 },
+			{ "lat": 4.3, "lon": 73.5 },
+			{ "lat": 3.9, "lon": 72.3 },
+			{ "lat": 5.6, "lon": 72.5 },
+			{ "lat": 4.5, "lon": 71.7 },
+			{ "lat": 26.7, "lon": 73.1 },
+			{ "lat": 27, "lon": 73.1 },
+			{ "lat": 26.8, "lon": 72.7 },
+			{ "lat": 26.6, "lon": 72.7 },
+			{ "lat": 44.8, "lon": 76.4 },
+			{ "lat": 45.1, "lon": 77.1 },
+			{ "lat": 45.4, "lon": 75.9 },
+			{ "lat": 45.1, "lon": 75.9 },
+			{ "lat": 44.6, "lon": 88.9 },
+			{ "lat": 45, "lon": 89.3 },
+			{ "lat": 45.2, "lon": 88.4 },
+			{ "lat": 45.1, "lon": 88.2 },
+			{ "lat": 45.1, "lon": 88.2 }
+		],
+		"playerSpawns-LunarVeryHard": [
+			{ "lat": 31.7, "lon": 18.1 },
+			{ "lat": 5, "lon": 21.1 },
+			{ "lat": 9, "lon": 20.3 },
+			{ "lat": 9.5, "lon": 21.7 },
+			{ "lat": 10.8, "lon": 22.1 },
+			{ "lat": 8.9, "lon": 32.2 },
+			{ "lat": 6.7, "lon": 32.9 },
+			{ "lat": 5.2, "lon": 32.4 },
+			{ "lat": 5.8, "lon": 33.9 },
+			{ "lat": 5.6, "lon": 4.8 },
+			{ "lat": 6.2, "lon": 6.4 },
+			{ "lat": 9.8, "lon": 6.4 },
+			{ "lat": 10.3, "lon": 7.8 },
+			{ "lat": 52.3, "lon": 22.2 },
+			{ "lat": 51.1, "lon": 22.1 },
+			{ "lat": 50.3, "lon": 21.4 },
+			{ "lat": 49.4, "lon": 22.5 },
+			{ "lat": 54.5, "lon": 32.6 },
+			{ "lat": 55.5, "lon": 31.3 },
+			{ "lat": 56.8, "lon": 33.9 },
+			{ "lat": 54.5, "lon": 34 },
+			{ "lat": 45.9, "lon": 4.9 },
+			{ "lat": 45.8, "lon": 6.7 },
+			{ "lat": 49.8, "lon": 5.3 },
+			{ "lat": 48.4, "lon": 3.5 },
+			{ "lat": 27.4, "lon": 7.3 },
+			{ "lat": 28, "lon": 6 },
+			{ "lat": 26.4, "lon": 5 },
+			{ "lat": 27.2, "lon": 3.8 },
+			{ "lat": 30.7, "lon": 17 },
+			{ "lat": 29.8, "lon": 17.7 },
+			{ "lat": 30.5, "lon": 18.2 },
+			{ "lat": 30.2, "lon": 17.3 },
+			{ "lat": 8.7, "lon": 35.1 },
+			{ "lat": 7.8, "lon": 35.6 },
+			{ "lat": 6.8, "lon": 35.1 },
+			{ "lat": 8.2, "lon": 35.1 },
+			{ "lat": 6.3, "lon": 21.2 },
+			{ "lat": 7.9, "lon": 21.7 },
+			{ "lat": 7.8, "lon": 22.2 },
+			{ "lat": 6.9, "lon": 21.6 },
+			{ "lat": 7.5, "lon": 6.3 },
+			{ "lat": 8.2, "lon": 6.6 },
+			{ "lat": 7.6, "lon": 7.2 },
+			{ "lat": 7.4, "lon": 6.9 },
+			{ "lat": 25.7, "lon": 6.3 },
+			{ "lat": 26.4, "lon": 6.6 },
+			{ "lat": 26.1, "lon": 7.2 },
+			{ "lat": 25.7, "lon": 6.7 },
+			{ "lat": 47.3, "lon": 5.1 },
+			{ "lat": 48, "lon": 5.4 },
+			{ "lat": 48.7, "lon": 5 },
+			{ "lat": 47.3, "lon": 5.7 },
+			{ "lat": 53.1, "lon": 20.7 },
+			{ "lat": 53.6, "lon": 20.9 },
+			{ "lat": 54.3, "lon": 20.7 },
+			{ "lat": 53.2, "lon": 21.7 },
+			{ "lat": 55.5, "lon": 33.2 },
+			{ "lat": 55.9, "lon": 32.4 },
+			{ "lat": 56.8, "lon": 33.1 },
+			{ "lat": 55.8, "lon": 34.2 },
+			{ "lat": 56.8, "lon": 33.1 },
+			{ "lat": 30.7, "lon": 17 },
+			{ "lat": 29.8, "lon": 17.7 },
+			{ "lat": 30.5, "lon": 18.2 },
+			{ "lat": 30.2, "lon": 17.3 },
+			{ "lat": 6.8, "lon": 35.1 },
+			{ "lat": 8.2, "lon": 35.1 },
+			{ "lat": 8.7, "lon": 35.1 },
+			{ "lat": 7.8, "lon": 35.6 },
+			{ "lat": 6.3, "lon": 21.2 },
+			{ "lat": 7.9, "lon": 21.7 },
+			{ "lat": 7.8, "lon": 22.2 },
+			{ "lat": 6.9, "lon": 21.6 },
+			{ "lat": 7.5, "lon": 6.3 },
+			{ "lat": 8.2, "lon": 6.6 },
+			{ "lat": 7.6, "lon": 7.2 },
+			{ "lat": 7.4, "lon": 6.9 },
+			{ "lat": 26.4, "lon": 6.6 },
+			{ "lat": 26.1, "lon": 7.2 },
+			{ "lat": 25.7, "lon": 6.7 },
+			{ "lat": 25.7, "lon": 6.3 },
+			{ "lat": 47.3, "lon": 5.1 },
+			{ "lat": 48, "lon": 5.4 },
+			{ "lat": 48.7, "lon": 5 },
+			{ "lat": 47.3, "lon": 5.7 },
+			{ "lat": 53.1, "lon": 20.7 },
+			{ "lat": 53.6, "lon": 20.9 },
+			{ "lat": 54.3, "lon": 20.7 },
+			{ "lat": 53.2, "lon": 21.7 },
+			{ "lat": 55.5, "lon": 33.2 },
+			{ "lat": 55.9, "lon": 32.4 },
+			{ "lat": 55.8, "lon": 34.2 },
+			{ "lat": 30.5, "lon": 15.7 },
+			{ "lat": 28.9, "lon": 15.9 },
+			{ "lat": 29.2, "lon": 18.7 }
+		]
+	}
+}

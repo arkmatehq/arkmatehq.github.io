@@ -1,0 +1,141 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.3.json",
+	"$fragment": true,
+	"markers": {
+		"cave-entrance": [
+			{
+				"lat": 82.743, "lon": 74.475,
+				"name": "Ruins of the Ascendant Cavern",
+				"description": "1 of 3 entrance to the Cave",
+				"image": "ASA Lost Colony Cave Ascended Cavern entrance 1.jpg"
+			},
+			{
+				"lat": 98.113, "lon": 76.834,
+				"name": "Ruins of the Ascendant Cavern",
+				"description": "1 of 3 entrance to the Cave",
+				"image": "ASA Lost Colony Cave Ascended Cavern entrance 2.jpg"
+			},
+			{
+				"lat": 82.563, "lon": 68.095,
+				"name": "Ruins of the Ascendant Cavern",
+				"description": "1 of 3 entrance to the Cave",
+				"image": "ASA Lost Colony Cave Ascended Cavern entrance 3.jpg"
+			},
+			{
+				"lat": 57.631, "lon": 28.233,
+				"name": "Cavern of The Whispering Needle",
+				"description": "1 of 2 entrance to the Cave",
+				"image": "ASA Lost Colony Cave Whispering Needle entrance 1.jpg"
+			},
+			{
+				"lat": 38.512, "lon": 20.519,
+				"name": "Cavern of The Whispering Needle",
+				"description": "1 of 2 entrance to the Cave",
+				"image": "ASA Lost Colony Cave Whispering Needle entrance 2.jpg"
+			},
+			{
+				"lat": 2.736, "lon": 30.131,
+				"name": "Cavern of The Saphire Cascades",
+				"description": "entrance to the cave",
+				"image": "ASA Lost Colony Cave Saphire Cascades entrance.jpg"
+			},
+			{
+				"lat": 48.569, "lon": 92.667,
+				"name": "Tunel to big city bridge",
+				"description": "way into the city",
+				"image": "ASA Lost Colony Cave Tunnel to Bridge entrance 1.jpg"
+			},
+			{
+				"lat": 37.19, "lon": 83.339,
+				"name": "Tunel to big city bridge",
+				"description": "way out of city",
+				"image": "ASA Lost Colony Cave Tunnel to Bridge entrance 2.jpg"
+			},
+			{
+				"lat": 76.292, "lon": 32.823,
+				"name": "Stairway Passage",
+				"description": "small stairway passage up the mountain"
+			},
+			{
+				"lat": 76.41, "lon": 31.213,
+				"name": "Stairway Passage",
+				"description": "small stairway passage up the mountain"
+			},
+			{
+				"lat": 67.259, "lon": 46.482,
+				"name": "Mountain Cave",
+				"description": "large cave with multiple entrances"
+			},
+			{
+				"lat": 75.904, "lon": 53.752,
+				"name": "Mountain Cave",
+				"description": "meduim sized cave with multiple entrances"
+			},
+			{
+				"lat": 64.705, "lon": 53.801,
+				"name": "Mountain Cave",
+				"description": "large cave with multiple entrances"
+			},
+			{
+				"lat": 18.128, "lon": 22.349,
+				"name": "Mountain Passage",
+				"description": "large passge way through the mountain"
+			},
+			{
+				"lat": 16.51, "lon": 35.81,
+				"name": "Mountain Passage",
+				"description": "large passge way through the mountain"
+			},
+			{
+				"lat": 18.615, "lon": 65.934,
+				"name": "City Exit Tunnel",
+				"description": "big cave with radiation damage and reapers inside"
+			},
+			{
+				"lat": 6.333, "lon": 58.753,
+				"name": "City Entrance Tunnel",
+				"description": "big cave with radiation damage and reapers inside"
+			},
+			{
+				"lat": 17.495, "lon": 12.681,
+				"name": "Mountain Tunnel",
+				"description": "small tunnel"
+			},
+			{
+				"lat": 16.899, "lon": 10.103,
+				"name": "Mountain Tunnel",
+				"description": "small tunnel"
+			},
+			{
+				"lat": 2.655, "lon": 36.751,
+				"name": "Mountain Passage",
+				"description": " "
+			},
+			{
+				"lat": 2.672, "lon": 40.644,
+				"name": "Mountain Passage",
+				"description": " "
+			},
+			{
+				"lat": 30.15, "lon": 55.207,
+				"name": "Small Cave",
+				"description": "smaller cave near the city "
+			},
+			{
+				"lat": 84.741, "lon": 76.444,
+				"name": "Small Cave",
+				"description": "Small cave close to Ruins of the Ascendant Cavern"
+			},
+			{
+				"lat": 47.859, "lon": 75.781,
+				"name": "Mountain Passage",
+				"description": " "
+			},
+			{
+				"lat": 54.004, "lon": 71.387,
+				"name": "Mountain Passage",
+				"description": " "
+			}
+		]
+	}
+}
