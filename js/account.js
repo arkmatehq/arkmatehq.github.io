@@ -16,6 +16,7 @@ const account = {
   client: null,    // the Supabase connection, or null when accounts aren't set up
   user: null,      // the logged-in user, or null
   ready: false,    // true once we know whether someone is logged in (a saved login is checked on page load)
+  forumBanned: false,   // banned from the Community tab only
   listeners: [],
   get enabled() { return !!this.client; },
   get username() { return (this.user && this.user.user_metadata && this.user.user_metadata.username) || ''; },
@@ -35,12 +36,34 @@ const account = {
     const firstCheck = event === 'INITIAL_SESSION' && !account.ready;   // finished checking for a saved login
     account.user = user;
     if (firstCheck) account.ready = true;
-    // Run the listeners after Supabase finishes (calling it again from inside this callback can stall).
-    if (changed || firstCheck) setTimeout(() => { updateAccountButton(); account.listeners.forEach(fn => fn(user)); }, 0);
+    // Run the rest after Supabase finishes (calling it again from inside this callback can stall).
+    // A banned account is logged straight back out; logIn() waits for this check to finish.
+    if (changed || firstCheck) account.pendingCheck = new Promise(resolve => setTimeout(async () => {
+      if (!user) account.forumBanned = false;
+      const ban = user ? await banInfo(user.id) : null;
+      if (ban) {
+        await account.client.auth.signOut();   // the "logged out" event then updates the page
+        if (!account.loggingIn && account.banShownFor !== user.id) { account.banShownFor = user.id; alert(banMessage(ban)); }   // once
+        return resolve(ban);
+      }
+      updateAccountButton();
+      account.listeners.forEach(fn => fn(user));
+      resolve(null);
+    }, 0));
   });
 })();
 
 const emailFor = username => username.toLowerCase() + '@' + ACCOUNT_EMAIL_DOMAIN;
+
+// Has an admin banned this account from the whole website? Returns { ban_reason } if so, else null.
+// Also notes a Community-only ban in account.forumBanned (app.js then hides the Community tab).
+// (If the check itself fails, e.g. no internet, let them in: the database still refuses banned accounts.)
+async function banInfo(userId) {
+  const { data } = await account.client.from('profiles').select('banned, forum_banned, ban_reason').eq('id', userId).maybeSingle();
+  account.forumBanned = !!(data && data.forum_banned);
+  return data && data.banned ? data : null;
+}
+const banMessage = ban => 'This account has been banned from ArkMate.' + (ban.ban_reason ? ' Reason: ' + ban.ban_reason : '');
 
 // Turns Supabase's error messages into plain ones.
 function accountError(err) {
@@ -66,8 +89,16 @@ async function signUp(username, password) {
 }
 
 async function logIn(username, password) {
-  const { error } = await account.client.auth.signInWithPassword({ email: emailFor(username.trim()), password });
-  if (error) throw new Error(accountError(error));
+  account.loggingIn = true;
+  try {
+    const { error } = await account.client.auth.signInWithPassword({ email: emailFor(username.trim()), password });
+    if (error) throw new Error(accountError(error));
+    await new Promise(r => setTimeout(r, 20));   // let the ban check start
+    const ban = await account.pendingCheck;
+    if (ban) throw new Error(banMessage(ban));
+  } finally {
+    account.loggingIn = false;
+  }
 }
 
 async function logOut() {

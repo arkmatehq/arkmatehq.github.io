@@ -7,6 +7,87 @@
 -- Row level security makes each row visible and changeable only by the account that made it,
 -- whatever the web page does. Logged-out visitors can't touch either table.
 
+-- ---------- Accounts ----------
+-- profiles: one row per account with the username everyone sees, plus admin / banned flags.
+
+create table if not exists public.profiles (
+  id         uuid primary key references auth.users (id) on delete cascade,
+  username   text not null unique,
+  is_admin   boolean not null default false,
+  banned     boolean not null default false,
+  created_at timestamptz not null default now()
+);
+alter table public.profiles enable row level security;
+-- Added later: why an account was banned (shown to them), and when they agreed to the posting rules.
+alter table public.profiles add column if not exists ban_reason text check (char_length(ban_reason) <= 300);
+-- Two kinds of ban: banned = the whole website (can't log in); forum_banned = just the Community tab.
+alter table public.profiles add column if not exists forum_banned boolean not null default false;
+alter table public.profiles add column if not exists accepted_rules_at timestamptz;
+
+-- New accounts get a profile automatically; renamed accounts keep it in step.
+create or replace function public.arkmate_sync_profile()
+returns trigger
+language plpgsql
+security definer
+set search_path = ''
+as $$
+begin
+  insert into public.profiles (id, username)
+  values (new.id, coalesce(new.raw_user_meta_data ->> 'username', split_part(new.email, '@', 1)))
+  on conflict (id) do update set username = excluded.username;
+  return new;
+end;
+$$;
+drop trigger if exists arkmate_profile_on_signup on auth.users;
+create trigger arkmate_profile_on_signup after insert or update of raw_user_meta_data on auth.users
+  for each row execute function public.arkmate_sync_profile();
+
+-- Profiles for accounts made before the forum existed.
+insert into public.profiles (id, username)
+select id, coalesce(raw_user_meta_data ->> 'username', split_part(email, '@', 1)) from auth.users
+on conflict (id) do nothing;
+
+-- Questions the rules below ask about the logged-in person (security definer, so the rules can ask
+-- without going round in circles):
+--   arkmate_is_admin()        is an admin
+--   arkmate_not_banned()      not banned from the website (pins, servers, everything that needs an account)
+--   arkmate_can_use_forum()   not banned from the website or from the Community tab
+create or replace function public.arkmate_is_admin()
+returns boolean language sql stable security definer set search_path = ''
+as $$ select coalesce((select is_admin from public.profiles where id = auth.uid()), false) $$;
+
+create or replace function public.arkmate_not_banned()
+returns boolean language sql stable security definer set search_path = ''
+as $$ select coalesce((select not banned from public.profiles where id = auth.uid()), false) $$;
+
+create or replace function public.arkmate_can_use_forum()
+returns boolean language sql stable security definer set search_path = ''
+as $$ select coalesce((select not banned and not forum_banned from public.profiles where id = auth.uid()), false) $$;
+
+revoke all on function public.arkmate_is_admin(), public.arkmate_not_banned(), public.arkmate_can_use_forum() from public, anon;
+grant execute on function public.arkmate_is_admin(), public.arkmate_not_banned(), public.arkmate_can_use_forum() to authenticated;
+
+drop policy if exists "Logged-in users see profiles" on public.profiles;
+drop policy if exists "Admins can ban" on public.profiles;
+create policy "Logged-in users see profiles" on public.profiles
+  for select to authenticated using (true);
+create policy "Admins can ban" on public.profiles
+  for update to authenticated using (public.arkmate_is_admin() and not is_admin)
+  with check (public.arkmate_is_admin() and not is_admin);   -- admins can't be banned
+
+revoke all on public.profiles from anon, authenticated;
+grant select on public.profiles to authenticated;
+grant update (banned, forum_banned, ban_reason) on public.profiles to authenticated;   -- and the rule above limits it to admins
+
+-- Agreeing to the posting rules (shown before someone's first post or reply). Done through this
+-- function so people can only stamp their own agreement, and can't touch any other part of their profile.
+create or replace function public.arkmate_accept_rules()
+returns void language sql security definer set search_path = ''
+as $$ update public.profiles set accepted_rules_at = now() where id = auth.uid() and accepted_rules_at is null $$;
+revoke all on function public.arkmate_accept_rules() from public, anon;
+grant execute on function public.arkmate_accept_rules() to authenticated;
+
+
 -- ---------- Custom map locations ----------
 
 create table if not exists public.custom_locations (
@@ -33,11 +114,11 @@ drop policy if exists "See own locations" on public.custom_locations;
 drop policy if exists "Add own locations" on public.custom_locations;
 drop policy if exists "Remove own locations" on public.custom_locations;
 create policy "See own locations" on public.custom_locations
-  for select to authenticated using ((select auth.uid()) = user_id);
+  for select to authenticated using ((select auth.uid()) = user_id and public.arkmate_not_banned());
 create policy "Add own locations" on public.custom_locations
-  for insert to authenticated with check ((select auth.uid()) = user_id);
+  for insert to authenticated with check ((select auth.uid()) = user_id and public.arkmate_not_banned());
 create policy "Remove own locations" on public.custom_locations
-  for delete to authenticated using ((select auth.uid()) = user_id);
+  for delete to authenticated using ((select auth.uid()) = user_id and public.arkmate_not_banned());
 -- No update policy: a pin can't be changed, only removed (by its owner) and added again.
 
 -- ---------- Servers (saved multipliers) ----------
@@ -60,13 +141,13 @@ drop policy if exists "Add own servers" on public.servers;
 drop policy if exists "Change own servers" on public.servers;
 drop policy if exists "Remove own servers" on public.servers;
 create policy "See own servers" on public.servers
-  for select to authenticated using ((select auth.uid()) = user_id);
+  for select to authenticated using ((select auth.uid()) = user_id and public.arkmate_not_banned());
 create policy "Add own servers" on public.servers
-  for insert to authenticated with check ((select auth.uid()) = user_id);
+  for insert to authenticated with check ((select auth.uid()) = user_id and public.arkmate_not_banned());
 create policy "Change own servers" on public.servers
-  for update to authenticated using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
+  for update to authenticated using ((select auth.uid()) = user_id and public.arkmate_not_banned()) with check ((select auth.uid()) = user_id);
 create policy "Remove own servers" on public.servers
-  for delete to authenticated using ((select auth.uid()) = user_id);
+  for delete to authenticated using ((select auth.uid()) = user_id and public.arkmate_not_banned());
 
 -- ---------- Who may use the tables ----------
 
@@ -121,72 +202,14 @@ create trigger touch_servers before update on public.servers
 -- =====================================================================
 -- Community forum (logged-in users only)
 -- =====================================================================
--- profiles         one row per account: the username everyone sees, plus admin / banned flags
+-- (profiles, at the top of this file, holds the usernames shown on posts)
 -- forum_posts      posts, in one of four sections; hidden after 30 days and deleted by a nightly job
 -- forum_replies    replies to posts
 -- forum_likes      one like per person per post or reply
 -- forum_reports    "this breaks the rules" reports, only visible to admins
 -- Everyone logged in can read posts, replies, likes and usernames. People can only change or delete
--- their own posts and replies; admins can delete anything and ban accounts. Banned accounts can still
--- read but can't post, reply, like or report.
-
--- ---------- Profiles ----------
-
-create table if not exists public.profiles (
-  id         uuid primary key references auth.users (id) on delete cascade,
-  username   text not null unique,
-  is_admin   boolean not null default false,
-  banned     boolean not null default false,
-  created_at timestamptz not null default now()
-);
-alter table public.profiles enable row level security;
-
--- New accounts get a profile automatically; renamed accounts keep it in step.
-create or replace function public.arkmate_sync_profile()
-returns trigger
-language plpgsql
-security definer
-set search_path = ''
-as $$
-begin
-  insert into public.profiles (id, username)
-  values (new.id, coalesce(new.raw_user_meta_data ->> 'username', split_part(new.email, '@', 1)))
-  on conflict (id) do update set username = excluded.username;
-  return new;
-end;
-$$;
-drop trigger if exists arkmate_profile_on_signup on auth.users;
-create trigger arkmate_profile_on_signup after insert or update of raw_user_meta_data on auth.users
-  for each row execute function public.arkmate_sync_profile();
-
--- Profiles for accounts made before the forum existed.
-insert into public.profiles (id, username)
-select id, coalesce(raw_user_meta_data ->> 'username', split_part(email, '@', 1)) from auth.users
-on conflict (id) do nothing;
-
--- Is the logged-in person an admin? Allowed to post (not banned)?
--- (security definer, so the rules below can ask without going round in circles)
-create or replace function public.arkmate_is_admin()
-returns boolean language sql stable security definer set search_path = ''
-as $$ select coalesce((select is_admin from public.profiles where id = auth.uid()), false) $$;
-
-create or replace function public.arkmate_can_post()
-returns boolean language sql stable security definer set search_path = ''
-as $$ select coalesce((select not banned from public.profiles where id = auth.uid()), false) $$;
-
-revoke all on function public.arkmate_is_admin(), public.arkmate_can_post() from public, anon;
-grant execute on function public.arkmate_is_admin(), public.arkmate_can_post() to authenticated;
-
-drop policy if exists "Logged-in users see profiles" on public.profiles;
-drop policy if exists "Admins can ban" on public.profiles;
-create policy "Logged-in users see profiles" on public.profiles
-  for select to authenticated using (true);
-create policy "Admins can ban" on public.profiles
-  for update to authenticated using (public.arkmate_is_admin()) with check (public.arkmate_is_admin());
-
-revoke all on public.profiles from anon, authenticated;
-grant select on public.profiles to authenticated;
-grant update (banned) on public.profiles to authenticated;   -- and the rule above limits it to admins
+-- their own posts and replies; admins can delete anything and ban accounts, either from the Community
+-- tab only or from the whole website. Banned accounts can't read or write anything in the forum.
 
 -- ---------- Posts ----------
 
@@ -209,11 +232,11 @@ drop policy if exists "Write own posts" on public.forum_posts;
 drop policy if exists "Edit own posts" on public.forum_posts;
 drop policy if exists "Delete own posts, admins any" on public.forum_posts;
 create policy "Read recent posts" on public.forum_posts
-  for select to authenticated using (created_at > now() - interval '30 days');
+  for select to authenticated using (created_at > now() - interval '30 days' and public.arkmate_can_use_forum());
 create policy "Write own posts" on public.forum_posts
-  for insert to authenticated with check ((select auth.uid()) = user_id and public.arkmate_can_post());
+  for insert to authenticated with check ((select auth.uid()) = user_id and public.arkmate_can_use_forum());
 create policy "Edit own posts" on public.forum_posts
-  for update to authenticated using ((select auth.uid()) = user_id and public.arkmate_can_post())
+  for update to authenticated using ((select auth.uid()) = user_id and public.arkmate_can_use_forum())
   with check ((select auth.uid()) = user_id);
 create policy "Delete own posts, admins any" on public.forum_posts
   for delete to authenticated using ((select auth.uid()) = user_id or public.arkmate_is_admin());
@@ -241,10 +264,10 @@ drop policy if exists "Delete own replies, admins any" on public.forum_replies;
 create policy "Read replies to recent posts" on public.forum_replies
   for select to authenticated using (exists (select 1 from public.forum_posts p where p.id = post_id));
 create policy "Write own replies" on public.forum_replies
-  for insert to authenticated with check ((select auth.uid()) = user_id and public.arkmate_can_post()
+  for insert to authenticated with check ((select auth.uid()) = user_id and public.arkmate_can_use_forum()
     and exists (select 1 from public.forum_posts p where p.id = post_id));
 create policy "Edit own replies" on public.forum_replies
-  for update to authenticated using ((select auth.uid()) = user_id and public.arkmate_can_post())
+  for update to authenticated using ((select auth.uid()) = user_id and public.arkmate_can_use_forum())
   with check ((select auth.uid()) = user_id);
 create policy "Delete own replies, admins any" on public.forum_replies
   for delete to authenticated using ((select auth.uid()) = user_id or public.arkmate_is_admin());
@@ -269,9 +292,9 @@ alter table public.forum_likes enable row level security;
 drop policy if exists "Read likes" on public.forum_likes;
 drop policy if exists "Like as yourself" on public.forum_likes;
 drop policy if exists "Unlike your own" on public.forum_likes;
-create policy "Read likes" on public.forum_likes for select to authenticated using (true);
+create policy "Read likes" on public.forum_likes for select to authenticated using (public.arkmate_can_use_forum());
 create policy "Like as yourself" on public.forum_likes
-  for insert to authenticated with check ((select auth.uid()) = user_id and public.arkmate_can_post());
+  for insert to authenticated with check ((select auth.uid()) = user_id and public.arkmate_can_use_forum());
 create policy "Unlike your own" on public.forum_likes
   for delete to authenticated using ((select auth.uid()) = user_id);
 
@@ -297,7 +320,7 @@ drop policy if exists "Report as yourself" on public.forum_reports;
 drop policy if exists "Admins read reports" on public.forum_reports;
 drop policy if exists "Admins clear reports" on public.forum_reports;
 create policy "Report as yourself" on public.forum_reports
-  for insert to authenticated with check ((select auth.uid()) = user_id and public.arkmate_can_post());
+  for insert to authenticated with check ((select auth.uid()) = user_id and public.arkmate_can_use_forum());
 create policy "Admins read reports" on public.forum_reports
   for select to authenticated using (public.arkmate_is_admin());
 create policy "Admins clear reports" on public.forum_reports
@@ -355,6 +378,8 @@ exception when others then
   raise notice 'Nightly clean-up not scheduled (%). Old posts are still hidden after 30 days.', sqlerrm;
 end;
 $$;
+
+drop function if exists public.arkmate_can_post();
 
 -- ---------- The admin ----------
 update public.profiles set is_admin = true

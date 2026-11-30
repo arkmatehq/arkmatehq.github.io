@@ -1311,8 +1311,10 @@ function render() {
 
   // Community is only for logged-in people: hide its button, and leave the page if logged out
   // (once we've finished checking for a saved login, so logged-in people aren't bounced on page load).
-  $('nav-community').hidden = !account.user;
-  if (state.page === 'community' && !account.user && (account.ready || !account.enabled)) {
+  // (Accounts banned from Community don't get the tab either.)
+  const canUseForum = account.user && !account.forumBanned;
+  $('nav-community').hidden = !canUseForum;
+  if (state.page === 'community' && !canUseForum && (account.ready || !account.enabled)) {
     showPage('taming');
     return;
   }

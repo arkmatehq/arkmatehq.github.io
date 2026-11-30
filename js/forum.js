@@ -13,11 +13,11 @@ const POST_DAYS = 30;   // posts are removed this long after they're made (see s
 const GAME_TAGS = { ase: 'Evolved', asa: 'Ascended' };
 
 const forum = {
-  view: 'list',        // 'list', 'post', 'new', 'edit', 'reports'
+  view: 'list',        // 'list', 'post', 'new', 'edit', 'reports', 'accounts'
   postId: null,
   section: 'all',
   search: '',
-  me: null,            // my profile: { username, is_admin, banned }
+  me: null,            // my profile: { username, is_admin, banned, accepted_rules_at }
   reportCount: 0,
 };
 
@@ -46,14 +46,14 @@ function daysLeft(iso) {
 }
 const sectionTag = id => `<span class="forum-tag" style="--c:${SECTIONS[id].color}">${SECTIONS[id].name}</span>`;
 const gameTag = g => (g ? `<span class="forum-tag plain">${GAME_TAGS[g]}</span>` : '');
-const authorName = a => (a ? `<b>${esc(a.username)}</b>${a.is_admin ? ' <span class="forum-tag admin">Admin</span>' : ''}${a.banned ? ' <span class="forum-tag banned">Banned</span>' : ''}` : '<b>[deleted]</b>');
+const authorName = a => (a ? `<b>${esc(a.username)}</b>${a.is_admin ? ' <span class="forum-tag admin">Admin</span>' : ''}${a.banned || a.forum_banned ? ' <span class="forum-tag banned">Banned</span>' : ''}` : '<b>[deleted]</b>');
 const countOf = x => (x && x[0] ? x[0].count : 0);
 
 // Called by app.js whenever the Community page is shown.
 async function setupForum() {
   if (!account.user) return;
   if (!forum.me || forum.me.id !== account.user.id) {
-    const { data } = await db().from('profiles').select('id, username, is_admin, banned').eq('id', account.user.id).single();
+    const { data } = await db().from('profiles').select('id, username, is_admin, banned, accepted_rules_at').eq('id', account.user.id).single();
     forum.me = data || { id: account.user.id, username: account.username, is_admin: false, banned: false };
   }
   showForum(forum.view, forum.postId);
@@ -64,7 +64,8 @@ function showForum(view, postId = null) {
   forum.postId = postId;
   const box = $('forum');
   box.innerHTML = '<p class="hint">Loading…</p>';
-  ({ list: renderForumList, post: renderForumPost, new: renderPostForm, edit: renderPostForm, reports: renderReports })[view](box);
+  ({ list: renderForumList, post: renderForumPost, new: renderPostForm, edit: renderPostForm, reports: renderReports,
+     accounts: renderAccounts })[view](box);
   window.scrollTo(0, 0);
 }
 
@@ -72,7 +73,7 @@ function showForum(view, postId = null) {
 
 async function renderForumList(box) {
   let q = db().from('forum_posts').select(`id, section, game, title, created_at, edited_at, user_id,
-      author:profiles!forum_posts_author_fk(username, is_admin, banned),
+      author:profiles!forum_posts_author_fk(username, is_admin, banned, forum_banned),
       replies:forum_replies!forum_replies_post_fk(count),
       likes:forum_likes!forum_likes_post_fk(count)`)
     .order('created_at', { ascending: false }).limit(100);
@@ -80,7 +81,7 @@ async function renderForumList(box) {
   const words = forum.search.replace(/[,()%*\\:."']/g, ' ').trim();
   if (words) q = q.or(`title.ilike.%${words}%,body.ilike.%${words}%`);
   const [{ data: posts, error }] = await Promise.all([q, loadReportCount()]);
-  if (forum.view !== 'list') return;
+  if (forum.view !== 'list' || !forum.me) return;   // moved on, or logged out while loading
 
   const chips = [['all', 'All', null], ...Object.entries(SECTIONS).map(([id, s]) => [id, s.name, s.color])]
     .map(([id, name, color]) => `<button class="small forum-chip ${forum.section === id ? 'active' : ''}" data-section="${id}"
@@ -98,6 +99,7 @@ async function renderForumList(box) {
     <div class="forum-head">
       <h2>Community</h2>
       <div class="forum-head-buttons">
+        ${forum.me.is_admin ? '<button id="forum-accounts">Accounts</button>' : ''}
         ${forum.me.is_admin ? `<button id="forum-reports">Reports${forum.reportCount ? ` <span class="forum-badge">${forum.reportCount}</span>` : ''}</button>` : ''}
         ${forum.me.banned ? '' : '<button id="forum-new" class="primary">+ New post</button>'}
       </div>
@@ -114,8 +116,9 @@ async function renderForumList(box) {
 
   box.querySelectorAll('[data-section]').forEach(b => b.addEventListener('click', () => { forum.section = b.dataset.section; showForum('list'); }));
   box.querySelectorAll('[data-post]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); showForum('post', +a.dataset.post); }));
-  if ($('forum-new')) $('forum-new').addEventListener('click', () => showForum('new'));
+  if ($('forum-new')) $('forum-new').addEventListener('click', async () => { if (await ensureRulesAccepted()) showForum('new'); });
   if ($('forum-reports')) $('forum-reports').addEventListener('click', () => showForum('reports'));
+  if ($('forum-accounts')) $('forum-accounts').addEventListener('click', () => showForum('accounts'));
   let timer;
   $('forum-search').addEventListener('input', e => {
     clearTimeout(timer);
@@ -137,13 +140,13 @@ async function renderForumPost(box) {
   const id = forum.postId;
   const [postRes, repliesRes] = await Promise.all([
     db().from('forum_posts').select(`id, section, game, title, body, created_at, edited_at, user_id,
-        author:profiles!forum_posts_author_fk(username, is_admin, banned),
+        author:profiles!forum_posts_author_fk(username, is_admin, banned, forum_banned),
         likes:forum_likes!forum_likes_post_fk(count)`).eq('id', id).maybeSingle(),
     db().from('forum_replies').select(`id, body, created_at, edited_at, user_id,
-        author:profiles!forum_replies_author_fk(username, is_admin, banned),
+        author:profiles!forum_replies_author_fk(username, is_admin, banned, forum_banned),
         likes:forum_likes!forum_likes_reply_fk(count)`).eq('post_id', id).order('created_at'),
   ]);
-  if (forum.view !== 'post' || forum.postId !== id) return;
+  if (forum.view !== 'post' || forum.postId !== id || !forum.me) return;
   const post = postRes.data, replies = repliesRes.data || [];
   if (!post) {
     box.innerHTML = `<button id="forum-back" class="small">← All posts</button>
@@ -157,6 +160,7 @@ async function renderForumPost(box) {
     .or(`post_id.eq.${id}${ids.length ? `,reply_id.in.(${ids.join(',')})` : ''}`);
   const likedPost = (mine || []).some(l => l.post_id === id);
   const likedReplies = new Set((mine || []).map(l => l.reply_id).filter(Boolean));
+  if (forum.view !== 'post' || forum.postId !== id || !forum.me || !account.user) return;
   const meId = account.user.id, admin = forum.me.is_admin, canPost = !forum.me.banned;
 
   const actions = (kind, item, liked) => {
@@ -167,7 +171,7 @@ async function renderForumPost(box) {
       ${own && kind === 'post' ? '<button class="small primary" data-fixed>✓ Mark as fixed</button>' : ''}
       ${own ? `<button class="small" data-delete="${kind}:${item.id}">Delete</button>` : ''}
       ${!own && admin ? `<button class="small danger" data-delete="${kind}:${item.id}">Delete (admin)</button>` : ''}
-      ${!own && admin && item.author && !item.author.is_admin ? `<button class="small danger" data-ban="${item.user_id}" data-banned="${item.author.banned}">${item.author.banned ? 'Unban' : 'Ban'} ${esc(item.author.username)}</button>` : ''}
+      ${!own && admin && item.author && !item.author.is_admin ? `<button class="small danger" data-ban="${item.user_id}" data-name="${esc(item.author.username)}" data-banned="${item.author.banned || item.author.forum_banned}">${item.author.banned || item.author.forum_banned ? 'Unban' : 'Ban'} ${esc(item.author.username)}</button>` : ''}
       ${!own && canPost ? `<button class="small" data-report="${kind}:${item.id}">Report</button>` : ''}
     </div>`;
   };
@@ -259,15 +263,12 @@ async function renderForumPost(box) {
   }));
 
   box.querySelectorAll('[data-ban]').forEach(b => b.addEventListener('click', async () => {
-    const unban = b.dataset.banned === 'true';
-    if (!confirm(unban ? 'Let this account post again?' : 'Ban this account? They can still read, but can\'t post, reply, like or report.')) return;
-    const { data, error } = await db().from('profiles').update({ banned: !unban }).eq('id', b.dataset.ban).select('id');
-    if (error || !data.length) return alert(forumError(error, "Couldn't change it."));
-    reload();
+    if (await setBanned(b.dataset.ban, b.dataset.name, b.dataset.banned !== 'true')) reload();
   }));
 
   if ($('reply-form')) $('reply-form').addEventListener('submit', async e => {
     e.preventDefault();
+    if (!(await ensureRulesAccepted())) return;
     const btn = e.target.querySelector('[type=submit]');
     btn.disabled = true;
     const { error } = await db().from('forum_replies').insert({ post_id: id, body: $('reply-body').value.trim() });
@@ -328,6 +329,133 @@ async function renderPostForm(box) {
   });
 }
 
+// ---------- The posting rules, shown before someone's first post or reply ----------
+
+// Resolves true once the person has agreed (straight away if they already have), false if they cancel.
+function ensureRulesAccepted() {
+  if (forum.me.accepted_rules_at) return Promise.resolve(true);
+  return new Promise(resolve => {
+    const dlg = document.createElement('dialog');
+    dlg.className = 'dialog';
+    dlg.innerHTML = `
+      <h2>Before you post</h2>
+      <p class="warn" style="margin-top:0">If you say or do anything harmful or discriminatory in a post or reply,
+        your post may be taken down and your account may be banned from ArkMate.</p>
+      <p class="hint">Be kind, help each other out, and use the Report button if you see something that breaks these rules.</p>
+      <label class="filter"><input type="checkbox" id="rules-ok"> I understand</label>
+      <p id="rules-error" class="warn" hidden></p>
+      <div class="dialog-buttons">
+        <button type="button" id="rules-continue" class="primary" disabled>Continue</button>
+        <button type="button" id="rules-cancel">Cancel</button>
+      </div>`;
+    document.body.appendChild(dlg);
+    const done = ok => { dlg.close(); dlg.remove(); resolve(ok); };
+    dlg.querySelector('#rules-ok').addEventListener('change', e => { dlg.querySelector('#rules-continue').disabled = !e.target.checked; });
+    dlg.querySelector('#rules-cancel').addEventListener('click', () => done(false));
+    dlg.addEventListener('cancel', e => { e.preventDefault(); done(false); });   // Esc key
+    dlg.querySelector('#rules-continue').addEventListener('click', async () => {
+      const { error } = await db().rpc('arkmate_accept_rules');
+      if (error) {
+        const box = dlg.querySelector('#rules-error');
+        box.textContent = forumError(error); box.hidden = false;
+        return;
+      }
+      forum.me.accepted_rules_at = new Date().toISOString();
+      done(true);
+    });
+    dlg.showModal();
+  });
+}
+
+// ---------- Banning (admins only) ----------
+// Two kinds of ban:
+//   Community only  - the Community tab disappears and the database refuses them the forum.
+//   Whole website   - logged out, can't log back in; the database refuses them pins, servers and the forum.
+
+// Ban (asks which kind, and an optional reason) or unban an account. Resolves true if something changed.
+function setBanned(userId, username, ban) {
+  if (!ban) {
+    if (!confirm(`Unban ${username}? They'll get back everything they were banned from.`)) return Promise.resolve(false);
+    return saveBan(userId, { banned: false, forum_banned: false, ban_reason: null });
+  }
+  return new Promise(resolve => {
+    const dlg = document.createElement('dialog');
+    dlg.className = 'dialog';
+    dlg.innerHTML = `
+      <h2>Ban ${esc(username)}</h2>
+      <label class="filter ban-choice"><input type="radio" name="ban-kind" value="forum" checked>
+        <span><b>From Community only</b><br><span class="hint">The Community tab disappears for them. They can still log in and use their pins and servers.</span></span></label>
+      <label class="filter ban-choice"><input type="radio" name="ban-kind" value="site">
+        <span><b>From the whole website</b><br><span class="hint">They're logged out and can't log back in. Their pins, servers and Community access stop working.</span></span></label>
+      <label>Reason <span class="hint">(optional, they'll see it)</span>
+        <input id="ban-reason" maxlength="300" placeholder="e.g. Rude replies after a warning"></label>
+      <p id="ban-error" class="warn" hidden></p>
+      <div class="dialog-buttons">
+        <button type="button" id="ban-go" class="primary">Ban</button>
+        <button type="button" id="ban-cancel">Cancel</button>
+      </div>`;
+    document.body.appendChild(dlg);
+    const done = ok => { dlg.close(); dlg.remove(); resolve(ok); };
+    dlg.querySelector('#ban-cancel').addEventListener('click', () => done(false));
+    dlg.addEventListener('cancel', e => { e.preventDefault(); done(false); });   // Esc key
+    dlg.querySelector('#ban-go').addEventListener('click', async () => {
+      const site = dlg.querySelector('input[name=ban-kind]:checked').value === 'site';
+      const reason = dlg.querySelector('#ban-reason').value.trim().slice(0, 300) || null;
+      const ok = await saveBan(userId, { banned: site, forum_banned: !site, ban_reason: reason }, dlg.querySelector('#ban-error'));
+      if (ok) done(true);
+    });
+    dlg.showModal();
+  });
+}
+
+async function saveBan(userId, fields, errorBox) {
+  const { data, error } = await db().from('profiles').update(fields).eq('id', userId).select('id');
+  if (error || !data.length) {
+    const msg = forumError(error, "Couldn't change it (admins can't be banned).");
+    if (errorBox) { errorBox.textContent = msg; errorBox.hidden = false; } else alert(msg);
+    return false;
+  }
+  return true;
+}
+
+async function renderAccounts(box) {
+  let q = db().from('profiles').select('id, username, is_admin, banned, forum_banned, ban_reason, created_at')
+    .order('created_at', { ascending: false }).limit(200);
+  const words = (forum.accountSearch || '').replace(/[,()%*\\:."']/g, ' ').trim();
+  if (words) q = q.ilike('username', `%${words}%`);
+  const { data, error } = await q;
+  if (forum.view !== 'accounts' || !forum.me) return;
+  const rows = (data || []).map(p => `
+    <tr>
+      <td>${esc(p.username)} ${p.is_admin ? '<span class="forum-tag admin">Admin</span>' : ''}
+        ${p.banned || p.forum_banned ? `<span class="forum-tag banned">${p.banned ? 'Banned from website' : 'Banned from Community'}</span>${p.ban_reason ? ` <span class="hint">${esc(p.ban_reason)}</span>` : ''}` : ''}</td>
+      <td class="hint">${new Date(p.created_at).toLocaleDateString()}</td>
+      <td>${p.is_admin ? '' : `<button class="small ${p.banned || p.forum_banned ? '' : 'danger'}" data-acct="${p.id}" data-name="${esc(p.username)}"
+        data-banned="${p.banned || p.forum_banned}">${p.banned || p.forum_banned ? 'Unban' : 'Ban…'}</button>`}</td>
+    </tr>`).join('');
+  box.innerHTML = `
+    <button id="forum-back" class="small">← All posts</button>
+    <h2>Accounts</h2>
+    <p class="hint">Only admins see this. You can ban an account from the Community tab only, or from the whole website
+      (logged out, can't log back in, pins and servers stop working). Unbanning gives everything back.</p>
+    <input id="acct-search" type="search" placeholder="Search usernames…" value="${esc(forum.accountSearch || '')}" class="acct-search">
+    ${error ? `<p class="warn">${esc(forumError(error))}</p>` : ''}
+    <table class="acct-table"><thead><tr><th>Username</th><th>Joined</th><th></th></tr></thead><tbody>
+      ${rows || '<tr><td colspan="3" class="hint">No accounts match.</td></tr>'}</tbody></table>`;
+  $('forum-back').addEventListener('click', () => showForum('list'));
+  box.querySelectorAll('[data-acct]').forEach(b => b.addEventListener('click', async () => {
+    if (await setBanned(b.dataset.acct, b.dataset.name, b.dataset.banned !== 'true')) renderAccounts(box);
+  }));
+  let timer;
+  $('acct-search').addEventListener('input', e => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      forum.accountSearch = e.target.value;
+      renderAccounts(box).then(() => { const el = $('acct-search'); el.focus(); el.setSelectionRange(el.value.length, el.value.length); });
+    }, 400);
+  });
+}
+
 // ---------- Reports (admins only) ----------
 
 async function renderReports(box) {
@@ -336,7 +464,7 @@ async function renderReports(box) {
       post:forum_posts!forum_reports_post_fk(id, title, body, author:profiles!forum_posts_author_fk(username)),
       reply:forum_replies!forum_reports_reply_fk(id, body, post_id, author:profiles!forum_replies_author_fk(username))`)
     .order('created_at', { ascending: false });
-  if (forum.view !== 'reports') return;
+  if (forum.view !== 'reports' || !forum.me) return;
   const items = (data || []).map(r => {
     const target = r.post || r.reply;
     const text = r.post ? `<b>${esc(r.post.title)}</b><br>${esc(r.post.body)}` : r.reply ? esc(r.reply.body) : '(already removed)';
