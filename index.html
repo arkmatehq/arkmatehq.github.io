@@ -43,6 +43,7 @@
         <div class="topbar-buttons">
           <button data-page="multipliers">Multipliers</button>
           <button id="go-home">Home</button>
+          <button id="account-btn" hidden>Log in</button>
         </div>
       </header>
 
@@ -138,6 +139,7 @@
           <h2>Multipliers <small id="mult-game"></small></h2>
           <p class="hint">Set these to match your server. Official servers use 1 for everything.
             Changes save automatically, and Evolved and Ascended keep separate settings.</p>
+          <div id="server-box" class="card server-box" hidden></div>
           <div class="presets">
             <button id="preset-official">Official (all 1x)</button>
             <button id="preset-event">Breeding/taming event (2x)</button>
@@ -149,6 +151,12 @@
     </div>
   </div>
 
+  <!-- Log in / sign up window (filled in by js/account.js) -->
+  <dialog id="account-dialog" class="dialog"><div id="account-body"></div></dialog>
+
+  <script src="js/vendor/supabase.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/account.js"></script>
   <script src="js/data.js"></script>
   <script src="js/maps.js"></script>
   <script src="js/dinos.js"></script>

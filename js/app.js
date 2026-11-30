@@ -63,16 +63,158 @@ function getSettings(game = state.game) {
 
 function saveSettings(settings) {
   localStorage.setItem('arkmate.settings.' + state.game, JSON.stringify(settings));
+  const server = activeServer();
+  if (server) { server.settings = { ...settings }; queueServerSave(server); }
   const note = document.getElementById('mult-saved');
+  note.textContent = server ? `Saved to ${server.name} ✓` : 'Saved ✓';
   note.hidden = false;
   clearTimeout(saveSettings.timer);
   saveSettings.timer = setTimeout(() => (note.hidden = true), 1500);
 }
 
+// ---------- Servers: named sets of multipliers (logged in only, saved in Supabase) ----------
+// Picking a server copies its multipliers into the page; changes then save back to that server.
+
+const myServers = { loaded: false, list: [], error: null };
+const activeServerKey = () => 'arkmate.server.' + state.game;
+
+function activeServer() {
+  if (!account.user) return null;
+  const id = +localStorage.getItem(activeServerKey());
+  return myServers.list.find(s => s.id === id && s.game === state.game) || null;
+}
+function setActiveServer(server) {
+  if (server) {
+    localStorage.setItem(activeServerKey(), server.id);
+    localStorage.setItem('arkmate.settings.' + state.game, JSON.stringify({ ...DEFAULT_SETTINGS, ...server.settings }));
+  } else {
+    localStorage.removeItem(activeServerKey());
+  }
+}
+
+async function loadServers() {
+  if (!account.user) { Object.assign(myServers, { loaded: false, list: [], error: null }); return; }
+  const { data, error } = await account.client.from('servers')
+    .select('id, game, name, settings').eq('user_id', account.user.id).order('name');
+  myServers.list = data || [];
+  myServers.error = error ? "Couldn't load your servers. Try refreshing the page." : null;
+  myServers.loaded = true;
+  const s = activeServer();
+  if (s) setActiveServer(s);   // use the saved numbers (they may have been changed on another device)
+  if (state.game) render();
+}
+
+// Saves a server's settings a moment after the last change (so typing doesn't send every keystroke).
+function queueServerSave(server) {
+  clearTimeout(queueServerSave.timers?.[server.id]);
+  queueServerSave.timers = queueServerSave.timers || {};
+  queueServerSave.timers[server.id] = setTimeout(async () => {
+    const { error } = await account.client.from('servers').update({ settings: server.settings }).eq('id', server.id);
+    if (error) { myServers.error = `Couldn't save to ${server.name}. Check your connection.`; renderServerBox(); }
+  }, 800);
+}
+
+async function createServer(name) {
+  const { data, error } = await account.client.from('servers')
+    .insert({ game: state.game, name, settings: getSettings() })
+    .select('id, game, name, settings').single();
+  if (error) throw new Error(/at most/.test(error.message) ? error.message : "Couldn't save the server. Check your connection.");
+  myServers.list.push(data);
+  myServers.list.sort((a, b) => a.name.localeCompare(b.name));
+  setActiveServer(data);
+}
+
+async function renameServer(server, name) {
+  const { error } = await account.client.from('servers').update({ name }).eq('id', server.id);
+  if (error) throw new Error("Couldn't rename it. Check your connection.");
+  server.name = name;
+}
+
+async function deleteServer(server) {
+  const { data, error } = await account.client.from('servers').delete().eq('id', server.id).select('id');
+  if (error || !data || !data.length) throw new Error("Couldn't delete it. Check your connection.");
+  myServers.list = myServers.list.filter(s => s.id !== server.id);
+  setActiveServer(null);
+}
+
+// The servers box at the top of the Multipliers page.
+function renderServerBox() {
+  const box = $('server-box');
+  if (!account.enabled) { box.innerHTML = ''; box.hidden = true; return; }
+  box.hidden = false;
+  if (!account.user) {
+    box.innerHTML = `<p class="hint" style="margin:0">Play on more than one server? <b>Log in</b> to save these settings for each server
+      and switch between them, on any device.</p><button id="server-login" class="small">Log in</button>`;
+    $('server-login').addEventListener('click', () => openAccountDialog('login'));
+    return;
+  }
+  const servers = myServers.list.filter(s => s.game === state.game);
+  const active = activeServer();
+  box.innerHTML = `
+    <div class="server-row">
+      <label>Server
+        <select id="server-select">
+          <option value="">${servers.length ? '— None (not saved to a server) —' : '— No servers saved yet —'}</option>
+          ${servers.map(s => `<option value="${s.id}" ${s === active ? 'selected' : ''}>${esc(s.name)}</option>`).join('')}
+        </select>
+      </label>
+      <button id="server-new" class="small">+ New server</button>
+      ${active ? '<button id="server-rename" class="small">Rename</button><button id="server-delete" class="small">Delete</button>' : ''}
+    </div>
+    <form id="server-form" class="server-row" hidden>
+      <input id="server-name" maxlength="60" placeholder="Server name, e.g. My PvE cluster" required>
+      <button type="submit" class="small primary">Save</button>
+      <button type="button" id="server-form-cancel" class="small">Cancel</button>
+    </form>
+    <p class="hint" style="margin:8px 0 0">${active
+      ? `Showing <b>${esc(active.name)}</b>. Changes below save to it automatically.`
+      : 'Set the numbers below, then press "New server" to save them under a name.'}</p>
+    ${myServers.error ? `<p class="warn">${esc(myServers.error)}</p>` : ''}
+    <p id="server-error" class="warn" hidden></p>`;
+
+  const showError = err => { $('server-error').textContent = err.message; $('server-error').hidden = false; };
+  let formMode = 'new';
+  const openForm = (mode, value) => {
+    formMode = mode;
+    $('server-form').hidden = false;
+    $('server-name').value = value;
+    $('server-name').focus();
+  };
+  $('server-select').addEventListener('change', e => {
+    setActiveServer(servers.find(s => s.id === +e.target.value) || null);
+    renderMultipliers();
+  });
+  $('server-new').addEventListener('click', () => openForm('new', ''));
+  if (active) {
+    $('server-rename').addEventListener('click', () => openForm('rename', active.name));
+    $('server-delete').addEventListener('click', async () => {
+      if (!confirm(`Delete the server "${active.name}"? Its saved multipliers will be gone (the numbers below stay).`)) return;
+      try { await deleteServer(active); renderMultipliers(); } catch (err) { showError(err); }
+    });
+  }
+  $('server-form-cancel').addEventListener('click', () => { $('server-form').hidden = true; });
+  $('server-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const name = $('server-name').value.trim();
+    if (!name) return;
+    try {
+      if (formMode === 'rename') await renameServer(active, name); else await createServer(name);
+      renderMultipliers();
+    } catch (err) { showError(err); }
+  });
+}
+
+account.onChange(() => {
+  myServers.error = null;
+  loadServers();
+  if (state.game) render();
+});
+
 // Builds the multipliers form, one group box per group.
 function renderMultipliers() {
   const settings = getSettings();
   document.getElementById('mult-game').textContent = '· ' + (state.game === 'ase' ? 'Evolved' : 'Ascended');
+  renderServerBox();
   const form = document.getElementById('mult-form');
   form.innerHTML = '';
   const groups = [...new Set(MULTIPLIERS.map(m => m.group))];
@@ -161,8 +303,9 @@ function updateMultStep(prefix, group) {
   $(prefix + '-mults-summary').hidden = !ok;
   $(prefix + '-step2').hidden = !ok;
   const s = getSettings();
-  $(prefix + '-mults-text').innerHTML = 'Your multipliers: ' + MULTIPLIERS.filter(m => m.group === group)
-    .map(m => `${m.label} <b>${s[m.key]}x</b>`).join(' · ');
+  const server = activeServer();
+  $(prefix + '-mults-text').innerHTML = (server ? `Server <b>${esc(server.name)}</b>: ` : 'Your multipliers: ') +
+    MULTIPLIERS.filter(m => m.group === group).map(m => `${m.label} <b>${s[m.key]}x</b>`).join(' · ');
 }
 
 function wireMultStep(prefix, group, onConfirm) {
@@ -616,8 +759,75 @@ function toggleFound(m) {
 
 // zoom: null = "fit to the map picture" on the next draw.
 function resetView() {
-  Object.assign(view, { zoom: null, selected: null });
+  Object.assign(view, { zoom: null, selected: null, pin: null, draft: null, adding: false });
 }
+
+// ---------- Your own locations (logged in only; saved in Supabase, private to each account) ----------
+// The database only ever returns or removes the logged-in person's own rows (supabase/setup.sql).
+
+const MINE_COLOR = '#ff5fa2';
+const myPins = { key: null, list: [], error: null };
+const pinKey = () => [state.game, currentMap().id, currentArea().name].join('|');
+
+// Loads your pins for the map and area on screen (only when that changed, unless `force`).
+async function loadPins(force) {
+  if (!account.user) { Object.assign(myPins, { key: null, list: [], error: null }); return; }
+  const key = pinKey();
+  if (!force && myPins.key === key) return;
+  Object.assign(myPins, { key, list: [], error: null });
+  const { data, error } = await account.client.from('custom_locations')
+    .select('id, lat, lon, name, note')
+    .eq('user_id', account.user.id).eq('game', state.game).eq('map_id', currentMap().id).eq('area', currentArea().name)
+    .order('created_at');
+  if (pinKey() !== key) return;   // the map changed while loading
+  myPins.list = data || [];
+  myPins.error = error ? "Couldn't load your locations. Try refreshing the page." : null;
+  if (state.page === 'maps') { renderMapSidebar(); drawMap(); }
+}
+
+async function savePin(name, note) {
+  const { data, error } = await account.client.from('custom_locations')
+    .insert({ game: state.game, map_id: currentMap().id, area: currentArea().name,
+      lat: view.draft.lat, lon: view.draft.lon, name, note })
+    .select('id, lat, lon, name, note').single();
+  if (error) throw new Error(/at most/.test(error.message) ? error.message : "Couldn't save it. Check your connection and try again.");
+  myPins.list.push(data);
+  Object.assign(view, { draft: null, adding: false, pin: data.id, selected: null });
+}
+
+async function removePin(id) {
+  // .select() returns what was actually removed; the database refuses anything that isn't yours.
+  const { data, error } = await account.client.from('custom_locations').delete().eq('id', id).select('id');
+  if (error || !data || !data.length) throw new Error("Couldn't remove it. You can only remove locations you added.");
+  myPins.list = myPins.list.filter(p => p.id !== id);
+  view.pin = null;
+}
+
+// Your pins that pass the "show" tick box and the search box.
+function visiblePins() {
+  if (!account.user || getMapPrefs().showMine === false) return [];
+  const q = ($('map-search').value || '').trim().toLowerCase();
+  return myPins.list.filter(pin => !q || (pin.name + ' ' + pin.note).toLowerCase().includes(q));
+}
+
+// Map position (lat, lon) under the mouse.
+function eventToMap(e) {
+  const svg = $('map-wrap').querySelector('svg');
+  const pt = svg.createSVGPoint();
+  pt.x = e.clientX; pt.y = e.clientY;
+  const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+  return { lat: Math.round(p.y * 10) / 10, lon: Math.round(p.x * 10) / 10 };
+}
+
+// Diamond shape for your own pins (so they don't look like the wiki's dots).
+const diamond = (x, y, r) => `M${x} ${y - r}L${x + r} ${y}L${x} ${y + r}L${x - r} ${y}Z`;
+
+// When someone logs in or out, reload their pins.
+account.onChange(() => {
+  Object.assign(view, { pin: null, draft: null, adding: false });
+  myPins.key = null;
+  if (state.game && state.page === 'maps') { renderMapSidebar(); drawMap(); loadPins(); }
+});
 
 // Zooms so the map picture fills the view (matters for small areas like the Fjordur realms).
 function fitView() {
@@ -633,6 +843,7 @@ function setupMaps() {
   $('map-search').value = getMapPrefs().search || '';
   renderMapSidebar();
   drawMap();
+  loadPins();
 }
 
 // The sidebar part: map picker, area buttons (e.g. Fjordur realms) and filters.
@@ -680,16 +891,27 @@ function renderMapSidebar() {
       ${filters || '<p class="hint">Nothing on this map yet.</p>'}
       <label class="filter"><input type="checkbox" id="map-hide-found" ${p.hideFound ? 'checked' : ''}>
         Hide ones I've found <span class="count">${foundHere}</span></label>
-    </div>`;
+    </div>
+    ${myLocationsSection(p)}`;
 
   $('map-select').addEventListener('change', e => {
     saveMapPrefs({ ...getMapPrefs(), map: e.target.value, area: null });
-    resetView(); renderMapSidebar(); drawMap();
+    resetView(); renderMapSidebar(); drawMap(); loadPins();
   });
   document.querySelectorAll('[data-area]').forEach(b => b.addEventListener('click', () => {
     saveMapPrefs({ ...getMapPrefs(), area: b.dataset.area });
-    resetView(); renderMapSidebar(); drawMap();
+    resetView(); renderMapSidebar(); drawMap(); loadPins();
   }));
+  if ($('mine-login')) $('mine-login').addEventListener('click', () => openAccountDialog('login'));
+  if ($('map-show-mine')) $('map-show-mine').addEventListener('change', e => {
+    saveMapPrefs({ ...getMapPrefs(), showMine: e.target.checked });
+    drawMap();
+  });
+  if ($('map-add')) $('map-add').addEventListener('click', () => {
+    Object.assign(view, { adding: !view.adding, draft: null, pin: null, selected: null });
+    if (view.adding && getMapPrefs().showMine === false) saveMapPrefs({ ...getMapPrefs(), showMine: true });
+    renderMapSidebar(); drawMap();
+  });
   document.querySelectorAll('[data-bg]').forEach(b => b.addEventListener('click', () => {
     saveMapPrefs({ ...getMapPrefs(), bg: b.dataset.bg });
     renderMapSidebar(); drawMap();
@@ -704,6 +926,25 @@ function renderMapSidebar() {
     saveMapPrefs({ ...getMapPrefs(), hideFound: e.target.checked });
     drawMap();
   });
+}
+
+// Sidebar box for your own locations: a log-in prompt, or the show tick box and "add" button.
+function myLocationsSection(p) {
+  if (!account.enabled) return '';
+  if (!account.user) return `
+    <div class="side-section">
+      <div class="side-title">My locations</div>
+      <p class="hint">Log in to add your own pins, like your base or a good metal spot. Only you can see them.</p>
+      <button id="mine-login" class="small">Log in</button>
+    </div>`;
+  return `
+    <div class="side-section">
+      <div class="side-title">My locations</div>
+      <label class="filter"><input type="checkbox" id="map-show-mine" ${p.showMine !== false ? 'checked' : ''}>
+        <span class="mine-dot"></span>Show mine <span class="count">${myPins.list.length}</span></label>
+      ${myPins.error ? `<p class="warn">${esc(myPins.error)}</p>` : ''}
+      <button id="map-add" class="small ${view.adding ? 'active' : ''}">${view.adding ? 'Cancel adding' : '+ Add a location'}</button>
+    </div>`;
 }
 
 // Which markers pass the filters and search box. Returns their positions in area.markers.
@@ -771,13 +1012,23 @@ function drawMap() {
       stroke-width="${view.selected === i ? stroke * 2.5 : stroke}"><title>${esc(m[3])} (${m[1]}, ${m[2]})</title></circle>`;
   }).join('');
 
+  // Your own pins (diamonds), plus the one you're placing (hollow, dashed)
+  const pins = visiblePins();
+  let mine = pins.map(pin => {
+    const sel = view.pin === pin.id;
+    return `<path data-pin="${pin.id}" d="${diamond(pin.lon, pin.lat, (sel ? 1.8 : 1.25) * r)}" fill="${MINE_COLOR}"
+      class="mine ${sel ? 'selected' : ''}" stroke-width="${sel ? stroke * 2.5 : stroke}"><title>${esc(pin.name)} (${pin.lat}, ${pin.lon})</title></path>`;
+  }).join('');
+  if (view.draft) mine += `<path d="${diamond(view.draft.lon, view.draft.lat, 1.8 * r)}" class="draft"
+    stroke="${MINE_COLOR}" stroke-width="${stroke * 2.5}" stroke-dasharray="${r * 0.6}"/>`;
+
   // The SVG and its map picture are made once and kept, so dragging and zooming don't reload the picture.
   let svg = $('map-wrap').querySelector('svg');
   if (!svg) {
     $('map-wrap').innerHTML = `
       <svg xmlns="http://www.w3.org/2000/svg">
         <rect x="-50" y="-50" width="200" height="200" fill="#0f212b"/>
-        <g class="bg"></g><g class="grid"></g><g class="dots"></g>
+        <g class="bg"></g><g class="grid"></g><g class="dots"></g><g class="mine"></g>
       </svg>`;
     svg = $('map-wrap').querySelector('svg');
   }
@@ -796,16 +1047,26 @@ function drawMap() {
   svg.setAttribute('viewBox', `${x0} ${y0} ${size} ${size}`);
   svg.querySelector('.grid').innerHTML = grid;
   svg.querySelector('.dots').innerHTML = dots;
+  svg.querySelector('.mine').innerHTML = mine;
+  $('map-wrap').classList.toggle('adding', view.adding);
   $('map-wrap').querySelectorAll('circle').forEach(c => c.addEventListener('click', e => {
     e.stopPropagation();
     selectMarker(+c.dataset.i, false);
   }));
+  $('map-wrap').querySelectorAll('path[data-pin]').forEach(el => el.addEventListener('click', e => {
+    e.stopPropagation();
+    selectPin(+el.dataset.pin, false);
+  }));
 
   renderMarkerDetails();
 
-  // List below the map
-  $('map-list-title').textContent = `Locations (${shown.length})`;
-  const rows = shown.slice(0, MAX_LIST).map(i => {
+  // List below the map (your pins first)
+  $('map-list-title').textContent = `Locations (${shown.length + pins.length})`;
+  const pinRows = pins.map(pin => `<tr data-pin="${pin.id}" class="${view.pin === pin.id ? 'selected' : ''}">
+      <td><span class="mine-dot"></span></td>
+      <td>${esc(pin.name)} <span class="tag">mine</span></td>
+      <td class="num">${pin.lat}</td><td class="num">${pin.lon}</td><td></td></tr>`).join('');
+  const rows = pinRows + shown.slice(0, MAX_LIST).map(i => {
     const m = area.markers[i];
     return `<tr data-i="${i}" class="${view.selected === i ? 'selected' : ''}">
       <td><span class="dot" style="background:${cats[m[0]].color}"></span></td>
@@ -813,7 +1074,7 @@ function drawMap() {
       <td class="num">${m[1]}</td><td class="num">${m[2]}</td>
       <td class="num">${found.has(foundKey(m)) ? '✓' : ''}</td></tr>`;
   }).join('');
-  $('map-list').innerHTML = shown.length ? `
+  $('map-list').innerHTML = shown.length + pins.length ? `
     <table class="clickable map-list-table">
       <thead><tr><th></th><th>Name</th><th class="num">Lat</th><th class="num">Lon</th><th class="num">Found</th></tr></thead>
       <tbody>${rows}</tbody>
@@ -822,10 +1083,22 @@ function drawMap() {
     : '<p class="hint">Nothing matches. Try ticking more filters or clearing the search.</p>';
   $('map-list').querySelectorAll('tr[data-i]').forEach(tr =>
     tr.addEventListener('click', () => selectMarker(+tr.dataset.i, true)));
+  $('map-list').querySelectorAll('tr[data-pin]').forEach(tr =>
+    tr.addEventListener('click', () => selectPin(+tr.dataset.pin, true)));
+}
+
+// Selects one of your pins. `centre` = also zoom the map to it.
+function selectPin(id, centre) {
+  Object.assign(view, { pin: id, selected: null, draft: null, adding: false });
+  const pin = myPins.list.find(p => p.id === id);
+  if (centre && pin) { view.cx = pin.lon; view.cy = pin.lat; view.zoom = Math.max(view.zoom, 4); }
+  renderMapSidebar();
+  drawMap();
 }
 
 // Selects a marker. `centre` = also zoom the map to it (used when clicking in the list).
 function selectMarker(i, centre) {
+  Object.assign(view, { pin: null, draft: null });
   view.selected = i;
   if (centre) {
     const m = currentArea().markers[i];
@@ -836,6 +1109,16 @@ function selectMarker(i, centre) {
 
 function renderMarkerDetails() {
   const box = $('map-details');
+  if (view.draft) return renderDraftForm(box);
+  if (view.adding) {
+    box.innerHTML = `<p><span class="mine-dot"></span><b>Adding a location</b></p>
+      <p class="hint">Click the map where you want your pin. You can still drag and zoom first.</p>
+      <button id="pin-cancel">Cancel</button>`;
+    $('pin-cancel').addEventListener('click', () => { view.adding = false; renderMapSidebar(); drawMap(); });
+    return;
+  }
+  const pin = view.pin !== null ? myPins.list.find(p => p.id === view.pin) : null;
+  if (pin) return renderPinDetails(box, pin);
   const area = currentArea();
   const m = view.selected !== null ? area.markers[view.selected] : null;
   if (!m) {
@@ -858,6 +1141,59 @@ function renderMarkerDetails() {
   });
 }
 
+// The "name your new pin" form.
+function renderDraftForm(box) {
+  // Already showing? Just move the coordinates, so dragging the map doesn't wipe what's been typed.
+  if ($('pin-form')) { $('pin-coords').textContent = `Lat ${view.draft.lat}, Lon ${view.draft.lon}`; return; }
+  box.innerHTML = `
+    <div><span class="mine-dot"></span> <span class="hint">New location (only you can see it)</span></div>
+    <div class="coords" id="pin-coords">Lat ${view.draft.lat}, Lon ${view.draft.lon}</div>
+    <form id="pin-form" class="pin-form">
+      <label>Name <input id="pin-name" maxlength="80" required placeholder="e.g. My base"></label>
+      <label>Note <span class="hint">(optional)</span> <textarea id="pin-note" maxlength="500" rows="3"></textarea></label>
+      <p id="pin-error" class="warn" hidden></p>
+      <button type="submit" class="primary">Save</button>
+      <button type="button" id="pin-cancel">Cancel</button>
+    </form>
+    <p class="hint">Clicked the wrong spot? Click the map again to move it.</p>`;
+  $('pin-name').focus();
+  $('pin-cancel').addEventListener('click', () => { Object.assign(view, { draft: null, adding: false }); renderMapSidebar(); drawMap(); });
+  $('pin-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const name = $('pin-name').value.trim(), note = $('pin-note').value.trim();
+    if (!name) return;
+    const btn = e.target.querySelector('[type=submit]');
+    btn.disabled = true; btn.textContent = 'Saving…';
+    try {
+      await savePin(name, note);
+      renderMapSidebar(); drawMap();
+    } catch (err) {
+      $('pin-error').textContent = err.message; $('pin-error').hidden = false;
+      btn.disabled = false; btn.textContent = 'Save';
+    }
+  });
+}
+
+// Details of one of your own pins, with a Remove button.
+function renderPinDetails(box, pin) {
+  box.innerHTML = `
+    <div><span class="mine-dot"></span> <span class="hint">My location (only you can see it)</span></div>
+    <h3 style="margin-top:8px">${esc(pin.name)}</h3>
+    <div class="coords">Lat ${pin.lat}, Lon ${pin.lon}</div>
+    ${pin.note ? `<p class="desc">${esc(pin.note)}</p>` : ''}
+    <p id="pin-error" class="warn" hidden></p>
+    <button id="pin-remove">Remove</button>`;
+  $('pin-remove').addEventListener('click', async () => {
+    if (!confirm(`Remove "${pin.name}" from your map?`)) return;
+    try {
+      await removePin(pin.id);
+      renderMapSidebar(); drawMap();
+    } catch (err) {
+      $('pin-error').textContent = err.message; $('pin-error').hidden = false;
+    }
+  });
+}
+
 // Zooming and dragging
 function zoomBy(factor) {
   view.zoom = Math.min(MAX_ZOOM, Math.max(1, view.zoom * factor));
@@ -870,9 +1206,15 @@ $('map-wrap').addEventListener('wheel', e => { e.preventDefault(); zoomBy(e.delt
 
 let drag = null;
 $('map-wrap').addEventListener('pointerdown', e => {
-  if (e.target.tagName === 'circle') return;
+  if (e.target.closest('circle, path[data-pin]')) return;
   drag = { x: e.clientX, y: e.clientY, cx: view.cx, cy: view.cy };
   $('map-wrap').classList.add('dragging');
+});
+// A click (not a drag) while adding a location puts the new pin there.
+$('map-wrap').addEventListener('pointerup', e => {
+  if (!drag || !view.adding || Math.hypot(e.clientX - drag.x, e.clientY - drag.y) > 5) return;
+  view.draft = eventToMap(e);
+  drawMap();
 });
 window.addEventListener('pointermove', e => {
   if (!drag) return;

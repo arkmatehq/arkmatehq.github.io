@@ -169,3 +169,34 @@ a { color: var(--accent); }
 .dino-card h2 { margin: 0 0 6px; }
 .dino-card .credit { font-size: 12px; margin-bottom: 0; }
 @media (max-width: 640px) { .dino-card { flex-direction: column; align-items: stretch; } .dino-card img { max-width: 100%; width: 100%; } }
+
+/* Log in / sign up window */
+.dialog { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 12px; padding: 22px; width: min(420px, 92vw); }
+.dialog::backdrop { background: #0009; }
+.dialog h2 { margin-top: 0; }
+.dialog label { display: block; margin-bottom: 12px; color: var(--muted); font-size: 14px; }
+.dialog input { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font: inherit; }
+.dialog .hint { font-size: 13px; }
+.dialog-tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+.dialog-tabs button { flex: 1; }
+.dialog-buttons { display: flex; gap: 8px; margin-top: 14px; }
+.dialog-buttons .primary { margin-top: 0; }
+#account-btn.logged-in { border-color: var(--accent); }
+
+/* Your own map locations */
+.mine-dot { display: inline-block; width: 9px; height: 9px; background: #ff5fa2; transform: rotate(45deg); margin: 0 8px 1px 2px; }
+.map-wrap path.mine { stroke: #000c; cursor: pointer; }
+.map-wrap path.mine.selected { stroke: #fff; }
+.map-wrap path.draft { fill: #ff5fa233; }
+.map-wrap.adding, .map-wrap.adding.dragging { cursor: crosshair; }
+.pin-form label { display: block; margin: 10px 0; font-size: 14px; color: var(--muted); }
+.pin-form input, .pin-form textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; font: inherit; }
+.side-section button.small { margin-top: 6px; }
+
+/* Servers box on the Multipliers page */
+.server-row { display: flex; flex-wrap: wrap; align-items: end; gap: 8px; }
+.server-row label { color: var(--muted); font-size: 14px; }
+.server-row select, .server-row input { display: block; margin-top: 4px; min-width: 240px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 6px 9px; font: inherit; }
+#server-form { margin-top: 10px; }
+#server-form input { margin-top: 0; }
+.server-row .primary { margin-top: 0; }
