@@ -15,6 +15,7 @@ const MIN_PASSWORD = 6;
 const account = {
   client: null,    // the Supabase connection, or null when accounts aren't set up
   user: null,      // the logged-in user, or null
+  ready: false,    // true once we know whether someone is logged in (a saved login is checked on page load)
   listeners: [],
   get enabled() { return !!this.client; },
   get username() { return (this.user && this.user.user_metadata && this.user.user_metadata.username) || ''; },
@@ -31,9 +32,11 @@ const account = {
   account.client.auth.onAuthStateChange((event, session) => {
     const user = session ? session.user : null;
     const changed = (user && user.id) !== (account.user && account.user.id);
+    const firstCheck = event === 'INITIAL_SESSION' && !account.ready;   // finished checking for a saved login
     account.user = user;
+    if (firstCheck) account.ready = true;
     // Run the listeners after Supabase finishes (calling it again from inside this callback can stall).
-    if (changed) setTimeout(() => { updateAccountButton(); account.listeners.forEach(fn => fn(user)); }, 0);
+    if (changed || firstCheck) setTimeout(() => { updateAccountButton(); account.listeners.forEach(fn => fn(user)); }, 0);
   });
 })();
 

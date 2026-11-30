@@ -1309,6 +1309,14 @@ function render() {
   document.getElementById('app').hidden = !inApp;
   if (!inApp) return;
 
+  // Community is only for logged-in people: hide its button, and leave the page if logged out
+  // (once we've finished checking for a saved login, so logged-in people aren't bounced on page load).
+  $('nav-community').hidden = !account.user;
+  if (state.page === 'community' && !account.user && (account.ready || !account.enabled)) {
+    showPage('taming');
+    return;
+  }
+
   document.getElementById('game-name').textContent = GAME_NAMES[state.game];
   document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === 'page-' + state.page));
   document.querySelectorAll('[data-page]').forEach(b => b.classList.toggle('active', b.dataset.page === state.page));
@@ -1316,6 +1324,7 @@ function render() {
   if (state.page === 'multipliers') renderMultipliers();
   if (state.page === 'taming') setupTaming();
   if (state.page === 'breeding') setupBreeding();
+  if (state.page === 'community' && window.setupForum) setupForum();   // js/forum.js
   // The map picker + filters only appear in the sidebar on the Maps page
   if (state.page === 'maps') setupMaps(); else $('sidebar-extra').innerHTML = '';
 }

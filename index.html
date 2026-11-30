@@ -32,6 +32,7 @@
         <button data-page="taming">Taming</button>
         <button data-page="breeding">Breeding</button>
         <button data-page="maps">Maps</button>
+        <button data-page="community" id="nav-community" hidden>Community</button>
       </nav>
       <!-- Map list and filters will appear here when the Maps page is open -->
       <div id="sidebar-extra"></div>
@@ -135,6 +136,9 @@
             interactive maps (CC BY-NC-SA 3.0). Map pictures are also from the ARK wiki; the game art belongs to
             Studio Wildcard. Scroll to zoom, drag to move around.</p>
         </section>
+        <section id="page-community" class="page">
+          <div id="forum"><p class="hint">Checking your login…</p></div>
+        </section>
         <section id="page-multipliers" class="page">
           <h2>Multipliers <small id="mult-game"></small></h2>
           <p class="hint">Set these to match your server. Official servers use 1 for everything.
@@ -162,5 +166,6 @@
   <script src="js/dinos.js"></script>
   <script src="js/calc.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/forum.js"></script>
 </body>
 </html>
