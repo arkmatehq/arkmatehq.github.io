@@ -188,7 +188,8 @@ a { color: var(--accent); }
 .map-wrap path.mine { stroke: #000c; cursor: pointer; }
 .map-wrap path.mine.selected { stroke: #fff; }
 .map-wrap path.draft { fill: #ff5fa233; }
-.map-wrap.adding, .map-wrap.adding.dragging { cursor: crosshair; }
+.pin-coords { display: flex; gap: 10px; }
+.pin-coords label { flex: 1; margin-top: 4px; }
 .pin-form label { display: block; margin: 10px 0; font-size: 14px; color: var(--muted); }
 .pin-form input, .pin-form textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; font: inherit; }
 .side-section button.small { margin-top: 6px; }

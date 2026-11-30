@@ -810,15 +810,6 @@ function visiblePins() {
   return myPins.list.filter(pin => !q || (pin.name + ' ' + pin.note).toLowerCase().includes(q));
 }
 
-// Map position (lat, lon) under the mouse.
-function eventToMap(e) {
-  const svg = $('map-wrap').querySelector('svg');
-  const pt = svg.createSVGPoint();
-  pt.x = e.clientX; pt.y = e.clientY;
-  const p = pt.matrixTransform(svg.getScreenCTM().inverse());
-  return { lat: Math.round(p.y * 10) / 10, lon: Math.round(p.x * 10) / 10 };
-}
-
 // Diamond shape for your own pins (so they don't look like the wiki's dots).
 const diamond = (x, y, r) => `M${x} ${y - r}L${x + r} ${y}L${x} ${y + r}L${x - r} ${y}Z`;
 
@@ -1048,7 +1039,6 @@ function drawMap() {
   svg.querySelector('.grid').innerHTML = grid;
   svg.querySelector('.dots').innerHTML = dots;
   svg.querySelector('.mine').innerHTML = mine;
-  $('map-wrap').classList.toggle('adding', view.adding);
   $('map-wrap').querySelectorAll('circle').forEach(c => c.addEventListener('click', e => {
     e.stopPropagation();
     selectMarker(+c.dataset.i, false);
@@ -1109,14 +1099,7 @@ function selectMarker(i, centre) {
 
 function renderMarkerDetails() {
   const box = $('map-details');
-  if (view.draft) return renderDraftForm(box);
-  if (view.adding) {
-    box.innerHTML = `<p><span class="mine-dot"></span><b>Adding a location</b></p>
-      <p class="hint">Click the map where you want your pin. You can still drag and zoom first.</p>
-      <button id="pin-cancel">Cancel</button>`;
-    $('pin-cancel').addEventListener('click', () => { view.adding = false; renderMapSidebar(); drawMap(); });
-    return;
-  }
+  if (view.adding) return renderDraftForm(box);
   const pin = view.pin !== null ? myPins.list.find(p => p.id === view.pin) : null;
   if (pin) return renderPinDetails(box, pin);
   const area = currentArea();
@@ -1141,26 +1124,60 @@ function renderMarkerDetails() {
   });
 }
 
-// The "name your new pin" form.
+// Lowest and highest coordinates allowed on this map (0–100, or wider where the picture is, e.g. Fjordur realms).
+function coordRange() {
+  const [[top, left], [bottom, right]] = currentBackground()?.at || [[0, 0], [100, 100]];
+  return { lat: [Math.min(0, top), Math.max(100, bottom)], lon: [Math.min(0, left), Math.max(100, right)] };
+}
+
+// The "new location" form: type the coordinates (as shown in-game), a name and a note.
+// While both coordinates are valid, a dashed preview pin shows where it'll go.
 function renderDraftForm(box) {
-  // Already showing? Just move the coordinates, so dragging the map doesn't wipe what's been typed.
-  if ($('pin-form')) { $('pin-coords').textContent = `Lat ${view.draft.lat}, Lon ${view.draft.lon}`; return; }
+  if ($('pin-form')) return;   // already showing: keep what's been typed (the map redraws a lot)
+  const range = coordRange();
   box.innerHTML = `
     <div><span class="mine-dot"></span> <span class="hint">New location (only you can see it)</span></div>
-    <div class="coords" id="pin-coords">Lat ${view.draft.lat}, Lon ${view.draft.lon}</div>
     <form id="pin-form" class="pin-form">
+      <div class="pin-coords">
+        <label>Lat <input id="pin-lat" type="number" step="any" min="${range.lat[0]}" max="${range.lat[1]}" required placeholder="e.g. 50.3"></label>
+        <label>Lon <input id="pin-lon" type="number" step="any" min="${range.lon[0]}" max="${range.lon[1]}" required placeholder="e.g. 41.7"></label>
+      </div>
       <label>Name <input id="pin-name" maxlength="80" required placeholder="e.g. My base"></label>
       <label>Note <span class="hint">(optional)</span> <textarea id="pin-note" maxlength="500" rows="3"></textarea></label>
       <p id="pin-error" class="warn" hidden></p>
       <button type="submit" class="primary">Save</button>
       <button type="button" id="pin-cancel">Cancel</button>
     </form>
-    <p class="hint">Clicked the wrong spot? Click the map again to move it.</p>`;
-  $('pin-name').focus();
+    <p class="hint">Use the coordinates from your in-game map (or press <b>Tab</b> on PC to see them).</p>`;
+  $('pin-lat').focus();
+
+  // Reads the two boxes; returns { lat, lon } if both are valid numbers on this map, else null.
+  const readCoords = () => {
+    const lat = parseFloat($('pin-lat').value), lon = parseFloat($('pin-lon').value);
+    const okLat = lat >= range.lat[0] && lat <= range.lat[1], okLon = lon >= range.lon[0] && lon <= range.lon[1];
+    return okLat && okLon ? { lat: Math.round(lat * 100) / 100, lon: Math.round(lon * 100) / 100 } : null;
+  };
+  // Preview pin while typing; when a box is finished, also move the map so the pin is in view.
+  const preview = moveTo => {
+    view.draft = readCoords();
+    if (view.draft && moveTo) { view.cx = view.draft.lon; view.cy = view.draft.lat; }
+    drawMap();
+  };
+  ['pin-lat', 'pin-lon'].forEach(id => {
+    $(id).addEventListener('input', () => preview(false));
+    $(id).addEventListener('change', () => preview(true));
+  });
+
   $('pin-cancel').addEventListener('click', () => { Object.assign(view, { draft: null, adding: false }); renderMapSidebar(); drawMap(); });
   $('pin-form').addEventListener('submit', async e => {
     e.preventDefault();
     const name = $('pin-name').value.trim(), note = $('pin-note').value.trim();
+    view.draft = readCoords();
+    if (!view.draft) {
+      $('pin-error').textContent = `Lat must be ${range.lat[0]}–${range.lat[1]} and Lon ${range.lon[0]}–${range.lon[1]} on this map.`;
+      $('pin-error').hidden = false;
+      return;
+    }
     if (!name) return;
     const btn = e.target.querySelector('[type=submit]');
     btn.disabled = true; btn.textContent = 'Saving…';
@@ -1209,12 +1226,6 @@ $('map-wrap').addEventListener('pointerdown', e => {
   if (e.target.closest('circle, path[data-pin]')) return;
   drag = { x: e.clientX, y: e.clientY, cx: view.cx, cy: view.cy };
   $('map-wrap').classList.add('dragging');
-});
-// A click (not a drag) while adding a location puts the new pin there.
-$('map-wrap').addEventListener('pointerup', e => {
-  if (!drag || !view.adding || Math.hypot(e.clientX - drag.x, e.clientY - drag.y) > 5) return;
-  view.draft = eventToMap(e);
-  drawMap();
 });
 window.addEventListener('pointermove', e => {
   if (!drag) return;
