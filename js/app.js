@@ -765,7 +765,14 @@ function resetView() {
 // ---------- Your own locations (logged in only; saved in Supabase, private to each account) ----------
 // The database only ever returns or removes the logged-in person's own rows (supabase/setup.sql).
 
-const MINE_COLOR = '#ff5fa2';
+// Colours you can give your pins: bright enough to stand out on every map picture.
+const PIN_COLORS = [
+  { hex: '#ff5fa2', name: 'Pink' }, { hex: '#ff4d4d', name: 'Red' }, { hex: '#ff9f1c', name: 'Orange' },
+  { hex: '#ffe14d', name: 'Yellow' }, { hex: '#5cdb5c', name: 'Green' }, { hex: '#3de0e0', name: 'Cyan' },
+  { hex: '#4d8dff', name: 'Blue' }, { hex: '#b36bff', name: 'Purple' },
+];
+const pinColor = pin => (PIN_COLORS.some(c => c.hex === pin.color) ? pin.color : PIN_COLORS[0].hex);
+let newPinColor = PIN_COLORS[0].hex;   // colour picked in the "new location" form
 const myPins = { key: null, list: [], error: null };
 const pinKey = () => [state.game, currentMap().id, currentArea().name].join('|');
 
@@ -776,7 +783,7 @@ async function loadPins(force) {
   if (!force && myPins.key === key) return;
   Object.assign(myPins, { key, list: [], error: null });
   const { data, error } = await account.client.from('custom_locations')
-    .select('id, lat, lon, name, note')
+    .select('id, lat, lon, name, note, color')
     .eq('user_id', account.user.id).eq('game', state.game).eq('map_id', currentMap().id).eq('area', currentArea().name)
     .order('created_at');
   if (pinKey() !== key) return;   // the map changed while loading
@@ -788,8 +795,8 @@ async function loadPins(force) {
 async function savePin(name, note) {
   const { data, error } = await account.client.from('custom_locations')
     .insert({ game: state.game, map_id: currentMap().id, area: currentArea().name,
-      lat: view.draft.lat, lon: view.draft.lon, name, note })
-    .select('id, lat, lon, name, note').single();
+      lat: view.draft.lat, lon: view.draft.lon, name, note, color: newPinColor })
+    .select('id, lat, lon, name, note, color').single();
   if (error) throw new Error(/at most/.test(error.message) ? error.message : "Couldn't save it. Check your connection and try again.");
   myPins.list.push(data);
   Object.assign(view, { draft: null, adding: false, pin: data.id, selected: null });
@@ -805,9 +812,11 @@ async function removePin(id) {
 
 // Your pins that pass the "show" tick box and the search box.
 function visiblePins() {
-  if (!account.user || getMapPrefs().showMine === false) return [];
+  const p = getMapPrefs();
+  if (!account.user || p.showMine === false) return [];
+  const hidden = p.hiddenPinColors || [];
   const q = ($('map-search').value || '').trim().toLowerCase();
-  return myPins.list.filter(pin => !q || (pin.name + ' ' + pin.note).toLowerCase().includes(q));
+  return myPins.list.filter(pin => !hidden.includes(pinColor(pin)) && (!q || (pin.name + ' ' + pin.note).toLowerCase().includes(q)));
 }
 
 // Diamond shape for your own pins (so they don't look like the wiki's dots).
@@ -898,6 +907,12 @@ function renderMapSidebar() {
     saveMapPrefs({ ...getMapPrefs(), showMine: e.target.checked });
     drawMap();
   });
+  document.querySelectorAll('[data-pincolor]').forEach(b => b.addEventListener('click', () => {
+    const prefs = getMapPrefs(), hidden = new Set(prefs.hiddenPinColors || []);
+    hidden.has(b.dataset.pincolor) ? hidden.delete(b.dataset.pincolor) : hidden.add(b.dataset.pincolor);
+    saveMapPrefs({ ...prefs, hiddenPinColors: [...hidden] });
+    renderMapSidebar(); drawMap();
+  }));
   if ($('map-add')) $('map-add').addEventListener('click', () => {
     Object.assign(view, { adding: !view.adding, draft: null, pin: null, selected: null });
     if (view.adding && getMapPrefs().showMine === false) saveMapPrefs({ ...getMapPrefs(), showMine: true });
@@ -933,9 +948,23 @@ function myLocationsSection(p) {
       <div class="side-title">My locations</div>
       <label class="filter"><input type="checkbox" id="map-show-mine" ${p.showMine !== false ? 'checked' : ''}>
         <span class="mine-dot"></span>Show mine <span class="count">${myPins.list.length}</span></label>
+      ${pinColorFilter(p)}
       ${myPins.error ? `<p class="warn">${esc(myPins.error)}</p>` : ''}
       <button id="map-add" class="small ${view.adding ? 'active' : ''}">${view.adding ? 'Cancel adding' : '+ Add a location'}</button>
     </div>`;
+}
+
+// One button per colour your pins use here; click to hide/show that colour.
+function pinColorFilter(p) {
+  const used = PIN_COLORS.filter(c => myPins.list.some(pin => pinColor(pin) === c.hex));
+  if (used.length < 2) return '';
+  const hidden = p.hiddenPinColors || [];
+  return `<div class="pin-color-filter">${used.map(c => {
+    const n = myPins.list.filter(pin => pinColor(pin) === c.hex).length;
+    const off = hidden.includes(c.hex);
+    return `<button class="small ${off ? 'off' : ''}" data-pincolor="${c.hex}" title="${off ? 'Show' : 'Hide'} ${c.name.toLowerCase()} pins">
+      <span class="mine-dot" style="background:${c.hex}"></span>${n}</button>`;
+  }).join('')}</div>`;
 }
 
 // Which markers pass the filters and search box. Returns their positions in area.markers.
@@ -1007,11 +1036,11 @@ function drawMap() {
   const pins = visiblePins();
   let mine = pins.map(pin => {
     const sel = view.pin === pin.id;
-    return `<path data-pin="${pin.id}" d="${diamond(pin.lon, pin.lat, (sel ? 1.8 : 1.25) * r)}" fill="${MINE_COLOR}"
+    return `<path data-pin="${pin.id}" d="${diamond(pin.lon, pin.lat, (sel ? 1.8 : 1.25) * r)}" fill="${pinColor(pin)}"
       class="mine ${sel ? 'selected' : ''}" stroke-width="${sel ? stroke * 2.5 : stroke}"><title>${esc(pin.name)} (${pin.lat}, ${pin.lon})</title></path>`;
   }).join('');
   if (view.draft) mine += `<path d="${diamond(view.draft.lon, view.draft.lat, 1.8 * r)}" class="draft"
-    stroke="${MINE_COLOR}" stroke-width="${stroke * 2.5}" stroke-dasharray="${r * 0.6}"/>`;
+    stroke="${newPinColor}" fill="${newPinColor}55" stroke-width="${stroke * 2.5}" stroke-dasharray="${r * 0.6}"/>`;
 
   // The SVG and its map picture are made once and kept, so dragging and zooming don't reload the picture.
   let svg = $('map-wrap').querySelector('svg');
@@ -1039,6 +1068,7 @@ function drawMap() {
   svg.querySelector('.grid').innerHTML = grid;
   svg.querySelector('.dots').innerHTML = dots;
   svg.querySelector('.mine').innerHTML = mine;
+  $('map-wrap').classList.toggle('adding', view.adding);
   $('map-wrap').querySelectorAll('circle').forEach(c => c.addEventListener('click', e => {
     e.stopPropagation();
     selectMarker(+c.dataset.i, false);
@@ -1053,7 +1083,7 @@ function drawMap() {
   // List below the map (your pins first)
   $('map-list-title').textContent = `Locations (${shown.length + pins.length})`;
   const pinRows = pins.map(pin => `<tr data-pin="${pin.id}" class="${view.pin === pin.id ? 'selected' : ''}">
-      <td><span class="mine-dot"></span></td>
+      <td><span class="mine-dot" style="background:${pinColor(pin)}"></span></td>
       <td>${esc(pin.name)} <span class="tag">mine</span></td>
       <td class="num">${pin.lat}</td><td class="num">${pin.lon}</td><td></td></tr>`).join('');
   const rows = pinRows + shown.slice(0, MAX_LIST).map(i => {
@@ -1143,13 +1173,24 @@ function renderDraftForm(box) {
         <label>Lon <input id="pin-lon" type="number" step="any" min="${range.lon[0]}" max="${range.lon[1]}" required placeholder="e.g. 41.7"></label>
       </div>
       <label>Name <input id="pin-name" maxlength="80" required placeholder="e.g. My base"></label>
+      <div class="pin-swatches" role="radiogroup" aria-label="Colour">
+        ${PIN_COLORS.map(c => `<button type="button" role="radio" aria-checked="${c.hex === newPinColor}" title="${c.name}"
+          data-swatch="${c.hex}" class="${c.hex === newPinColor ? 'chosen' : ''}" style="background:${c.hex}"></button>`).join('')}
+      </div>
       <label>Note <span class="hint">(optional)</span> <textarea id="pin-note" maxlength="500" rows="3"></textarea></label>
       <p id="pin-error" class="warn" hidden></p>
       <button type="submit" class="primary">Save</button>
       <button type="button" id="pin-cancel">Cancel</button>
     </form>
-    <p class="hint">Use the coordinates from your in-game map (or press <b>Tab</b> on PC to see them).</p>`;
+    <p class="hint"><b>Click the map</b> to drop the pin there, or type the coordinates from your in-game map.</p>`;
   $('pin-lat').focus();
+  box.querySelectorAll('[data-swatch]').forEach(b => b.addEventListener('click', () => {
+    newPinColor = b.dataset.swatch;
+    box.querySelectorAll('[data-swatch]').forEach(x => {
+      x.classList.toggle('chosen', x === b); x.setAttribute('aria-checked', x === b);
+    });
+    drawMap();
+  }));
 
   // Reads the two boxes; returns { lat, lon } if both are valid numbers on this map, else null.
   const readCoords = () => {
@@ -1167,6 +1208,13 @@ function renderDraftForm(box) {
     $(id).addEventListener('input', () => preview(false));
     $(id).addEventListener('change', () => preview(true));
   });
+  // Clicking the map (see the pointerup handler below) fills in both boxes.
+  dropPinAt = ({ lat, lon }) => {
+    $('pin-lat').value = lat; $('pin-lon').value = lon;
+    $('pin-error').hidden = true;
+    preview(false);
+    if (!$('pin-name').value) $('pin-name').focus();
+  };
 
   $('pin-cancel').addEventListener('click', () => { Object.assign(view, { draft: null, adding: false }); renderMapSidebar(); drawMap(); });
   $('pin-form').addEventListener('submit', async e => {
@@ -1194,7 +1242,7 @@ function renderDraftForm(box) {
 // Details of one of your own pins, with a Remove button.
 function renderPinDetails(box, pin) {
   box.innerHTML = `
-    <div><span class="mine-dot"></span> <span class="hint">My location (only you can see it)</span></div>
+    <div><span class="mine-dot" style="background:${pinColor(pin)}"></span> <span class="hint">My location (only you can see it)</span></div>
     <h3 style="margin-top:8px">${esc(pin.name)}</h3>
     <div class="coords">Lat ${pin.lat}, Lon ${pin.lon}</div>
     ${pin.note ? `<p class="desc">${esc(pin.note)}</p>` : ''}
@@ -1222,10 +1270,20 @@ $('map-zoom-reset').addEventListener('click', () => { fitView(); drawMap(); });
 $('map-wrap').addEventListener('wheel', e => { e.preventDefault(); zoomBy(e.deltaY < 0 ? 1.25 : 0.8); }, { passive: false });
 
 let drag = null;
+let dropPinAt = null;   // set by the "new location" form; called with { lat, lon } when the map is clicked
 $('map-wrap').addEventListener('pointerdown', e => {
   if (e.target.closest('circle, path[data-pin]')) return;
   drag = { x: e.clientX, y: e.clientY, cx: view.cx, cy: view.cy };
   $('map-wrap').classList.add('dragging');
+});
+// A click (not a drag) while adding a location drops the pin there.
+$('map-wrap').addEventListener('pointerup', e => {
+  if (!drag || !view.adding || !dropPinAt || Math.hypot(e.clientX - drag.x, e.clientY - drag.y) > 5) return;
+  const svg = $('map-wrap').querySelector('svg');
+  const pt = svg.createSVGPoint();
+  pt.x = e.clientX; pt.y = e.clientY;
+  const p = pt.matrixTransform(svg.getScreenCTM().inverse());
+  dropPinAt({ lat: Math.round(p.y * 10) / 10, lon: Math.round(p.x * 10) / 10 });
 });
 window.addEventListener('pointermove', e => {
   if (!drag) return;

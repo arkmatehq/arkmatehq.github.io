@@ -187,7 +187,6 @@ a { color: var(--accent); }
 .mine-dot { display: inline-block; width: 9px; height: 9px; background: #ff5fa2; transform: rotate(45deg); margin: 0 8px 1px 2px; }
 .map-wrap path.mine { stroke: #000c; cursor: pointer; }
 .map-wrap path.mine.selected { stroke: #fff; }
-.map-wrap path.draft { fill: #ff5fa233; }
 .pin-coords { display: flex; gap: 10px; }
 .pin-coords label { flex: 1; margin-top: 4px; }
 .pin-form label { display: block; margin: 10px 0; font-size: 14px; color: var(--muted); }
@@ -201,3 +200,13 @@ a { color: var(--accent); }
 #server-form { margin-top: 10px; }
 #server-form input { margin-top: 0; }
 .server-row .primary { margin-top: 0; }
+
+/* Pin colours */
+.map-wrap.adding { cursor: crosshair; }
+.map-wrap.adding.dragging { cursor: grabbing; }
+.pin-swatches { display: flex; gap: 6px; flex-wrap: wrap; margin: 4px 0 10px; }
+.pin-swatches button { width: 24px; height: 24px; padding: 0; border-radius: 50%; border: 2px solid transparent; }
+.pin-swatches button.chosen { border-color: #fff; box-shadow: 0 0 0 2px #000; }
+.pin-color-filter { display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0 4px; }
+.pin-color-filter button { display: flex; align-items: center; padding: 2px 8px; }
+.pin-color-filter button.off { opacity: .35; }

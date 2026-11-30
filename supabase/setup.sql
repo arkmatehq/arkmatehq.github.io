@@ -23,6 +23,10 @@ create table if not exists public.custom_locations (
 );
 create index if not exists custom_locations_by_map on public.custom_locations (user_id, game, map_id, area);
 
+-- Added later: each pin's colour (one of the site's preset colours, as #rrggbb).
+alter table public.custom_locations
+  add column if not exists color text not null default '#ff5fa2' check (color ~ '^#[0-9a-f]{6}$');
+
 alter table public.custom_locations enable row level security;
 
 drop policy if exists "See own locations" on public.custom_locations;
