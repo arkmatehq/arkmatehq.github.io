@@ -1,0 +1,46 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"include": [ "Data:Maps/Standard group definitions" ],
+	"backgrounds": [
+		{
+			"name": "Topographic",
+			"image": "Fjordur Jotunheim Topographic Map.jpg",
+			"at": [
+				[ 54.48, 21.35 ],
+				[ 97.36, 64.23 ]
+			]
+		},
+		{
+			"name": "Drawn",
+			"image": "Fjordur Map.jpg",
+			"overlays": [
+				{
+					"name": "Realm boundaries",
+					"at": [
+						[ 54.48, 21.35 ],
+						[ 97.36, 64.23 ]
+					]
+				}
+			]
+		}
+	],
+	"settings": {
+		"leaflet": {
+			"rendererSettings": { "padding": 0.5 }
+		}
+	},
+	"custom": {
+		"creatureSpawnsPage": "Data:Spawn Map/Fjordur (Jotunheim)",
+		"creatureSpawnsCacheId": 10
+	},
+	"markers": {
+		"obelisk-blue": [ { "lat": 87.6, "lon": 26.3 } ],
+		"ice-wyvern-nest jotunheim": [
+			{ "lat": 61.07, "lon": 31.02 },
+			{ "lat": 61.06, "lon": 31.59 },
+			{ "lat": 62.37, "lon": 32.02 },
+			{ "lat": 65.17, "lon": 32.19 },
+			{ "lat": 64.67, "lon": 33.15 }
+		]
+	}
+}

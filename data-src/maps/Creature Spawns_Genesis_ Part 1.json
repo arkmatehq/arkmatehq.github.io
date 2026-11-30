@@ -1,0 +1,46 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"include": [ "Data:Maps/Standard group definitions" ],
+	"backgrounds": [
+		{
+			"name": "Drawn",
+			"image": "Genesis Part 1 Map.jpg"
+		},
+		{
+			"name": "Topographic",
+			"image": "Genesis Part 1 Topographic Map.jpg",
+			"at": [
+				[ 11.5, 11.5 ],
+				[ 88.5, 88.5 ]
+			]
+		}
+	],
+	"settings": {
+		"leaflet": {
+			"rendererSettings": { "padding": 0.5 }
+		}
+	},
+	"custom": {
+		"creatureSpawnsPage": "en:Data:Spawn Map/Genesis: Part 1",
+		"creatureSpawnsCacheId": 10
+	},
+	"markers": {
+		"magmasaur-nest": [
+			{ "lat": 29.303, "lon": 80.797 },
+			{ "lat": 29.605, "lon": 81.463 },
+			{ "lat": 28.961, "lon": 80.667 },
+			{ "lat": 28.632, "lon": 81.321 },
+			{ "lat": 28.758, "lon": 81.698 },
+			{ "lat": 28.738, "lon": 80.957 },
+			{ "lat": 28.381, "lon": 80.951 },
+			{ "lat": 27.708, "lon": 78.353 },
+			{ "lat": 25.177, "lon": 77.654 },
+			{ "lat": 25.571, "lon": 78.743 },
+			{ "lat": 24.823, "lon": 78.324 },
+			{ "lat": 24.237, "lon": 77.932 },
+			{ "lat": 24.344, "lon": 78.438 },
+			{ "lat": 25.055, "lon": 78.902 },
+			{ "lat": 24.49, "lon": 78.867 }
+		]
+	}
+}

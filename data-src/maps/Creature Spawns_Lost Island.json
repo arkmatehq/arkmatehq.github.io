@@ -1,0 +1,76 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"include": [
+		"Data:Maps/Standard group definitions",
+		"Data:Maps/Lost Island obelisks"
+	],
+	"backgrounds": [
+		{
+			"name": "Drawn",
+			"image": "Lost Island Map.jpg"
+		}
+	],
+	"settings": {
+		"leaflet": {
+			"rendererSettings": { "padding": 0.5 }
+		}
+	},
+	"custom": {
+		"creatureSpawnsPage": "en:Data:Spawn Map/Lost Island",
+		"creatureSpawnsCacheId": 10
+	},
+	"markers": {
+		"wyvern-nest": [
+			{ "lat": 32.827, "lon": 64.458 },
+			{ "lat": 32.721, "lon": 64.149 },
+			{ "lat": 32.826, "lon": 63.492 },
+			{ "lat": 32.977, "lon": 63.11 },
+			{ "lat": 32.012, "lon": 63.151 },
+			{ "lat": 31.849, "lon": 62.441 },
+			{ "lat": 31.869, "lon": 64.934 },
+			{ "lat": 32.643, "lon": 62.087 },
+			{ "lat": 33.211, "lon": 62.256 },
+			{ "lat": 33.551, "lon": 62.018 },
+			{ "lat": 33.328, "lon": 61.589 },
+			{ "lat": 32.268, "lon": 61.438 },
+			{ "lat": 31.197, "lon": 59.898 },
+			{ "lat": 31.272, "lon": 60.893 },
+			{ "lat": 31.028, "lon": 60.789 },
+			{ "lat": 30.563, "lon": 59.688 },
+			{ "lat": 29.764, "lon": 59.349 },
+			{ "lat": 28.836, "lon": 59.397 },
+			{ "lat": 28.873, "lon": 60.724 },
+			{ "lat": 28.611, "lon": 60.395 },
+			{ "lat": 29.269, "lon": 60.493 },
+			{ "lat": 27.84, "lon": 60.355 },
+			{ "lat": 27.339, "lon": 59.218 },
+			{ "lat": 27.072, "lon": 60.46 },
+			{ "lat": 26.184, "lon": 59.119 }
+		],
+		"ice-wyvern-nest": [
+			{ "lat": 35.612, "lon": 41.554 },
+			{ "lat": 35.268, "lon": 41.395 },
+			{ "lat": 34.758, "lon": 40.906 },
+			{ "lat": 36.035, "lon": 40.44 },
+			{ "lat": 35.947, "lon": 39.878 },
+			{ "lat": 34.411, "lon": 39.316 },
+			{ "lat": 37.651, "lon": 41.567 },
+			{ "lat": 39.125, "lon": 42.98 },
+			{ "lat": 38.722, "lon": 43.235 },
+			{ "lat": 38.105, "lon": 43.098 }
+		],
+		"magmasaur-nest": [
+			{ "lat": 23.535, "lon": 66.102 },
+			{ "lat": 23.431, "lon": 66.199 },
+			{ "lat": 23.758, "lon": 66.059 },
+			{ "lat": 21.345, "lon": 67.593 },
+			{ "lat": 21.287, "lon": 67.411 },
+			{ "lat": 20.892, "lon": 67.215 },
+			{ "lat": 20.78, "lon": 67.007 },
+			{ "lat": 20.482, "lon": 67.216 },
+			{ "lat": 20.623, "lon": 67.668 },
+			{ "lat": 21.041, "lon": 67.676 },
+			{ "lat": 21.192, "lon": 67.836 }
+		]
+	}
+}

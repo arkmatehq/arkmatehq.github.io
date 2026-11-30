@@ -1,0 +1,132 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"$fragment": true,
+	"markers": {
+		"cave-entrance": [
+			{
+				"lat": 39.8, "lon": 14.5,
+				"name": "Cave",
+				"description": "Holds:\n* {{ItemLink|Artifact of the Massive}}",
+				"image": "Mod Forglar Cave_massive.png"
+			},
+			{
+				"lat": 15.3, "lon": 19.2,
+				"name": "Maza Cave",
+				"description": "Holds:\n* {{ItemLink|Artifact of the Devious}}",
+				"image": "Mod Forglar Maza Cave.png"
+			},
+			{
+				"lat": 13.7, "lon": 26.8,
+				"name": "Cave",
+				"description": "Holds:\n* {{ItemLink|Artifact of the Immune}}",
+				"image": "Mod Forglar Cave_Immune.png"
+			},
+			{
+				"lat": 40.4, "lon": 50.8,
+				"name": "Lava Cave",
+				"description": "Holds:\n* {{ItemLink|Artifact of the Cunning}}",
+				"image": "Mod Forglar Lava Cave.png"
+			},
+			{
+				"lat": 25, "lon": 85,
+				"name": "Cave",
+				"description": "Holds:\n* {{ItemLink|Artifact of the Brute}}",
+				"image": "Mod Forglar Cave_Brute.png"
+			},
+			{
+				"lat": 37, "lon": 75,
+				"name": "Metal Cave",
+				"description": "Holds: Mini boss terminal",
+				"image": "Mod Forglar Cave_MiniBoss.png"
+			},
+			{
+				"lat": 61, "lon": 80.4,
+				"name": "Crystal Cave",
+				"image": "Mod Forglar Crystal normal Cave.png"
+			},
+			{
+				"lat": 56.4, "lon": 71.9,
+				"name": "Crystal Cave",
+				"image": "Mod Forglar Crystal small Cave.png"
+			},
+			{
+				"lat": 58, "lon": 61,
+				"name": "Bee Cave",
+				"description": "Holds:\n* {{ItemLink|Artifact of the Hunter}}",
+				"image": "Mod Forglar BeeHive Ingang.png"
+			},
+			{
+				"lat": 70.6, "lon": 56.1,
+				"name": "Bee Cave",
+				"description": "Holds:\n* {{ItemLink|Artifact of the Devourer}}",
+				"image": "Mod Forglar Cave_Devourer.png"
+			},
+			{
+				"lat": 79.4, "lon": 49.3,
+				"name": "Cave",
+				"image": "Mod Forglar Normal Cave 1.png"
+			},
+			{
+				"lat": 84.2, "lon": 70.7,
+				"name": "Cave",
+				"image": "Mod Forglar Normal Cave 2.png"
+			},
+			{
+				"lat": 84, "lon": 76,
+				"name": "Cave",
+				"description": "Holds:\n* {{ItemLink|Artifact of the Pack}}",
+				"image": "Mod Forglar Cave_Pack.png"
+			},
+			{
+				"lat": 82, "lon": 86,
+				"name": "Cave",
+				"image": "Mod Forglar Normal Cave 3.png"
+			},
+			{
+				"lat": 87, "lon": 97.4,
+				"name": "Cave",
+				"image": "Mod Forglar Normal Cave 4.png"
+			},
+			{
+				"lat": 87.5, "lon": 48.3,
+				"name": "Cave",
+				"image": "Mod Forglar small Cave 1.png"
+			},
+			{
+				"lat": 96.8, "lon": 16.5,
+				"name": "Cave",
+				"image": "Mod Forglar Normal Cave 5.png"
+			},
+			{
+				"lat": 75, "lon": 5.4,
+				"name": "Cave",
+				"image": "Mod Forglar Normal Cave 6.png"
+			},
+			{
+				"lat": 56, "lon": 29.4,
+				"name": "Cave",
+				"image": "Mod Forglar Normal Cave 7.png"
+			},
+			{
+				"lat": 36, "lon": 12.2,
+				"name": "Cave",
+				"image": "Mod Forglar small Cave 2.png"
+			},
+			{
+				"lat": 71.6, "lon": 71.3,
+				"name": "Rat Hole",
+				"image": "Mod Forglar Rat Hole.png"
+			},
+			{
+				"lat": 30.2, "lon": 39.4,
+				"name": "Cave",
+				"image": "Mod Forglar small Cave 3.png"
+			},
+			{
+				"lat": 11, "lon": 52,
+				"name": "Cave",
+				"image": "Mod Forglar Normal Cave 5.png"
+			}
+		]
+	}
+}

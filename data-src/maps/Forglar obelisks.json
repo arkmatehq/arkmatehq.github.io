@@ -1,0 +1,10 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"$fragment": true,
+	"markers": {
+		"obelisk-red": [ { "lat": 26.8, "lon": 52.2 } ],
+		"obelisk-blue": [ { "lat": 7.4, "lon": 14.5 } ],
+		"obelisk-green": [ { "lat": 74.2, "lon": 61.6 } ],
+		"obelisk-yellow": [ { "lat": 58, "lon": 21.2 } ]
+	}
+}

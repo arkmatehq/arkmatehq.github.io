@@ -1,0 +1,117 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"include": [
+		"Data:Maps/Forglar group definitions",
+		"Data:Maps/Loot crate icons",
+		"Data:Maps/Forglar obelisks",
+		"Data:Maps/Forglar Caves"
+	],
+	"background": { "image": "Mod Forglar Map.jpg" },
+	"settings": { "enableSearch": true },
+	"groups": {},
+	"markers": {
+		"dossier": [],
+		"explorer-note": [
+			{
+				"lat": 57.6, "lon": 61,
+				"name": "Helena Note #13 <span class=\"datamap-explorer-note-id\">(ID: 187)</span>",
+				"image": "Mod Forglar Helena Note 13.jpg",
+				"id": "expnote-helena-13"
+			},
+			{
+				"lat": 51.6, "lon": 62.5,
+				"name": "Helena Note #14 <span class=\"datamap-explorer-note-id\">(ID: 188)</span>",
+				"image": "Mod Forglar Helena Note 14.jpg",
+				"id": "expnote-helena-14"
+			}
+		],
+		"artifact cc:cunning": [
+			{
+				"lat": 2.4, "lon": 69.4,
+				"isWikitext": true,
+				"name": "Artifact of the Cunning",
+				"description": "Artifact of the Cunning.",
+				"image": "Mod Forglar Artifact Cunning.png"
+			}
+		],
+		"artifact cc:devourer": [
+			{
+				"lat": 70.1, "lon": 57.7,
+				"isWikitext": true,
+				"name": "Artifact of the Devourer",
+				"description": "Artifact of the Devourer.",
+				"image": "Mod Forglar Artifact Devourer.png"
+			}
+		],
+		"artifact cc:skylord": [
+			{
+				"lat": 88.6, "lon": 8,
+				"isWikitext": true,
+				"name": "Artifact of the Skylord",
+				"description": "Artifact of the Skylord.",
+				"image": "Mod Forglar Artifact Skylord.png"
+			}
+		],
+		"artifact cc:pack": [
+			{
+				"lat": 83.76, "lon": 76,
+				"isWikitext": true,
+				"name": "Artifact of the Pack",
+				"description": "Artifact of the Pack."
+			}
+		],
+		"artifact cc:clever": [
+			{
+				"lat": 49, "lon": 96,
+				"isWikitext": true,
+				"name": "Artifact of the Clever",
+				"description": "Artifact of the Clever.",
+				"image": "Mod Forglar Artifact Clever.png"
+			}
+		],
+		"artifact cc:immune": [
+			{
+				"lat": 5.2, "lon": 25.4,
+				"isWikitext": true,
+				"name": "Artifact of the Immune",
+				"description": "Artifact of the Immune.",
+				"image": "Mod Forglar Artifact Immune.png"
+			}
+		],
+		"artifact cc:brute": [
+			{
+				"lat": 27.5, "lon": 86.7,
+				"isWikitext": true,
+				"name": "Artifact of the Brute",
+				"description": "Artifact of the Brute.",
+				"image": "Mod Forglar Artifact Brute.png"
+			}
+		],
+		"cave-crate cave cg:7 Ccc:b": [
+			{
+				"lat": 80.8, "lon": 80.5,
+				"isWikitext": true,
+				"description": "Yellow chest"
+			},
+			{
+				"lat": 81.7, "lon": 81.7,
+				"isWikitext": true,
+				"description": "Red chest"
+			}
+		],
+		"Ruins": [
+			{
+				"lat": 36, "lon": 38,
+				"isWikitext": false,
+				"description": "Ruine",
+				"image": "Mod Forglar Ruine.png"
+			},
+			{
+				"lat": 58, "lon": 51.5,
+				"isWikitext": false,
+				"description": "Holds:Artifact of the Skylord",
+				"image": "Mod Forglar Ruine_Skylord.png"
+			}
+		]
+	}
+}

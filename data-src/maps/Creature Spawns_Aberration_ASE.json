@@ -1,0 +1,71 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"include": [ "Data:Maps/Standard group definitions" ],
+	"backgrounds": [
+		{
+			"name": "Drawn",
+			"image": "Aberration Map.jpg"
+		},
+		{
+			"name": "Topographic",
+			"image": "Aberration Topographic Map.jpg",
+			"at": [
+				[ 7.2, 7.2 ],
+				[ 92.8, 92.8 ]
+			]
+		}
+	],
+	"settings": {
+		"leaflet": {
+			"rendererSettings": { "padding": 0.5 }
+		}
+	},
+	"custom": {
+		"creatureSpawnsPage": "en:Data:Spawn Map/Aberration",
+		"creatureSpawnsCacheId": 10
+	},
+	"markers": {
+		"obelisk-blue": [ { "lat": 18.9, "lon": 16.1 } ],
+		"obelisk-green": [ { "lat": 22.5, "lon": 77.7 } ],
+		"obelisk-red": [ { "lat": 80.8, "lon": 20.3 } ],
+		"rock-drake-nest cave": [
+			{ "lat": 54.992, "lon": 55.455 },
+			{ "lat": 57.63, "lon": 56.43 },
+			{ "lat": 54.06, "lon": 55.798 },
+			{ "lat": 57.072, "lon": 56.504 },
+			{ "lat": 56.824, "lon": 56.553 },
+			{ "lat": 57.252, "lon": 57.34 },
+			{ "lat": 56.934, "lon": 57.117 },
+			{ "lat": 56.88, "lon": 57.251 },
+			{ "lat": 56.609, "lon": 57.263 },
+			{ "lat": 56.275, "lon": 57.296 },
+			{ "lat": 69.6, "lon": 54.242 },
+			{ "lat": 70.351, "lon": 54.182 },
+			{ "lat": 70.252, "lon": 53.94 },
+			{ "lat": 70.36, "lon": 54.364 },
+			{ "lat": 70.305, "lon": 54.625 },
+			{ "lat": 70.21, "lon": 53.536 },
+			{ "lat": 70.114, "lon": 53.286 },
+			{ "lat": 61.994, "lon": 41.374 },
+			{ "lat": 66.278, "lon": 40.179 },
+			{ "lat": 66.124, "lon": 40.48 },
+			{ "lat": 66.295, "lon": 39.885 },
+			{ "lat": 66.094, "lon": 40.684 },
+			{ "lat": 65.43, "lon": 39.554 },
+			{ "lat": 66.026, "lon": 39.763 },
+			{ "lat": 63.214, "lon": 44.6 },
+			{ "lat": 63.08, "lon": 44.865 },
+			{ "lat": 63.252, "lon": 44.695 },
+			{ "lat": 63.289, "lon": 44.135 },
+			{ "lat": 69.579, "lon": 55.424 },
+			{ "lat": 69.025, "lon": 56.405 },
+			{ "lat": 69.321, "lon": 50.906 },
+			{ "lat": 70.127, "lon": 49.58 },
+			{ "lat": 68.499, "lon": 56.992 },
+			{ "lat": 60.708, "lon": 58.129 },
+			{ "lat": 69.629, "lon": 53.404 },
+			{ "lat": 59.07, "lon": 58.881 },
+			{ "lat": 59.724, "lon": 58.88 }
+		]
+	}
+}

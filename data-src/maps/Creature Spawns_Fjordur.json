@@ -1,0 +1,75 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"include": [
+		"Data:Maps/Standard group definitions",
+		"Data:Maps/Fjordur obelisks"
+	],
+	"backgrounds": [
+		{
+			"name": "Drawn",
+			"image": "Fjordur Map.jpg"
+		},
+		{
+			"name": "Topographic",
+			"image": "Fjordur Topographic Map.jpg"
+		}
+	],
+	"settings": {
+		"leaflet": {
+			"rendererSettings": { "padding": 0.5 }
+		}
+	},
+	"custom": {
+		"creatureSpawnsPage": "en:Data:Spawn Map/Fjordur",
+		"creatureSpawnsCacheId": 10
+	},
+	"markers": {
+		"wyvern-nest": [
+			{ "lat": 89.01, "lon": 71.32 },
+			{ "lat": 87.18, "lon": 70.52 },
+			{ "lat": 85.69, "lon": 70.81 },
+			{ "lat": 86.63, "lon": 72.45 },
+			{ "lat": 89.49, "lon": 74 },
+			{ "lat": 92.65, "lon": 72.56 },
+			{ "lat": 93.33, "lon": 73.5 },
+			{ "lat": 92.38, "lon": 74.97 },
+			{ "lat": 95.12, "lon": 75.41 },
+			{ "lat": 95.62, "lon": 76.73 },
+			{ "lat": 94.08, "lon": 77.21 },
+			{ "lat": 94.91, "lon": 79.71 }
+		],
+		"deinonychus-nest": [
+			{ "lat": 46.01, "lon": 72 },
+			{ "lat": 45.19, "lon": 71.72 },
+			{ "lat": 45.19, "lon": 72.26 },
+			{ "lat": 45.94, "lon": 72.56 },
+			{ "lat": 45.19, "lon": 66.73 },
+			{ "lat": 45.81, "lon": 66.54 },
+			{ "lat": 46.02, "lon": 67.37 },
+			{ "lat": 45.45, "lon": 67.27 },
+			{ "lat": 51.11, "lon": 71.22 },
+			{ "lat": 51.2, "lon": 69.9 },
+			{ "lat": 51.27, "lon": 69.54 },
+			{ "lat": 51.05, "lon": 70.75 },
+			{ "lat": 57.7, "lon": 74.66 },
+			{ "lat": 56.82, "lon": 74.16 },
+			{ "lat": 57.59, "lon": 73.77 },
+			{ "lat": 57.03, "lon": 74.62 },
+			{ "lat": 42.57, "lon": 82.39 },
+			{ "lat": 42.69, "lon": 81.28 },
+			{ "lat": 43.01, "lon": 82.61 },
+			{ "lat": 43.92, "lon": 81.85 },
+			{ "lat": 36.26, "lon": 60.42 },
+			{ "lat": 36.02, "lon": 59.42 },
+			{ "lat": 37.01, "lon": 59.94 },
+			{ "lat": 37, "lon": 59.17 }
+		],
+		"magmasaur-nest": [
+			{ "lat": 90.83, "lon": 93.75 },
+			{ "lat": 92.08, "lon": 92.64 },
+			{ "lat": 89.04, "lon": 91.57 },
+			{ "lat": 89.31, "lon": 91.95 },
+			{ "lat": 91.4, "lon": 93.06 }
+		]
+	}
+}

@@ -4,26 +4,26 @@ const GAME_NAMES = { ase: 'ARK: Survival Evolved', asa: 'ARK: Survival Ascended'
 
 // What the app is currently showing. Saved in the browser so it's remembered next time.
 const state = {
-  game: localStorage.getItem('arkify.game'),        // 'ase', 'asa' or null (not picked yet)
-  page: localStorage.getItem('arkify.page') || 'taming',
+  game: localStorage.getItem('arkmate.game'),        // 'ase', 'asa' or null (not picked yet)
+  page: localStorage.getItem('arkmate.page') || 'taming',
 };
 
 function chooseGame(game) {
   state.game = game;
-  localStorage.setItem('arkify.game', game);
+  localStorage.setItem('arkmate.game', game);
   resetView();
   render();
 }
 
 function goHome() {
   state.game = null;
-  localStorage.removeItem('arkify.game');
+  localStorage.removeItem('arkmate.game');
   render();
 }
 
 function showPage(page) {
   state.page = page;
-  localStorage.setItem('arkify.page', page);
+  localStorage.setItem('arkmate.page', page);
   render();
 }
 
@@ -57,12 +57,12 @@ const EVENT_2X = { tamingSpeed: 2, hatchSpeed: 2, matureSpeed: 2, matingInterval
 
 // Loads the saved multipliers for a game, filling in 1x for anything not saved yet.
 function getSettings(game = state.game) {
-  const saved = JSON.parse(localStorage.getItem('arkify.settings.' + game) || '{}');
+  const saved = JSON.parse(localStorage.getItem('arkmate.settings.' + game) || '{}');
   return { ...DEFAULT_SETTINGS, ...saved };
 }
 
 function saveSettings(settings) {
-  localStorage.setItem('arkify.settings.' + state.game, JSON.stringify(settings));
+  localStorage.setItem('arkmate.settings.' + state.game, JSON.stringify(settings));
   const note = document.getElementById('mult-saved');
   note.hidden = false;
   clearTimeout(saveSettings.timer);
@@ -129,7 +129,7 @@ const num = n => Math.round(n).toLocaleString();
 // -mults-change and -step2 (the calculator, hidden until the multipliers are confirmed).
 
 function multStepConfirmed(prefix) {
-  return localStorage.getItem(`arkify.${prefix}Confirmed.${state.game}`) === '1';
+  return localStorage.getItem(`arkmate.${prefix}Confirmed.${state.game}`) === '1';
 }
 
 // Builds the multiplier inputs for one group (linked to the Multipliers menu).
@@ -167,22 +167,22 @@ function updateMultStep(prefix, group) {
 
 function wireMultStep(prefix, group, onConfirm) {
   $(prefix + '-mults-ok').addEventListener('click', () => {
-    localStorage.setItem(`arkify.${prefix}Confirmed.${state.game}`, '1');
+    localStorage.setItem(`arkmate.${prefix}Confirmed.${state.game}`, '1');
     updateMultStep(prefix, group);
     onConfirm();
   });
   $(prefix + '-mults-change').addEventListener('click', () => {
-    localStorage.setItem(`arkify.${prefix}Confirmed.${state.game}`, '0');
+    localStorage.setItem(`arkmate.${prefix}Confirmed.${state.game}`, '0');
     updateMultStep(prefix, group);
   });
 }
 
 // What was last typed on the Taming page, saved per game.
 function getTamingInputs() {
-  return JSON.parse(localStorage.getItem('arkify.taming.' + state.game) || '{}');
+  return JSON.parse(localStorage.getItem('arkmate.taming.' + state.game) || '{}');
 }
 function saveTamingInputs() {
-  localStorage.setItem('arkify.taming.' + state.game, JSON.stringify({
+  localStorage.setItem('arkmate.taming.' + state.game, JSON.stringify({
     species: $('tame-species').value, level: $('tame-level').value, food: $('tame-food').value,
     have: $('tame-have').value, sanguine: $('tame-sanguine').checked, ko: koState,
   }));
@@ -231,6 +231,21 @@ function fillFoodList(wanted) {
 }
 
 // Works out the results and shows them.
+// A card with the creature's picture (from js/dinos.js), or nothing if we don't have one.
+function dinoCard(species) {
+  const pic = (window.ARK_DINO_IMAGES || {})[species.n];
+  if (!pic) return '';
+  return `
+    <div class="card dino-card">
+      <img src="${esc(pic.src)}" alt="${esc(species.n)}" loading="lazy">
+      <div>
+        <h2>${esc(species.n)}</h2>
+        ${pic.base ? `<p class="hint">No picture of the ${esc(species.n)} yet, so this is the ${esc(pic.base)}.</p>` : ''}
+        <p class="hint credit">Picture: <a href="https://ark.wiki.gg" target="_blank" rel="noopener">ARK wiki</a></p>
+      </div>
+    </div>`;
+}
+
 function renderTaming() {
   const out = $('tame-result');
   const species = findSpecies($('tame-species').value);
@@ -241,11 +256,11 @@ function renderTaming() {
     return;
   }
   if (!species.t) {
-    out.innerHTML = `<p class="hint">${esc(species.n)} can't be tamed by feeding.</p>`;
+    out.innerHTML = dinoCard(species) + `<p class="hint">${esc(species.n)} can't be tamed by feeding.</p>`;
     return;
   }
   if (!species.f || !species.f.length) {
-    out.innerHTML = `<p class="hint">Sorry, we don't have food data for ${esc(species.n)} yet (it may be tamed a special way).</p>`;
+    out.innerHTML = dinoCard(species) + `<p class="hint">Sorry, we don't have food data for ${esc(species.n)} yet (it may be tamed a special way).</p>`;
     return;
   }
 
@@ -304,7 +319,7 @@ function renderTaming() {
       <td class="num">${num(r.finalLevel)}</td>
     </tr>`).join('');
 
-  out.innerHTML = `
+  out.innerHTML = dinoCard(species) + `
     <div class="card">
       <h2 class="result-title">Level ${num(level)} ${esc(species.n)} with ${esc(chosen.food)} ${method}</h2>
       <div class="tiles">
@@ -397,12 +412,12 @@ const pct = p => (p * 100).toFixed(p > 0 && p < 0.01 ? 2 : 1) + '%';
 
 // Saved per game: the last creature, and the parents' stats you typed for each creature.
 function getBreedingSaved() {
-  const saved = JSON.parse(localStorage.getItem('arkify.breeding.' + state.game) || '{}');
+  const saved = JSON.parse(localStorage.getItem('arkmate.breeding.' + state.game) || '{}');
   saved.parents = saved.parents || {};
   return saved;
 }
 function saveBreeding(saved) {
-  localStorage.setItem('arkify.breeding.' + state.game, JSON.stringify(saved));
+  localStorage.setItem('arkmate.breeding.' + state.game, JSON.stringify(saved));
 }
 
 // The parents for one creature: f = mum, m = dad, wanted = stats you're breeding for.
@@ -447,7 +462,7 @@ function renderBreeding() {
     return;
   }
   if (!species.b) {
-    times.innerHTML = `<p class="hint">${esc(species.n)} can't be bred.</p>`;
+    times.innerHTML = dinoCard(species) + `<p class="hint">${esc(species.n)} can't be bred.</p>`;
     return;
   }
 
@@ -457,7 +472,7 @@ function renderBreeding() {
   const imprint = b.cares > 0
     ? `${b.cares} <small>≈ ${b.imprintPerCare.toFixed(1)}% each</small>`
     : '0 <small>grows up before the first care</small>';
-  times.innerHTML = `
+  times.innerHTML = dinoCard(species) + `
     <div class="card">
       <h3>${esc(species.n)} timers</h3>
       <div class="tiles">
@@ -557,16 +572,16 @@ function updateBreedingOdds(species) {
 // ---------- Maps ----------
 // Coordinates are ARK's in-game GPS: lat = up/down (0 at the top), lon = left/right, both 0–100.
 
-const view = { zoom: 1, cx: 50, cy: 50, selected: null };   // where the map is looking
+const view = { zoom: null, cx: 50, cy: 50, selected: null };   // where the map is looking (zoom null = fit)
 const MAX_ZOOM = 12;
 const MAX_LIST = 300;                                          // rows shown in the list below the map
 
 // Saved per game: which map + area, which filters are ticked, hide-found.
 function getMapPrefs() {
-  return JSON.parse(localStorage.getItem('arkify.maps.' + state.game) || '{}');
+  return JSON.parse(localStorage.getItem('arkmate.maps.' + state.game) || '{}');
 }
 function saveMapPrefs(p) {
-  localStorage.setItem('arkify.maps.' + state.game, JSON.stringify(p));
+  localStorage.setItem('arkmate.maps.' + state.game, JSON.stringify(p));
 }
 function currentMap(p = getMapPrefs()) {
   const maps = ARK_MAPS[state.game];
@@ -576,13 +591,18 @@ function currentArea(p = getMapPrefs()) {
   const map = currentMap(p);
   return map.areas.find(a => a.name === p.area) || map.areas[0];
 }
+// Which map picture to show (some maps have both a Drawn and a Topographic one).
+function currentBackground(p = getMapPrefs()) {
+  const list = currentArea(p).backgrounds || [];
+  return list.find(b => b.name === p.bg) || list[0] || null;
+}
 function filterOn(p, cat) {
   return p.filters && cat in p.filters ? p.filters[cat] : ARK_MAPS.categories[cat].on;
 }
 
 // Things you've ticked off as found (explorer notes, runes...), saved per game.
 function getFound() {
-  return new Set(JSON.parse(localStorage.getItem('arkify.found.' + state.game) || '[]'));
+  return new Set(JSON.parse(localStorage.getItem('arkmate.found.' + state.game) || '[]'));
 }
 function foundKey(m) {
   return [currentMap().id, currentArea().name, m[1], m[2], m[3]].join('|');
@@ -591,11 +611,21 @@ function toggleFound(m) {
   const found = getFound();
   const k = foundKey(m);
   found.has(k) ? found.delete(k) : found.add(k);
-  localStorage.setItem('arkify.found.' + state.game, JSON.stringify([...found]));
+  localStorage.setItem('arkmate.found.' + state.game, JSON.stringify([...found]));
 }
 
+// zoom: null = "fit to the map picture" on the next draw.
 function resetView() {
-  Object.assign(view, { zoom: 1, cx: 50, cy: 50, selected: null });
+  Object.assign(view, { zoom: null, selected: null });
+}
+
+// Zooms so the map picture fills the view (matters for small areas like the Fjordur realms).
+function fitView() {
+  const bg = currentBackground();
+  const [[top, left], [bottom, right]] = bg ? bg.at : [[0, 0], [100, 100]];
+  const span = Math.max(bottom - top, right - left);
+  if (span >= 80) { Object.assign(view, { zoom: 1, cx: 50, cy: 50 }); return; }
+  Object.assign(view, { zoom: Math.min(MAX_ZOOM, 100 / span), cx: (left + right) / 2, cy: (top + bottom) / 2 });
 }
 
 // Called whenever the Maps page is opened.
@@ -629,6 +659,14 @@ function renderMapSidebar() {
       <span class="count">${counts[id]}</span>
     </label>`).join('');
   const foundHere = area.markers.filter(m => found.has(foundKey(m))).length;
+  const bgs = area.backgrounds || [], bg = currentBackground(p);
+  const styleButtons = bgs.length > 1 ? `
+    <div class="side-section">
+      <div class="side-title">Map style</div>
+      <div class="area-buttons">
+        ${bgs.map(b => `<button data-bg="${esc(b.name)}" class="${b === bg ? 'active' : ''}">${esc(b.name)}</button>`).join('')}
+      </div>
+    </div>` : '';
 
   $('sidebar-extra').innerHTML = `
     <div class="side-section">
@@ -636,6 +674,7 @@ function renderMapSidebar() {
       <select id="map-select">${mapOptions}</select>
     </div>
     ${areaButtons}
+    ${styleButtons}
     <div class="side-section">
       <div class="side-title">Show</div>
       ${filters || '<p class="hint">Nothing on this map yet.</p>'}
@@ -650,6 +689,10 @@ function renderMapSidebar() {
   document.querySelectorAll('[data-area]').forEach(b => b.addEventListener('click', () => {
     saveMapPrefs({ ...getMapPrefs(), area: b.dataset.area });
     resetView(); renderMapSidebar(); drawMap();
+  }));
+  document.querySelectorAll('[data-bg]').forEach(b => b.addEventListener('click', () => {
+    saveMapPrefs({ ...getMapPrefs(), bg: b.dataset.bg });
+    renderMapSidebar(); drawMap();
   }));
   document.querySelectorAll('[data-cat]').forEach(cb => cb.addEventListener('change', () => {
     const prefs = getMapPrefs();
@@ -688,13 +731,23 @@ function drawMap() {
   const notes = [];
   if (map.borrowed) notes.push(`The wiki doesn't have separate ${state.game === 'asa' ? 'Ascended' : 'Evolved'} locations for this map yet,
     so these are from ${map.borrowed === 'ase' ? 'Evolved' : 'Ascended'}. Most should be the same.`);
+  if (area.filled) {
+    const names = Object.keys(area.filled).map(c => cats[c].name).join(', ');
+    const from = Object.values(area.filled)[0] === 'ase' ? 'Evolved' : 'Ascended';
+    notes.push(`The wiki has no ${state.game === 'asa' ? 'Ascended' : 'Evolved'} ${names} for this map yet,
+      so those are from ${from}. The maps are the same, so they should match.`);
+  }
   if (area.markers.length < 30) notes.push('The wiki only has a few locations for this map so far.');
   $('map-notes').innerHTML = notes.map(n => `<p class="warn">${n}</p>`).join('');
 
   // Visible part of the map (viewBox), from zoom + centre
+  if (view.zoom === null) fitView();
   const size = 100 / view.zoom;
-  view.cx = Math.min(100 - size / 2, Math.max(size / 2, view.cx));
-  view.cy = Math.min(100 - size / 2, Math.max(size / 2, view.cy));
+  // Keep the view inside 0–100, or inside the map picture where it reaches past that (Fjordur realms).
+  const [[bTop, bLeft], [bBottom, bRight]] = currentBackground(p)?.at || [[0, 0], [100, 100]];
+  const minX = Math.min(0, bLeft), maxX = Math.max(100, bRight), minY = Math.min(0, bTop), maxY = Math.max(100, bBottom);
+  view.cx = Math.min(maxX - size / 2, Math.max(minX + size / 2, view.cx));
+  view.cy = Math.min(maxY - size / 2, Math.max(minY + size / 2, view.cy));
   const x0 = view.cx - size / 2, y0 = view.cy - size / 2;
   const r = 0.75 / view.zoom, font = 2.2 / view.zoom, stroke = 0.15 / view.zoom;
 
@@ -705,8 +758,8 @@ function drawMap() {
     grid += `<line x1="${v}" y1="0" x2="${v}" y2="100" stroke-width="${stroke}"/>` +
             `<line x1="0" y1="${v}" x2="100" y2="${v}" stroke-width="${stroke}"/>`;
     if (v > 0 && v < 100) {
-      grid += `<text x="${v + 0.4 / view.zoom}" y="${y0 + font * 1.1}" font-size="${font}">${v}</text>` +
-              `<text x="${x0 + 0.4 / view.zoom}" y="${v - 0.4 / view.zoom}" font-size="${font}">${v}</text>`;
+      grid += `<text x="${v + 0.4 / view.zoom}" y="${y0 + font * 1.1}" font-size="${font}" stroke-width="${font * 0.18}">${v}</text>` +
+              `<text x="${x0 + 0.4 / view.zoom}" y="${v - 0.4 / view.zoom}" font-size="${font}" stroke-width="${font * 0.18}">${v}</text>`;
     }
   }
 
@@ -718,12 +771,31 @@ function drawMap() {
       stroke-width="${view.selected === i ? stroke * 2.5 : stroke}"><title>${esc(m[3])} (${m[1]}, ${m[2]})</title></circle>`;
   }).join('');
 
-  $('map-wrap').innerHTML = `
-    <svg viewBox="${x0} ${y0} ${size} ${size}" xmlns="http://www.w3.org/2000/svg">
-      <rect x="0" y="0" width="100" height="100" fill="#0f212b"/>
-      <g class="grid">${grid}</g>
-      <g>${dots}</g>
-    </svg>`;
+  // The SVG and its map picture are made once and kept, so dragging and zooming don't reload the picture.
+  let svg = $('map-wrap').querySelector('svg');
+  if (!svg) {
+    $('map-wrap').innerHTML = `
+      <svg xmlns="http://www.w3.org/2000/svg">
+        <rect x="-50" y="-50" width="200" height="200" fill="#0f212b"/>
+        <g class="bg"></g><g class="grid"></g><g class="dots"></g>
+      </svg>`;
+    svg = $('map-wrap').querySelector('svg');
+  }
+  // Picture placed at its GPS position: at = [[top lat, left lon], [bottom lat, right lon]]
+  const bg = currentBackground(p);
+  const bgKey = bg ? bg.src + JSON.stringify(bg.at) : '';
+  if (svg.dataset.bg !== bgKey) {
+    svg.dataset.bg = bgKey;
+    svg.querySelector('.bg').innerHTML = bg ? (() => {
+      const [[top, left], [bottom, right]] = bg.at;
+      return `<image href="${esc(bg.src)}" x="${left}" y="${top}" width="${right - left}" height="${bottom - top}"
+        preserveAspectRatio="none"/>`;
+    })() : '';
+  }
+  svg.classList.toggle('has-bg', !!bg);
+  svg.setAttribute('viewBox', `${x0} ${y0} ${size} ${size}`);
+  svg.querySelector('.grid').innerHTML = grid;
+  svg.querySelector('.dots').innerHTML = dots;
   $('map-wrap').querySelectorAll('circle').forEach(c => c.addEventListener('click', e => {
     e.stopPropagation();
     selectMarker(+c.dataset.i, false);
@@ -793,7 +865,7 @@ function zoomBy(factor) {
 }
 $('map-zoom-in').addEventListener('click', () => zoomBy(1.5));
 $('map-zoom-out').addEventListener('click', () => zoomBy(1 / 1.5));
-$('map-zoom-reset').addEventListener('click', () => { view.zoom = 1; view.cx = view.cy = 50; drawMap(); });
+$('map-zoom-reset').addEventListener('click', () => { fitView(); drawMap(); });
 $('map-wrap').addEventListener('wheel', e => { e.preventDefault(); zoomBy(e.deltaY < 0 ? 1.25 : 0.8); }, { passive: false });
 
 let drag = null;

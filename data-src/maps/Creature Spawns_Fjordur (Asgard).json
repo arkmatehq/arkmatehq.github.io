@@ -1,0 +1,36 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.2.json",
+	"include": [
+		"Data:Maps/Standard group definitions",
+		"Data:Maps/Fjordur Asgard preset"
+	],
+	"settings": {
+		"leaflet": {
+			"rendererSettings": { "padding": 0.5 }
+		}
+	},
+	"custom": {
+		"creatureSpawnsPage": "Data:Spawn Map/Fjordur (Asgard)",
+		"creatureSpawnsCacheId": 10
+	},
+	"markers": {
+		"wyvern-nest asgard": [
+			{ "lat": 25.97, "lon": 12.14 },
+			{ "lat": 25.73, "lon": 12.9 },
+			{ "lat": 24.75, "lon": 12.97 },
+			{ "lat": 25.24, "lon": 14.01 }
+		],
+		"rock-drake-nest asgard": [
+			{ "lat": 41.67, "lon": 46.87 },
+			{ "lat": 47.36, "lon": 44.95 },
+			{ "lat": 47.36, "lon": 44.35 },
+			{ "lat": 45.17, "lon": 46.2 },
+			{ "lat": 44.11, "lon": 44.84 },
+			{ "lat": 43.89, "lon": 45.86 },
+			{ "lat": 42.79, "lon": 43.9 },
+			{ "lat": 42.65, "lon": 43.24 },
+			{ "lat": 43.25, "lon": 43.15 },
+			{ "lat": 46.74, "lon": 43.55 }
+		]
+	}
+}

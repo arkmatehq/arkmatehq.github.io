@@ -1,0 +1,33 @@
+{
+	"$schema": "https://ark.wiki.gg/extensions/DataMaps/schemas/v17.3.json",
+	"include": [ "Data:Maps/Standard group definitions" ],
+	"background": "Genesis Part 1 Map ASA.jpg",
+	"settings": {
+		"leaflet": {
+			"rendererSettings": { "padding": 0.5 }
+		}
+	},
+	"custom": {
+		"creatureSpawnsPage": "en:Data:Spawn Map/Genesis: Part 1/ASA",
+		"creatureSpawnsCacheId": 10
+	},
+	"markers": {
+		"magmasaur-nest": [
+			{ "lat": 24.04, "lon": 90.04 },
+			{ "lat": 23.66, "lon": 89.2 },
+			{ "lat": 23.22, "lon": 89.03 },
+			{ "lat": 22.94, "lon": 89.4 },
+			{ "lat": 22.96, "lon": 90.34 },
+			{ "lat": 22.8, "lon": 89.86 },
+			{ "lat": 22.49, "lon": 89.39 },
+			{ "lat": 21.63, "lon": 86.09 },
+			{ "lat": 18.91, "lon": 86.58 },
+			{ "lat": 18.25, "lon": 86.78 },
+			{ "lat": 18.41, "lon": 85.2 },
+			{ "lat": 17.96, "lon": 86.05 },
+			{ "lat": 17.35, "lon": 86.19 },
+			{ "lat": 17.53, "lon": 86.74 },
+			{ "lat": 17.21, "lon": 85.55 }
+		]
+	}
+}
