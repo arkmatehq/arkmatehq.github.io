@@ -34,10 +34,8 @@ function showPage(page) {
 const MULTIPLIERS = [
   { group: 'Taming', key: 'tamingSpeed', label: 'Taming speed', ini: 'TamingSpeedMultiplier',
     help: 'Higher = less food needed to tame.' },
-  { group: 'Taming', key: 'foodDrain', label: 'Creature food drain', ini: 'DinoCharacterFoodDrainMultiplier',
+  { group: 'Taming', key: 'foodDrain', label: 'Food drain', ini: 'DinoCharacterFoodDrainMultiplier',
     help: 'Higher = creatures get hungry faster, so they eat sooner and tames go quicker.' },
-  { group: 'Taming', key: 'wildFoodDrain', label: 'Wild creature food drain', ini: 'WildDinoCharacterFoodDrainMultiplier',
-    help: 'Same as above, but only for wild (untamed) creatures.' },
   { group: 'Taming', key: 'torporDrain', label: 'Wild torpor drain', ini: 'WildDinoTorporDrainMultiplier',
     help: 'Higher = knocked-out creatures wake up faster, so you need more narcotics.' },
   { group: 'Breeding', key: 'hatchSpeed', label: 'Egg hatch speed', ini: 'EggHatchSpeedMultiplier',

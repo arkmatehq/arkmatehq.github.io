@@ -7,7 +7,6 @@ const STAT_NAMES = ['Health', 'Stamina', 'Torpidity', 'Oxygen', 'Food', 'Water',
 const DEFAULT_SETTINGS = {
   tamingSpeed: 1,      // TamingSpeedMultiplier
   foodDrain: 1,        // DinoCharacterFoodDrainMultiplier
-  wildFoodDrain: 1,    // WildDinoCharacterFoodDrainMultiplier
   torporDrain: 1,      // WildDinoTorporDrainMultiplier
   hatchSpeed: 1,       // EggHatchSpeedMultiplier
   matureSpeed: 1,      // BabyMatureSpeedMultiplier
@@ -37,7 +36,7 @@ function tameWithFood(species, level, food, s, sanguine = false) {
   affinity *= s.tamingSpeed * HARDCODED_TAMING_MULT;
 
   const pieces = Math.ceil(affinityNeeded / affinity);
-  const drainPerSecond = t.fb * t.fm * s.foodDrain * s.wildFoodDrain;
+  const drainPerSecond = t.fb * t.fm * s.foodDrain;
   const seconds = species.n === 'Mantis' ? pieces * 180 : Math.ceil(pieces * foodValue / drainPerSecond);
   const effectiveness = Math.max(0, 1 / (1 + t.ie * pieces / affinity));
   const bonusLevels = Math.floor(level * effectiveness / 2);
